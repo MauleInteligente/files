@@ -1,0 +1,61 @@
+Source,Target,Type,Id,Weight
+Chile,Chile,Undirected,1,4452
+Chile,España,Undirected,2,28
+Argentina,Chile,Undirected,3,20
+Chile,Colombia,Undirected,4,12
+Estados Unidos,Estados Unidos,Undirected,5,12
+Chile,Estados Unidos,Undirected,6,11
+Brasil,Brasil,Undirected,7,9
+Argentina,Argentina,Undirected,8,9
+España,España,Undirected,9,8
+Brasil,Chile,Undirected,10,8
+Canadá,Chile,Undirected,11,6
+Chile,India,Undirected,12,6
+Chile,Francia,Undirected,13,5
+Alemania,Chile,Undirected,14,5
+Chile,Nueva Zelanda,Undirected,15,4
+Chile,México,Undirected,16,4
+Chile,Cuba,Undirected,17,4
+Australia,Chile,Undirected,18,4
+México,México,Undirected,19,4
+Chile,Líbano,Undirected,20,4
+Chile,Italia,Undirected,21,3
+Colombia,Colombia,Undirected,22,3
+Chile,Países Bajos,Undirected,23,3
+España,México,Undirected,24,3
+Reino Unido,Reino Unido,Undirected,25,3
+Chile,Guatemala,Undirected,26,3
+Bélgica,Chile,Undirected,27,3
+Australia,Australia,Undirected,28,2
+Perú,Perú,Undirected,29,2
+Japón,Japón,Undirected,30,2
+Chile,Venezuela,Undirected,31,2
+Líbano,Perú,Undirected,32,2
+Chile,Finlandia,Undirected,33,2
+Chile,Perú,Undirected,34,2
+Canadá,Estados Unidos,Undirected,35,2
+Chile,Corea,Undirected,36,2
+Brasil,España,Undirected,37,2
+Argentina,Brasil,Undirected,38,2
+Argentina,India,Undirected,39,2
+Argentina,España,Undirected,40,2
+Bolivia,Chile,Undirected,41,2
+Alemania,Estados Unidos,Undirected,42,1
+Argentina,Cuba,Undirected,43,1
+Australia,Estados Unidos,Undirected,44,1
+Chile,Ecuador,Undirected,45,1
+Chile,Costa Rica,Undirected,46,1
+Chile,China,Undirected,47,1
+Brasil,India,Undirected,48,1
+Austria,Líbano,Undirected,49,1
+Argentina,Colombia,Undirected,50,1
+Chile,Noruega,Undirected,51,1
+Chile,Grecia,Undirected,52,1
+Chile,Polonia,Undirected,53,1
+Chile,Panamá,Undirected,54,1
+Colombia,Cuba,Undirected,55,1
+España,Países Bajos,Undirected,56,1
+Francia,Reino Unido,Undirected,57,1
+India,India,Undirected,58,1
+Suiza,Suiza,Undirected,59,1
+Venezuela,Venezuela,Undirected,60,1

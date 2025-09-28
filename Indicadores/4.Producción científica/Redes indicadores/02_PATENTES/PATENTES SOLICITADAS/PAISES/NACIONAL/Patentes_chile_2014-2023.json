@@ -1,0 +1,542 @@
+﻿{
+	"network": {
+		"items": [
+			{
+				"id": 1,
+				"label": "Países Bajos",
+				"x": -525.1349,
+				"y": -340.6754,
+				"cluster": 4,
+				"weights": {
+					"Links": 2.0000
+				}
+			},
+			{
+				"id": 2,
+				"label": "Francia",
+				"x": 375.9146,
+				"y": -347.0322,
+				"cluster": 6,
+				"weights": {
+					"Links": 2.0000
+				}
+			},
+			{
+				"id": 3,
+				"label": "Suiza",
+				"x": -71.5056,
+				"y": 307.2815,
+				"cluster": 7,
+				"weights": {
+					"Links": 0.0000
+				}
+			},
+			{
+				"id": 4,
+				"label": "España",
+				"x": 254.8404,
+				"y": -6.4001,
+				"cluster": 4,
+				"weights": {
+					"Links": 5.0000
+				}
+			},
+			{
+				"id": 5,
+				"label": "Líbano",
+				"x": 139.2820,
+				"y": 136.6072,
+				"cluster": 5,
+				"weights": {
+					"Links": 3.0000
+				}
+			},
+			{
+				"id": 6,
+				"label": "Bolivia",
+				"x": -187.8651,
+				"y": 389.2020,
+				"cluster": 8,
+				"weights": {
+					"Links": 1.0000
+				}
+			},
+			{
+				"id": 7,
+				"label": "Costa Rica",
+				"x": 423.3574,
+				"y": 118.4605,
+				"cluster": 9,
+				"weights": {
+					"Links": 1.0000
+				}
+			},
+			{
+				"id": 8,
+				"label": "Brasil",
+				"x": 436.7460,
+				"y": -273.9886,
+				"cluster": 1,
+				"weights": {
+					"Links": 4.0000
+				}
+			},
+			{
+				"id": 9,
+				"label": "Austria",
+				"x": 75.8455,
+				"y": -122.6813,
+				"cluster": 5,
+				"weights": {
+					"Links": 1.0000
+				}
+			},
+			{
+				"id": 10,
+				"label": "Japón",
+				"x": -147.7779,
+				"y": -174.3316,
+				"cluster": 10,
+				"weights": {
+					"Links": 0.0000
+				}
+			},
+			{
+				"id": 11,
+				"label": "China",
+				"x": -174.9569,
+				"y": -240.6323,
+				"cluster": 11,
+				"weights": {
+					"Links": 1.0000
+				}
+			},
+			{
+				"id": 12,
+				"label": "Noruega",
+				"x": -436.6446,
+				"y": 436.6949,
+				"cluster": 2,
+				"weights": {
+					"Links": 1.0000
+				}
+			},
+			{
+				"id": 13,
+				"label": "Panamá",
+				"x": 310.0493,
+				"y": 405.0359,
+				"cluster": 12,
+				"weights": {
+					"Links": 1.0000
+				}
+			},
+			{
+				"id": 14,
+				"label": "Guatemala",
+				"x": -154.1748,
+				"y": 321.5624,
+				"cluster": 13,
+				"weights": {
+					"Links": 1.0000
+				}
+			},
+			{
+				"id": 15,
+				"label": "Chile",
+				"x": 304.7807,
+				"y": 436.5415,
+				"cluster": 2,
+				"weights": {
+					"Links": 30.0000
+				}
+			},
+			{
+				"id": 16,
+				"label": "Grecia",
+				"x": 248.3548,
+				"y": 191.3334,
+				"cluster": 14,
+				"weights": {
+					"Links": 1.0000
+				}
+			},
+			{
+				"id": 17,
+				"label": "Colombia",
+				"x": -275.2214,
+				"y": 286.3639,
+				"cluster": 1,
+				"weights": {
+					"Links": 3.0000
+				}
+			},
+			{
+				"id": 18,
+				"label": "Ecuador",
+				"x": -344.0049,
+				"y": 45.5241,
+				"cluster": 2,
+				"weights": {
+					"Links": 1.0000
+				}
+			},
+			{
+				"id": 19,
+				"label": "Argentina",
+				"x": -452.0582,
+				"y": -361.1630,
+				"cluster": 1,
+				"weights": {
+					"Links": 6.0000
+				}
+			},
+			{
+				"id": 20,
+				"label": "Corea",
+				"x": 323.5030,
+				"y": -188.2511,
+				"cluster": 2,
+				"weights": {
+					"Links": 1.0000
+				}
+			},
+			{
+				"id": 21,
+				"label": "Polonia",
+				"x": -343.7030,
+				"y": 434.6018,
+				"cluster": 15,
+				"weights": {
+					"Links": 1.0000
+				}
+			},
+			{
+				"id": 22,
+				"label": "México",
+				"x": -70.6197,
+				"y": 47.8747,
+				"cluster": 4,
+				"weights": {
+					"Links": 2.0000
+				}
+			},
+			{
+				"id": 23,
+				"label": "Estados Unidos",
+				"x": 263.1425,
+				"y": -103.5549,
+				"cluster": 3,
+				"weights": {
+					"Links": 4.0000
+				}
+			},
+			{
+				"id": 24,
+				"label": "Alemania",
+				"x": -376.0061,
+				"y": -131.1774,
+				"cluster": 3,
+				"weights": {
+					"Links": 2.0000
+				}
+			},
+			{
+				"id": 25,
+				"label": "Italia",
+				"x": 28.3795,
+				"y": -424.9092,
+				"cluster": 16,
+				"weights": {
+					"Links": 1.0000
+				}
+			},
+			{
+				"id": 26,
+				"label": "India",
+				"x": 249.2965,
+				"y": 190.8231,
+				"cluster": 1,
+				"weights": {
+					"Links": 3.0000
+				}
+			},
+			{
+				"id": 27,
+				"label": "Reino Unido",
+				"x": 184.5718,
+				"y": -15.2034,
+				"cluster": 6,
+				"weights": {
+					"Links": 1.0000
+				}
+			},
+			{
+				"id": 28,
+				"label": "Canadá",
+				"x": 393.0218,
+				"y": -152.1593,
+				"cluster": 3,
+				"weights": {
+					"Links": 2.0000
+				}
+			},
+			{
+				"id": 29,
+				"label": "Cuba",
+				"x": -2.7506,
+				"y": 1.1517,
+				"cluster": 1,
+				"weights": {
+					"Links": 3.0000
+				}
+			},
+			{
+				"id": 30,
+				"label": "Venezuela",
+				"x": -293.1739,
+				"y": 128.0516,
+				"cluster": 17,
+				"weights": {
+					"Links": 1.0000
+				}
+			},
+			{
+				"id": 31,
+				"label": "Bélgica",
+				"x": -334.7991,
+				"y": -172.7422,
+				"cluster": 18,
+				"weights": {
+					"Links": 1.0000
+				}
+			},
+			{
+				"id": 32,
+				"label": "Perú",
+				"x": -34.2959,
+				"y": -197.3301,
+				"cluster": 5,
+				"weights": {
+					"Links": 2.0000
+				}
+			},
+			{
+				"id": 33,
+				"label": "Nueva Zelanda",
+				"x": 329.9739,
+				"y": -0.4851,
+				"cluster": 19,
+				"weights": {
+					"Links": 1.0000
+				}
+			},
+			{
+				"id": 34,
+				"label": "Finlandia",
+				"x": -324.8968,
+				"y": -224.9169,
+				"cluster": 20,
+				"weights": {
+					"Links": 1.0000
+				}
+			},
+			{
+				"id": 35,
+				"label": "Australia",
+				"x": 208.5298,
+				"y": -399.4762,
+				"cluster": 3,
+				"weights": {
+					"Links": 2.0000
+				}
+			}
+		],
+		"links": [
+			{
+				"source_id": 1,
+				"target_id": 4
+			},
+			{
+				"source_id": 1,
+				"target_id": 15
+			},
+			{
+				"source_id": 2,
+				"target_id": 15
+			},
+			{
+				"source_id": 2,
+				"target_id": 27
+			},
+			{
+				"source_id": 4,
+				"target_id": 8
+			},
+			{
+				"source_id": 4,
+				"target_id": 15
+			},
+			{
+				"source_id": 4,
+				"target_id": 19
+			},
+			{
+				"source_id": 4,
+				"target_id": 22
+			},
+			{
+				"source_id": 5,
+				"target_id": 9
+			},
+			{
+				"source_id": 5,
+				"target_id": 15
+			},
+			{
+				"source_id": 5,
+				"target_id": 32
+			},
+			{
+				"source_id": 6,
+				"target_id": 15
+			},
+			{
+				"source_id": 7,
+				"target_id": 15
+			},
+			{
+				"source_id": 8,
+				"target_id": 15
+			},
+			{
+				"source_id": 8,
+				"target_id": 19
+			},
+			{
+				"source_id": 8,
+				"target_id": 26
+			},
+			{
+				"source_id": 11,
+				"target_id": 15
+			},
+			{
+				"source_id": 12,
+				"target_id": 15
+			},
+			{
+				"source_id": 13,
+				"target_id": 15
+			},
+			{
+				"source_id": 14,
+				"target_id": 15
+			},
+			{
+				"source_id": 15,
+				"target_id": 16
+			},
+			{
+				"source_id": 15,
+				"target_id": 17
+			},
+			{
+				"source_id": 15,
+				"target_id": 18
+			},
+			{
+				"source_id": 15,
+				"target_id": 19
+			},
+			{
+				"source_id": 15,
+				"target_id": 20
+			},
+			{
+				"source_id": 15,
+				"target_id": 21
+			},
+			{
+				"source_id": 15,
+				"target_id": 22
+			},
+			{
+				"source_id": 15,
+				"target_id": 23
+			},
+			{
+				"source_id": 15,
+				"target_id": 24
+			},
+			{
+				"source_id": 15,
+				"target_id": 25
+			},
+			{
+				"source_id": 15,
+				"target_id": 26
+			},
+			{
+				"source_id": 15,
+				"target_id": 28
+			},
+			{
+				"source_id": 15,
+				"target_id": 29
+			},
+			{
+				"source_id": 15,
+				"target_id": 30
+			},
+			{
+				"source_id": 15,
+				"target_id": 31
+			},
+			{
+				"source_id": 15,
+				"target_id": 32
+			},
+			{
+				"source_id": 15,
+				"target_id": 33
+			},
+			{
+				"source_id": 15,
+				"target_id": 34
+			},
+			{
+				"source_id": 15,
+				"target_id": 35
+			},
+			{
+				"source_id": 17,
+				"target_id": 19
+			},
+			{
+				"source_id": 17,
+				"target_id": 29
+			},
+			{
+				"source_id": 19,
+				"target_id": 26
+			},
+			{
+				"source_id": 19,
+				"target_id": 29
+			},
+			{
+				"source_id": 23,
+				"target_id": 24
+			},
+			{
+				"source_id": 23,
+				"target_id": 28
+			},
+			{
+				"source_id": 23,
+				"target_id": 35
+			}
+		]
+	}
+}

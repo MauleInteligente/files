@@ -1,0 +1,4 @@
+Source,Target,Type,Id,Weight
+Chile,Chile,Undirected,1,95
+Bélgica,Chile,Undirected,2,2
+Chile,Italia,Undirected,3,1

@@ -1,0 +1,51 @@
+﻿{
+	"network": {
+		"items": [
+			{
+				"id": 1,
+				"label": "Chile",
+				"x": -184.5239,
+				"y": -79.1013,
+				"cluster": 1,
+				"weights": {
+					"Links": 2.0000,
+					"Total link strength": 5.0000
+				}
+			},
+			{
+				"id": 2,
+				"label": "Bélgica",
+				"x": 296.9968,
+				"y": -116.6921,
+				"cluster": 1,
+				"weights": {
+					"Links": 1.0000,
+					"Total link strength": 3.0000
+				}
+			},
+			{
+				"id": 3,
+				"label": "Italia",
+				"x": -112.4729,
+				"y": 195.7934,
+				"cluster": 2,
+				"weights": {
+					"Links": 1.0000,
+					"Total link strength": 2.0000
+				}
+			}
+		],
+		"links": [
+			{
+				"source_id": 1,
+				"target_id": 2,
+				"strength": 3.0000
+			},
+			{
+				"source_id": 1,
+				"target_id": 3,
+				"strength": 2.0000
+			}
+		]
+	}
+}

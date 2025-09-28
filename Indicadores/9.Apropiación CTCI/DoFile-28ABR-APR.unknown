@@ -1,0 +1,423 @@
+*#Borramos memoria, carga de resultados sin interrupciones y decimal point (,)
+clear
+set more off
+set dp comma, permanently
+
+*# Llamada de bbdd
+use "Z:\Desktop\Proyecto UTAL\BD24_Encuesta Nacional de Percepción Social de la CTCI\BD procesada\BD EPSCT 2015-2018-2022 homologada.dta", clear
+
+*NOTA: 'Q_3' corresponde a Region, es posible hacer el rename, 
+* pero podría generar confusión respecto al diccionario. 
+
+**********************************
+
+*# Check de total de datos registrados
+di "Total de encuestados: " _N
+
+**********************************
+* Inicializamos archivo Excel de salida
+**********************************
+
+* Exportaremos todo a este archivo
+local excel_file "Z:\Documents\Proyecto UTAL\Exportacion28ABR\Resultados_APR.xlsx"
+
+**********************************
+* APR1: Interés en CTI
+**********************************
+
+preserve
+
+gen APR1 = .
+replace APR1 = 1 if t == 2022 & T_Q_45_1_O1 == 4
+replace APR1 = 2 if t == 2022 & T_Q_45_2_O1 == 3
+
+levelsof Q_3, local(codigos_region)
+tab Q_3 APR1, matcell(freq_region_apr1)
+
+tempfile resultados_apr1
+clear
+set obs `=rowsof(freq_region_apr1)'
+
+gen Region = ""
+gen MuchoInteres = .
+gen AlgoInteres = .
+gen PorcentajeMucho = .
+gen PorcentajeAlgo = .
+
+local contador = 1
+foreach codigo of local codigos_region {
+    local mucho = freq_region_apr1[`contador',1]
+    local algo = freq_region_apr1[`contador',2]
+    local total = `mucho' + `algo'
+    if `total' > 0 {
+        local porcentaje_mucho = (`mucho'/`total')*100
+        local porcentaje_algo = (`algo'/`total')*100
+        local nombre_region : label Q_3 `codigo'
+        
+        replace Region = "`nombre_region'" in `contador'
+        replace MuchoInteres = `mucho' in `contador'
+        replace AlgoInteres = `algo' in `contador'
+        replace PorcentajeMucho = `porcentaje_mucho' in `contador'
+        replace PorcentajeAlgo = `porcentaje_algo' in `contador'
+    }
+    local contador = `contador' + 1
+}
+
+save `resultados_apr1', replace
+restore
+
+use `resultados_apr1', clear
+export excel using "`excel_file'", sheet("APR1") firstrow(variables) replace
+
+**********************************
+* APR2: BENEFICIOS futuros de CTI
+**********************************
+
+use "Z:\Desktop\Proyecto UTAL\BD24_Encuesta Nacional de Percepción Social de la CTCI\BD procesada\BD EPSCT 2015-2018-2022 homologada.dta", clear
+
+
+preserve
+
+keep if t == 2022 & (Q_47 == 3 | Q_47 == 4)
+
+gen APR2 = .
+replace APR2 = 1 if Q_47 == 4
+replace APR2 = 2 if Q_47 == 3
+
+levelsof Q_3, local(codigos_region)
+tab Q_3 APR2, matcell(freq_region_apr2)
+
+tempfile resultados_apr2
+clear
+set obs `=rowsof(freq_region_apr2)'
+
+gen Region = ""
+gen Muchos = .
+gen Bastantes = .
+gen PorcentajeMuchos = .
+gen PorcentajeBastantes = .
+
+local contador = 1
+foreach codigo of local codigos_region {
+    local muchos = freq_region_apr2[`contador',1]
+    local bastantes = freq_region_apr2[`contador',2]
+    local total = `muchos' + `bastantes'
+    if `total' > 0 {
+        local porcentaje_muchos = (`muchos'/`total')*100
+        local porcentaje_bastantes = (`bastantes'/`total')*100
+        local nombre_region : label Q_3 `codigo'
+
+        replace Region = "`nombre_region'" in `contador'
+        replace Muchos = `muchos' in `contador'
+        replace Bastantes = `bastantes' in `contador'
+        replace PorcentajeMuchos = `porcentaje_muchos' in `contador'
+        replace PorcentajeBastantes = `porcentaje_bastantes' in `contador'
+    }
+    local contador = `contador' + 1
+}
+
+save `resultados_apr2', replace
+restore
+
+use `resultados_apr2', clear
+export excel using "`excel_file'", sheet("APR2") firstrow(variables) sheetmodify
+**********************************
+* APR3: Actitud frente a RIESGOS de CTI
+**********************************
+
+use "Z:\Desktop\Proyecto UTAL\BD24_Encuesta Nacional de Percepción Social de la CTCI\BD procesada\BD EPSCT 2015-2018-2022 homologada.dta", clear
+
+preserve
+
+gen APR3 = .
+replace APR3 = 1 if t == 2022 & Q_46 == 4    // Mucho riesgo
+replace APR3 = 2 if t == 2022 & Q_46 == 3    // Bastante riesgo
+
+levelsof Q_3, local(codigos_region)
+tab Q_3 APR3, matcell(freq_region_apr3)
+
+tempfile resultados_apr3
+clear
+set obs `=rowsof(freq_region_apr3)'
+
+gen Region = ""
+gen MuchosRiesgos = .
+gen BastantesRiesgos = .
+gen PorcentajeMuchos = .
+gen PorcentajeBastantes = .
+
+local contador = 1
+foreach codigo of local codigos_region {
+    local muchos = freq_region_apr3[`contador',1]
+    local bastantes = freq_region_apr3[`contador',2]
+    local total = `muchos' + `bastantes'
+    if `total' > 0 {
+        local porcentaje_muchos = (`muchos'/`total')*100
+        local porcentaje_bastantes = (`bastantes'/`total')*100
+        local nombre_region : label Q_3 `codigo'
+
+        replace Region = "`nombre_region'" in `contador'
+        replace MuchosRiesgos = `muchos' in `contador'
+        replace BastantesRiesgos = `bastantes' in `contador'
+        replace PorcentajeMuchos = `porcentaje_muchos' in `contador'
+        replace PorcentajeBastantes = `porcentaje_bastantes' in `contador'
+    }
+    local contador = `contador' + 1
+}
+
+save `resultados_apr3', replace
+restore
+
+use `resultados_apr3', clear
+export excel using "`excel_file'", sheet("APR3") firstrow(variables) sheetmodify
+
+**********************************
+
+** APR4 NO. 
+
+**********************************
+
+**********************************
+* APR7: Participación cultural (visitas)
+**********************************
+
+use "Z:\Desktop\Proyecto UTAL\BD24_Encuesta Nacional de Percepción Social de la CTCI\BD procesada\BD EPSCT 2015-2018-2022 homologada.dta", clear
+
+preserve
+
+* Sólo trabajamos año 2022
+keep if t == 2022
+
+* Eliminamos variables si existieran antes
+capture drop VisitaCentroComercial
+capture drop VisitaCine
+capture drop VisitaArteTeatro
+capture drop VisitaExhibicionCyT
+capture drop VisitaParqueReserva
+
+* Creamos variables binarias
+gen VisitaCentroComercial = .
+replace VisitaCentroComercial = 1 if T_Q_34_1_O1 == 1
+replace VisitaCentroComercial = 0 if T_Q_34_1_O1 == 2
+
+gen VisitaCine = .
+replace VisitaCine = 1 if T_Q_34_2_O1 == 1
+replace VisitaCine = 0 if T_Q_34_2_O1 == 2
+
+gen VisitaArteTeatro = .
+replace VisitaArteTeatro = 1 if T_Q_34_3_O1 == 1
+replace VisitaArteTeatro = 0 if T_Q_34_3_O1 == 2
+
+gen VisitaExhibicionCyT = .
+replace VisitaExhibicionCyT = 1 if T_Q_34_4_O1 == 1
+replace VisitaExhibicionCyT = 0 if T_Q_34_4_O1 == 2
+
+gen VisitaParqueReserva = .
+replace VisitaParqueReserva = 1 if T_Q_34_5_O1 == 1
+replace VisitaParqueReserva = 0 if T_Q_34_5_O1 == 2
+
+* Capturamos codigos de región
+levelsof Q_3, local(codigos_region)
+
+* Aquí creamos una base temporal ANTES de borrar
+tempfile resultados_apr7
+tempname memofile
+postfile `memofile' str40 Region ///
+    PorcentajeSi PorcentajeNo ///
+    PorcentajeCentro PorcentajeCine ///
+    PorcentajeArteTeatro PorcentajeExhibicionCyT PorcentajeParque using "`resultados_apr7'"
+
+foreach codigo of local codigos_region {
+
+    quietly {
+        count if Q_3 == `codigo'
+        local total_region = r(N)
+
+        count if Q_3 == `codigo' & (VisitaCentroComercial==1 | VisitaCine==1 | VisitaArteTeatro==1 | VisitaExhibicionCyT==1 | VisitaParqueReserva==1)
+        local total_si = r(N)
+        local total_no = `total_region' - `total_si'
+
+        count if Q_3 == `codigo' & VisitaCentroComercial == 1
+        local centrocomercial = r(N)
+
+        count if Q_3 == `codigo' & VisitaCine == 1
+        local cine = r(N)
+
+        count if Q_3 == `codigo' & VisitaArteTeatro == 1
+        local arteteatro = r(N)
+
+        count if Q_3 == `codigo' & VisitaExhibicionCyT == 1
+        local exhibicioncyt = r(N)
+
+        count if Q_3 == `codigo' & VisitaParqueReserva == 1
+        local parquereserva = r(N)
+
+        * Porcentajes
+        local porcentaje_si = (`total_si' / `total_region') * 100
+        local porcentaje_no = (`total_no' / `total_region') * 100
+        local porcentaje_centrocomercial = (`centrocomercial' / `total_region') * 100
+        local porcentaje_cine = (`cine' / `total_region') * 100
+        local porcentaje_arteteatro = (`arteteatro' / `total_region') * 100
+        local porcentaje_exhibicioncyt = (`exhibicioncyt' / `total_region') * 100
+        local porcentaje_parquereserva = (`parquereserva' / `total_region') * 100
+
+        local nombre_region : label Q_3 `codigo'
+    }
+
+    post `memofile' ("`nombre_region'") ///
+        (`porcentaje_si') (`porcentaje_no') ///
+        (`porcentaje_centrocomercial') (`porcentaje_cine') ///
+        (`porcentaje_arteteatro') (`porcentaje_exhibicioncyt') (`porcentaje_parquereserva')
+}
+
+postclose `memofile'
+
+restore
+
+use "`resultados_apr7'", clear
+export excel using "`excel_file'", sheet("APR7") firstrow(variables) sheetmodify
+
+**********************************
+* APR11: Consumo de información de CTI según medio de acceso (solo año 2022 activo)
+**********************************
+
+use "Z:\Desktop\Proyecto UTAL\BD24_Encuesta Nacional de Percepción Social de la CTCI\BD procesada\BD EPSCT 2015-2018-2022 homologada.dta", clear
+
+preserve
+
+* Mantener solo registros de 2022
+keep if t == 2022
+
+* Inicializamos variables (borramos si ya existían)
+capture drop docu_cyt
+capture drop news_cyt
+capture drop radio_cyt
+capture drop socialnetwork_cyt
+capture drop talks_cyt
+
+* Creamos variables binarias
+gen docu_cyt = 0
+gen news_cyt = 0
+gen radio_cyt = 0
+gen socialnetwork_cyt = 0
+gen talks_cyt = 0
+
+* Codificamos tipo de acceso
+replace docu_cyt = 1 if Q_41_O1 == 3 | Q_41_O1 == 4   // Documentales
+replace news_cyt = 1 if Q_41_O2 == 3 | Q_41_O2 == 4   // Noticias
+replace radio_cyt = 1 if Q_41_O3 == 3 | Q_41_O3 == 4  // Radio
+replace socialnetwork_cyt = 1 if Q_41_O4 == 3 | Q_41_O4 == 4  // Redes sociales
+replace talks_cyt = 1 if Q_41_O5 == 3 | Q_41_O5 == 4   // Charlas
+
+* Capturamos codigos de Región
+levelsof Q_3, local(codigos_region)
+
+* Creamos archivo temporal de resultados
+tempfile resultados_apr11
+tempname memofile
+postfile `memofile' str40 Region Docu Noticias Radio RedSocial Charlas using "`resultados_apr11'"
+
+foreach codigo of local codigos_region {
+    quietly {
+        count if Q_3 == `codigo'
+        local total_region = r(N)
+
+        count if Q_3 == `codigo' & docu_cyt == 1
+        local docu = r(N)
+        count if Q_3 == `codigo' & news_cyt == 1
+        local news = r(N)
+        count if Q_3 == `codigo' & radio_cyt == 1
+        local radio = r(N)
+        count if Q_3 == `codigo' & socialnetwork_cyt == 1
+        local socialnetwork = r(N)
+        count if Q_3 == `codigo' & talks_cyt == 1
+        local talks = r(N)
+
+        local porcentaje_docu = (`docu' / `total_region') * 100
+        local porcentaje_news = (`news' / `total_region') * 100
+        local porcentaje_radio = (`radio' / `total_region') * 100
+        local porcentaje_socialnetwork = (`socialnetwork' / `total_region') * 100
+        local porcentaje_talks = (`talks' / `total_region') * 100
+
+        local nombre_region : label Q_3 `codigo'
+    }
+
+    post `memofile' ("`nombre_region'") ///
+        (`porcentaje_docu') (`porcentaje_news') (`porcentaje_radio') (`porcentaje_socialnetwork') (`porcentaje_talks')
+}
+
+postclose `memofile'
+
+restore
+
+use "`resultados_apr11'", clear
+export excel using "`excel_file'", sheet("APR11") firstrow(variables) sheetmodify
+
+
+
+**********************************
+* APR12: Participación en actividades de CTI (solo año 2022 activo)
+**********************************
+
+use "Z:\Desktop\Proyecto UTAL\BD24_Encuesta Nacional de Percepción Social de la CTCI\BD procesada\BD EPSCT 2015-2018-2022 homologada.dta", clear
+
+preserve
+
+* Mantener solo registros de 2022
+keep if t == 2022
+
+* Inicializamos variables (borramos si ya existían)
+capture drop actividad1_cti    // Escuchar sobre ministerio CyT
+capture drop actividad2_cti    // programa Explora
+capture drop actividad3_cti    // Programa Ciencia Publica
+
+* Creamos variables binarias
+gen actividad1_cti = 0
+gen actividad2_cti = 0
+gen actividad3_cti = 0
+
+* Codificamos
+replace actividad1_cti = 1 if T_Q_54_1 == 1
+replace actividad2_cti = 1 if T_Q_54_2 == 1
+replace actividad3_cti = 1 if T_Q_54_3 == 1
+
+* Capturamos codigos de Región
+levelsof Q_3, local(codigos_region)
+
+* Creamos archivo temporal de resultados para luego eportar
+tempfile resultados_apr12
+tempname memofile
+postfile `memofile' str40 Region Actividad1 Actividad2 Actividad3 using "`resultados_apr12'"
+
+foreach codigo of local codigos_region {
+    quietly {
+        count if Q_3 == `codigo'
+        local total_region = r(N)
+
+        count if Q_3 == `codigo' & actividad1_cti == 1
+        local act1 = r(N)
+
+        count if Q_3 == `codigo' & actividad2_cti == 1
+        local act2 = r(N)
+
+        count if Q_3 == `codigo' & actividad3_cti == 1
+        local act3 = r(N)
+
+        local porcentaje_act1 = (`act1' / `total_region') * 100
+        local porcentaje_act2 = (`act2' / `total_region') * 100
+        local porcentaje_act3 = (`act3' / `total_region') * 100
+
+        local nombre_region : label Q_3 `codigo'
+    }
+
+    post `memofile' ("`nombre_region'") (`porcentaje_act1') (`porcentaje_act2') (`porcentaje_act3')
+}
+
+postclose `memofile'
+
+restore
+
+use "`resultados_apr12'", clear
+export excel using "`excel_file'", sheet("APR12") firstrow(variables) sheetmodify
+
+

@@ -1,0 +1,879 @@
+<?xml version='1.0' encoding='utf-8'?>
+<gexf xmlns="http://www.gexf.net/1.2draft" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.gexf.net/1.2draft http://www.gexf.net/1.2draft/gexf.xsd" version="1.2">
+  <meta lastmodifieddate="2025-03-06">
+    <creator>NetworkX 3.4.2</creator>
+  </meta>
+  <graph defaultedgetype="undirected" mode="static" name="">
+    <attributes mode="static" class="node">
+      <attribute id="0" title="Links" type="double" />
+      <attribute id="1" title="Total link strength" type="double" />
+      <attribute id="2" title="Documents" type="double" />
+      <attribute id="3" title="Citations" type="double" />
+      <attribute id="4" title="Norm. citations" type="double" />
+      <attribute id="5" title="Avg. pub. year" type="double" />
+      <attribute id="6" title="Avg. citations" type="double" />
+      <attribute id="7" title="Avg. norm. citations" type="double" />
+    </attributes>
+    <nodes>
+      <node id="1" label="alemania">
+        <attvalues>
+          <attvalue for="0" value="7.0" />
+          <attvalue for="1" value="23.0" />
+          <attvalue for="2" value="13.0" />
+          <attvalue for="3" value="177.0" />
+          <attvalue for="4" value="1.9799" />
+          <attvalue for="5" value="2018.0" />
+          <attvalue for="6" value="13.6154" />
+          <attvalue for="7" value="0.1523" />
+        </attvalues>
+      </node>
+      <node id="2" label="arabia saudita">
+        <attvalues>
+          <attvalue for="0" value="2.0" />
+          <attvalue for="1" value="4.0" />
+          <attvalue for="2" value="2.0" />
+          <attvalue for="3" value="32.0" />
+          <attvalue for="4" value="0.358" />
+          <attvalue for="5" value="2018.0" />
+          <attvalue for="6" value="16.0" />
+          <attvalue for="7" value="0.179" />
+        </attvalues>
+      </node>
+      <node id="3" label="argentina">
+        <attvalues>
+          <attvalue for="0" value="10.0" />
+          <attvalue for="1" value="32.0" />
+          <attvalue for="2" value="18.0" />
+          <attvalue for="3" value="344.0" />
+          <attvalue for="4" value="3.848" />
+          <attvalue for="5" value="2018.0" />
+          <attvalue for="6" value="19.1111" />
+          <attvalue for="7" value="0.2138" />
+        </attvalues>
+      </node>
+      <node id="4" label="australia">
+        <attvalues>
+          <attvalue for="0" value="24.0" />
+          <attvalue for="1" value="48.0" />
+          <attvalue for="2" value="23.0" />
+          <attvalue for="3" value="2123.0" />
+          <attvalue for="4" value="23.7479" />
+          <attvalue for="5" value="2018.0" />
+          <attvalue for="6" value="92.3043" />
+          <attvalue for="7" value="1.0325" />
+        </attvalues>
+      </node>
+      <node id="5" label="austria">
+        <attvalues>
+          <attvalue for="0" value="2.0" />
+          <attvalue for="1" value="3.0" />
+          <attvalue for="2" value="2.0" />
+          <attvalue for="3" value="5.0" />
+          <attvalue for="4" value="0.0559" />
+          <attvalue for="5" value="2018.0" />
+          <attvalue for="6" value="2.5" />
+          <attvalue for="7" value="0.028" />
+        </attvalues>
+      </node>
+      <node id="6" label="bolivia">
+        <attvalues>
+          <attvalue for="0" value="1.0" />
+          <attvalue for="1" value="1.0" />
+          <attvalue for="2" value="1.0" />
+          <attvalue for="3" value="1.0" />
+          <attvalue for="4" value="0.0112" />
+          <attvalue for="5" value="2018.0" />
+          <attvalue for="6" value="1.0" />
+          <attvalue for="7" value="0.0112" />
+        </attvalues>
+      </node>
+      <node id="7" label="brasil">
+        <attvalues>
+          <attvalue for="0" value="12.0" />
+          <attvalue for="1" value="55.0" />
+          <attvalue for="2" value="36.0" />
+          <attvalue for="3" value="431.0" />
+          <attvalue for="4" value="4.8212" />
+          <attvalue for="5" value="2018.0" />
+          <attvalue for="6" value="11.9722" />
+          <attvalue for="7" value="0.1339" />
+        </attvalues>
+      </node>
+      <node id="8" label="bélgica">
+        <attvalues>
+          <attvalue for="0" value="9.0" />
+          <attvalue for="1" value="16.0" />
+          <attvalue for="2" value="7.0" />
+          <attvalue for="3" value="157.0" />
+          <attvalue for="4" value="1.7562" />
+          <attvalue for="5" value="2018.0" />
+          <attvalue for="6" value="22.4286" />
+          <attvalue for="7" value="0.2509" />
+        </attvalues>
+      </node>
+      <node id="9" label="canadá">
+        <attvalues>
+          <attvalue for="0" value="7.0" />
+          <attvalue for="1" value="16.0" />
+          <attvalue for="2" value="7.0" />
+          <attvalue for="3" value="49.0" />
+          <attvalue for="4" value="0.5481" />
+          <attvalue for="5" value="2018.0" />
+          <attvalue for="6" value="7.0" />
+          <attvalue for="7" value="0.0783" />
+        </attvalues>
+      </node>
+      <node id="11" label="catar">
+        <attvalues>
+          <attvalue for="0" value="3.0" />
+          <attvalue for="1" value="5.0" />
+          <attvalue for="2" value="3.0" />
+          <attvalue for="3" value="49.0" />
+          <attvalue for="4" value="0.5481" />
+          <attvalue for="5" value="2018.0" />
+          <attvalue for="6" value="16.3333" />
+          <attvalue for="7" value="0.1827" />
+        </attvalues>
+      </node>
+      <node id="12" label="china">
+        <attvalues>
+          <attvalue for="0" value="6.0" />
+          <attvalue for="1" value="13.0" />
+          <attvalue for="2" value="7.0" />
+          <attvalue for="3" value="116.0" />
+          <attvalue for="4" value="1.2976" />
+          <attvalue for="5" value="2018.0" />
+          <attvalue for="6" value="16.5714" />
+          <attvalue for="7" value="0.1854" />
+        </attvalues>
+      </node>
+      <node id="13" label="colombia">
+        <attvalues>
+          <attvalue for="0" value="11.0" />
+          <attvalue for="1" value="41.0" />
+          <attvalue for="2" value="19.0" />
+          <attvalue for="3" value="642.0" />
+          <attvalue for="4" value="7.1814" />
+          <attvalue for="5" value="2018.0" />
+          <attvalue for="6" value="33.7895" />
+          <attvalue for="7" value="0.378" />
+        </attvalues>
+      </node>
+      <node id="14" label="corea del sur">
+        <attvalues>
+          <attvalue for="0" value="13.0" />
+          <attvalue for="1" value="14.0" />
+          <attvalue for="2" value="3.0" />
+          <attvalue for="3" value="1634.0" />
+          <attvalue for="4" value="18.2779" />
+          <attvalue for="5" value="2018.0" />
+          <attvalue for="6" value="544.6667" />
+          <attvalue for="7" value="6.0926" />
+        </attvalues>
+      </node>
+      <node id="15" label="costa rica">
+        <attvalues>
+          <attvalue for="0" value="1.0" />
+          <attvalue for="1" value="1.0" />
+          <attvalue for="2" value="1.0" />
+          <attvalue for="3" value="6.0" />
+          <attvalue for="4" value="0.0671" />
+          <attvalue for="5" value="2018.0" />
+          <attvalue for="6" value="6.0" />
+          <attvalue for="7" value="0.0671" />
+        </attvalues>
+      </node>
+      <node id="16" label="cuba">
+        <attvalues>
+          <attvalue for="0" value="4.0" />
+          <attvalue for="1" value="4.0" />
+          <attvalue for="2" value="2.0" />
+          <attvalue for="3" value="123.0" />
+          <attvalue for="4" value="1.3759" />
+          <attvalue for="5" value="2018.0" />
+          <attvalue for="6" value="61.5" />
+          <attvalue for="7" value="0.6879" />
+        </attvalues>
+      </node>
+      <node id="17" label="dinamarca">
+        <attvalues>
+          <attvalue for="0" value="2.0" />
+          <attvalue for="1" value="3.0" />
+          <attvalue for="2" value="2.0" />
+          <attvalue for="3" value="7.0" />
+          <attvalue for="4" value="0.0783" />
+          <attvalue for="5" value="2018.0" />
+          <attvalue for="6" value="3.5" />
+          <attvalue for="7" value="0.0392" />
+        </attvalues>
+      </node>
+      <node id="18" label="ecuador">
+        <attvalues>
+          <attvalue for="0" value="6.0" />
+          <attvalue for="1" value="12.0" />
+          <attvalue for="2" value="6.0" />
+          <attvalue for="3" value="123.0" />
+          <attvalue for="4" value="1.3759" />
+          <attvalue for="5" value="2018.0" />
+          <attvalue for="6" value="20.5" />
+          <attvalue for="7" value="0.2293" />
+        </attvalues>
+      </node>
+      <node id="19" label="españa">
+        <attvalues>
+          <attvalue for="0" value="24.0" />
+          <attvalue for="1" value="172.0" />
+          <attvalue for="2" value="108.0" />
+          <attvalue for="3" value="3148.0" />
+          <attvalue for="4" value="35.2135" />
+          <attvalue for="5" value="2018.0" />
+          <attvalue for="6" value="29.1481" />
+          <attvalue for="7" value="0.3261" />
+        </attvalues>
+      </node>
+      <node id="20" label="estados unidos">
+        <attvalues>
+          <attvalue for="0" value="30.0" />
+          <attvalue for="1" value="100.0" />
+          <attvalue for="2" value="49.0" />
+          <attvalue for="3" value="21273.0" />
+          <attvalue for="4" value="237.9595" />
+          <attvalue for="5" value="2018.0" />
+          <attvalue for="6" value="434.1429" />
+          <attvalue for="7" value="4.8563" />
+        </attvalues>
+      </node>
+      <node id="21" label="etiopía">
+        <attvalues>
+          <attvalue for="0" value="11.0" />
+          <attvalue for="1" value="11.0" />
+          <attvalue for="2" value="1.0" />
+          <attvalue for="3" value="1596.0" />
+          <attvalue for="4" value="17.8528" />
+          <attvalue for="5" value="2018.0" />
+          <attvalue for="6" value="1596.0" />
+          <attvalue for="7" value="17.8528" />
+        </attvalues>
+      </node>
+      <node id="22" label="filipinas">
+        <attvalues>
+          <attvalue for="0" value="2.0" />
+          <attvalue for="1" value="2.0" />
+          <attvalue for="2" value="1.0" />
+          <attvalue for="3" value="30.0" />
+          <attvalue for="4" value="0.3356" />
+          <attvalue for="5" value="2018.0" />
+          <attvalue for="6" value="30.0" />
+          <attvalue for="7" value="0.3356" />
+        </attvalues>
+      </node>
+      <node id="23" label="francia">
+        <attvalues>
+          <attvalue for="0" value="8.0" />
+          <attvalue for="1" value="18.0" />
+          <attvalue for="2" value="10.0" />
+          <attvalue for="3" value="146.0" />
+          <attvalue for="4" value="1.6332" />
+          <attvalue for="5" value="2018.0" />
+          <attvalue for="6" value="14.6" />
+          <attvalue for="7" value="0.1633" />
+        </attvalues>
+      </node>
+      <node id="24" label="grecia">
+        <attvalues>
+          <attvalue for="0" value="3.0" />
+          <attvalue for="1" value="3.0" />
+          <attvalue for="2" value="1.0" />
+          <attvalue for="3" value="30.0" />
+          <attvalue for="4" value="0.3356" />
+          <attvalue for="5" value="2018.0" />
+          <attvalue for="6" value="30.0" />
+          <attvalue for="7" value="0.3356" />
+        </attvalues>
+      </node>
+      <node id="25" label="india">
+        <attvalues>
+          <attvalue for="0" value="1.0" />
+          <attvalue for="1" value="2.0" />
+          <attvalue for="2" value="2.0" />
+          <attvalue for="3" value="15.0" />
+          <attvalue for="4" value="0.1678" />
+          <attvalue for="5" value="2018.0" />
+          <attvalue for="6" value="7.5" />
+          <attvalue for="7" value="0.0839" />
+        </attvalues>
+      </node>
+      <node id="26" label="irlanda">
+        <attvalues>
+          <attvalue for="0" value="3.0" />
+          <attvalue for="1" value="3.0" />
+          <attvalue for="2" value="1.0" />
+          <attvalue for="3" value="56.0" />
+          <attvalue for="4" value="0.6264" />
+          <attvalue for="5" value="2018.0" />
+          <attvalue for="6" value="56.0" />
+          <attvalue for="7" value="0.6264" />
+        </attvalues>
+      </node>
+      <node id="27" label="irán">
+        <attvalues>
+          <attvalue for="0" value="15.0" />
+          <attvalue for="1" value="23.0" />
+          <attvalue for="2" value="7.0" />
+          <attvalue for="3" value="1639.0" />
+          <attvalue for="4" value="18.3338" />
+          <attvalue for="5" value="2018.0" />
+          <attvalue for="6" value="234.1429" />
+          <attvalue for="7" value="2.6191" />
+        </attvalues>
+      </node>
+      <node id="28" label="italia">
+        <attvalues>
+          <attvalue for="0" value="18.0" />
+          <attvalue for="1" value="27.0" />
+          <attvalue for="2" value="8.0" />
+          <attvalue for="3" value="1807.0" />
+          <attvalue for="4" value="20.2131" />
+          <attvalue for="5" value="2018.0" />
+          <attvalue for="6" value="225.875" />
+          <attvalue for="7" value="2.5266" />
+        </attvalues>
+      </node>
+      <node id="29" label="japón">
+        <attvalues>
+          <attvalue for="0" value="16.0" />
+          <attvalue for="1" value="19.0" />
+          <attvalue for="2" value="3.0" />
+          <attvalue for="3" value="1670.0" />
+          <attvalue for="4" value="18.6806" />
+          <attvalue for="5" value="2018.0" />
+          <attvalue for="6" value="556.6667" />
+          <attvalue for="7" value="6.2269" />
+        </attvalues>
+      </node>
+      <node id="30" label="jordania">
+        <attvalues>
+          <attvalue for="0" value="11.0" />
+          <attvalue for="1" value="11.0" />
+          <attvalue for="2" value="1.0" />
+          <attvalue for="3" value="1596.0" />
+          <attvalue for="4" value="17.8528" />
+          <attvalue for="5" value="2018.0" />
+          <attvalue for="6" value="1596.0" />
+          <attvalue for="7" value="17.8528" />
+        </attvalues>
+      </node>
+      <node id="31" label="kenia">
+        <attvalues>
+          <attvalue for="0" value="3.0" />
+          <attvalue for="1" value="3.0" />
+          <attvalue for="2" value="1.0" />
+          <attvalue for="3" value="4.0" />
+          <attvalue for="4" value="0.0447" />
+          <attvalue for="5" value="2018.0" />
+          <attvalue for="6" value="4.0" />
+          <attvalue for="7" value="0.0447" />
+        </attvalues>
+      </node>
+      <node id="32" label="malasia">
+        <attvalues>
+          <attvalue for="0" value="12.0" />
+          <attvalue for="1" value="13.0" />
+          <attvalue for="2" value="2.0" />
+          <attvalue for="3" value="1609.0" />
+          <attvalue for="4" value="17.9983" />
+          <attvalue for="5" value="2018.0" />
+          <attvalue for="6" value="804.5" />
+          <attvalue for="7" value="8.9991" />
+        </attvalues>
+      </node>
+      <node id="33" label="maule">
+        <attvalues>
+          <attvalue for="0" value="48.0" />
+          <attvalue for="1" value="425.0" />
+          <attvalue for="2" value="294.0" />
+          <attvalue for="3" value="5501.0" />
+          <attvalue for="4" value="61.5341" />
+          <attvalue for="5" value="2018.0" />
+          <attvalue for="6" value="18.7109" />
+          <attvalue for="7" value="0.2093" />
+        </attvalues>
+      </node>
+      <node id="34" label="méxico">
+        <attvalues>
+          <attvalue for="0" value="10.0" />
+          <attvalue for="1" value="23.0" />
+          <attvalue for="2" value="10.0" />
+          <attvalue for="3" value="143.0" />
+          <attvalue for="4" value="1.5996" />
+          <attvalue for="5" value="2018.0" />
+          <attvalue for="6" value="14.3" />
+          <attvalue for="7" value="0.16" />
+        </attvalues>
+      </node>
+      <node id="35" label="netherlands">
+        <attvalues>
+          <attvalue for="0" value="14.0" />
+          <attvalue for="1" value="18.0" />
+          <attvalue for="2" value="5.0" />
+          <attvalue for="3" value="1630.0" />
+          <attvalue for="4" value="18.2332" />
+          <attvalue for="5" value="2018.0" />
+          <attvalue for="6" value="326.0" />
+          <attvalue for="7" value="3.6466" />
+        </attvalues>
+      </node>
+      <node id="36" label="nigeria">
+        <attvalues>
+          <attvalue for="0" value="11.0" />
+          <attvalue for="1" value="11.0" />
+          <attvalue for="2" value="1.0" />
+          <attvalue for="3" value="1596.0" />
+          <attvalue for="4" value="17.8528" />
+          <attvalue for="5" value="2018.0" />
+          <attvalue for="6" value="1596.0" />
+          <attvalue for="7" value="17.8528" />
+        </attvalues>
+      </node>
+      <node id="37" label="nueva zelanda">
+        <attvalues>
+          <attvalue for="0" value="3.0" />
+          <attvalue for="1" value="6.0" />
+          <attvalue for="2" value="4.0" />
+          <attvalue for="3" value="55.0" />
+          <attvalue for="4" value="0.6152" />
+          <attvalue for="5" value="2018.0" />
+          <attvalue for="6" value="13.75" />
+          <attvalue for="7" value="0.1538" />
+        </attvalues>
+      </node>
+      <node id="38" label="paraguay">
+        <attvalues>
+          <attvalue for="0" value="4.0" />
+          <attvalue for="1" value="15.0" />
+          <attvalue for="2" value="10.0" />
+          <attvalue for="3" value="33.0" />
+          <attvalue for="4" value="0.3691" />
+          <attvalue for="5" value="2018.0" />
+          <attvalue for="6" value="3.3" />
+          <attvalue for="7" value="0.0369" />
+        </attvalues>
+      </node>
+      <node id="39" label="perú">
+        <attvalues>
+          <attvalue for="0" value="8.0" />
+          <attvalue for="1" value="23.0" />
+          <attvalue for="2" value="13.0" />
+          <attvalue for="3" value="57.0" />
+          <attvalue for="4" value="0.6376" />
+          <attvalue for="5" value="2018.0" />
+          <attvalue for="6" value="4.3846" />
+          <attvalue for="7" value="0.049" />
+        </attvalues>
+      </node>
+      <node id="40" label="polonia">
+        <attvalues>
+          <attvalue for="0" value="3.0" />
+          <attvalue for="1" value="3.0" />
+          <attvalue for="2" value="1.0" />
+          <attvalue for="3" value="50.0" />
+          <attvalue for="4" value="0.5593" />
+          <attvalue for="5" value="2018.0" />
+          <attvalue for="6" value="50.0" />
+          <attvalue for="7" value="0.5593" />
+        </attvalues>
+      </node>
+      <node id="41" label="portugal">
+        <attvalues>
+          <attvalue for="0" value="14.0" />
+          <attvalue for="1" value="27.0" />
+          <attvalue for="2" value="9.0" />
+          <attvalue for="3" value="1844.0" />
+          <attvalue for="4" value="20.627" />
+          <attvalue for="5" value="2018.0" />
+          <attvalue for="6" value="204.8889" />
+          <attvalue for="7" value="2.2919" />
+        </attvalues>
+      </node>
+      <node id="42" label="reino unido">
+        <attvalues>
+          <attvalue for="0" value="15.0" />
+          <attvalue for="1" value="61.0" />
+          <attvalue for="2" value="30.0" />
+          <attvalue for="3" value="423.0" />
+          <attvalue for="4" value="4.7317" />
+          <attvalue for="5" value="2018.0" />
+          <attvalue for="6" value="14.1" />
+          <attvalue for="7" value="0.1577" />
+        </attvalues>
+      </node>
+      <node id="43" label="rumania">
+        <attvalues>
+          <attvalue for="0" value="2.0" />
+          <attvalue for="1" value="3.0" />
+          <attvalue for="2" value="2.0" />
+          <attvalue for="3" value="2.0" />
+          <attvalue for="4" value="0.0224" />
+          <attvalue for="5" value="2018.0" />
+          <attvalue for="6" value="1.0" />
+          <attvalue for="7" value="0.0112" />
+        </attvalues>
+      </node>
+      <node id="44" label="rusia">
+        <attvalues>
+          <attvalue for="0" value="3.0" />
+          <attvalue for="1" value="5.0" />
+          <attvalue for="2" value="2.0" />
+          <attvalue for="3" value="19.0" />
+          <attvalue for="4" value="0.2125" />
+          <attvalue for="5" value="2018.0" />
+          <attvalue for="6" value="9.5" />
+          <attvalue for="7" value="0.1063" />
+        </attvalues>
+      </node>
+      <node id="45" label="serbia">
+        <attvalues>
+          <attvalue for="0" value="1.0" />
+          <attvalue for="1" value="1.0" />
+          <attvalue for="2" value="1.0" />
+          <attvalue for="3" value="23.0" />
+          <attvalue for="4" value="0.2573" />
+          <attvalue for="5" value="2018.0" />
+          <attvalue for="6" value="23.0" />
+          <attvalue for="7" value="0.2573" />
+        </attvalues>
+      </node>
+      <node id="46" label="siria">
+        <attvalues>
+          <attvalue for="0" value="2.0" />
+          <attvalue for="1" value="2.0" />
+          <attvalue for="2" value="1.0" />
+          <attvalue for="3" value="42.0" />
+          <attvalue for="4" value="0.4698" />
+          <attvalue for="5" value="2018.0" />
+          <attvalue for="6" value="42.0" />
+          <attvalue for="7" value="0.4698" />
+        </attvalues>
+      </node>
+      <node id="47" label="sudáfrica">
+        <attvalues>
+          <attvalue for="0" value="4.0" />
+          <attvalue for="1" value="8.0" />
+          <attvalue for="2" value="3.0" />
+          <attvalue for="3" value="38.0" />
+          <attvalue for="4" value="0.4251" />
+          <attvalue for="5" value="2018.0" />
+          <attvalue for="6" value="12.6667" />
+          <attvalue for="7" value="0.1417" />
+        </attvalues>
+      </node>
+      <node id="48" label="suecia">
+        <attvalues>
+          <attvalue for="0" value="3.0" />
+          <attvalue for="1" value="3.0" />
+          <attvalue for="2" value="1.0" />
+          <attvalue for="3" value="98.0" />
+          <attvalue for="4" value="1.0962" />
+          <attvalue for="5" value="2018.0" />
+          <attvalue for="6" value="98.0" />
+          <attvalue for="7" value="1.0962" />
+        </attvalues>
+      </node>
+      <node id="49" label="suiza">
+        <attvalues>
+          <attvalue for="0" value="4.0" />
+          <attvalue for="1" value="21.0" />
+          <attvalue for="2" value="11.0" />
+          <attvalue for="3" value="80.0" />
+          <attvalue for="4" value="0.8949" />
+          <attvalue for="5" value="2018.0" />
+          <attvalue for="6" value="7.2727" />
+          <attvalue for="7" value="0.0814" />
+        </attvalues>
+      </node>
+      <node id="50" label="turquía">
+        <attvalues>
+          <attvalue for="0" value="2.0" />
+          <attvalue for="1" value="2.0" />
+          <attvalue for="2" value="1.0" />
+          <attvalue for="3" value="12.0" />
+          <attvalue for="4" value="0.1342" />
+          <attvalue for="5" value="2018.0" />
+          <attvalue for="6" value="12.0" />
+          <attvalue for="7" value="0.1342" />
+        </attvalues>
+      </node>
+      <node id="51" label="túnez">
+        <attvalues>
+          <attvalue for="0" value="3.0" />
+          <attvalue for="1" value="4.0" />
+          <attvalue for="2" value="2.0" />
+          <attvalue for="3" value="51.0" />
+          <attvalue for="4" value="0.5705" />
+          <attvalue for="5" value="2018.0" />
+          <attvalue for="6" value="25.5" />
+          <attvalue for="7" value="0.2852" />
+        </attvalues>
+      </node>
+      <node id="52" label="uganda">
+        <attvalues>
+          <attvalue for="0" value="3.0" />
+          <attvalue for="1" value="5.0" />
+          <attvalue for="2" value="2.0" />
+          <attvalue for="3" value="13.0" />
+          <attvalue for="4" value="0.1454" />
+          <attvalue for="5" value="2018.0" />
+          <attvalue for="6" value="6.5" />
+          <attvalue for="7" value="0.0727" />
+        </attvalues>
+      </node>
+      <node id="53" label="uruguay">
+        <attvalues>
+          <attvalue for="0" value="5.0" />
+          <attvalue for="1" value="13.0" />
+          <attvalue for="2" value="6.0" />
+          <attvalue for="3" value="75.0" />
+          <attvalue for="4" value="0.8389" />
+          <attvalue for="5" value="2018.0" />
+          <attvalue for="6" value="12.5" />
+          <attvalue for="7" value="0.1398" />
+        </attvalues>
+      </node>
+      <node id="54" label="venezuela">
+        <attvalues>
+          <attvalue for="0" value="3.0" />
+          <attvalue for="1" value="3.0" />
+          <attvalue for="2" value="1.0" />
+          <attvalue for="3" value="7.0" />
+          <attvalue for="4" value="0.0783" />
+          <attvalue for="5" value="2018.0" />
+          <attvalue for="6" value="7.0" />
+          <attvalue for="7" value="0.0783" />
+        </attvalues>
+      </node>
+    </nodes>
+    <edges>
+      <edge source="1" target="2" id="0" weight="2.0" />
+      <edge source="1" target="7" id="1" weight="3.0" />
+      <edge source="1" target="11" id="2" weight="1.0" />
+      <edge source="1" target="17" id="3" weight="1.0" />
+      <edge source="1" target="27" id="4" weight="1.0" />
+      <edge source="1" target="33" id="5" weight="13.0" />
+      <edge source="1" target="35" id="6" weight="2.0" />
+      <edge source="2" target="33" id="7" weight="2.0" />
+      <edge source="3" target="4" id="8" weight="1.0" />
+      <edge source="3" target="8" id="9" weight="1.0" />
+      <edge source="3" target="9" id="10" weight="1.0" />
+      <edge source="3" target="19" id="11" weight="5.0" />
+      <edge source="3" target="20" id="12" weight="2.0" />
+      <edge source="3" target="28" id="13" weight="1.0" />
+      <edge source="3" target="29" id="14" weight="1.0" />
+      <edge source="3" target="33" id="15" weight="17.0" />
+      <edge source="3" target="34" id="16" weight="1.0" />
+      <edge source="3" target="42" id="17" weight="2.0" />
+      <edge source="4" target="7" id="18" weight="1.0" />
+      <edge source="4" target="8" id="19" weight="2.0" />
+      <edge source="4" target="13" id="20" weight="1.0" />
+      <edge source="4" target="14" id="21" weight="1.0" />
+      <edge source="4" target="19" id="22" weight="2.0" />
+      <edge source="4" target="20" id="23" weight="3.0" />
+      <edge source="4" target="21" id="24" weight="1.0" />
+      <edge source="4" target="22" id="25" weight="1.0" />
+      <edge source="4" target="23" id="26" weight="1.0" />
+      <edge source="4" target="27" id="27" weight="1.0" />
+      <edge source="4" target="28" id="28" weight="1.0" />
+      <edge source="4" target="29" id="29" weight="1.0" />
+      <edge source="4" target="30" id="30" weight="1.0" />
+      <edge source="4" target="32" id="31" weight="2.0" />
+      <edge source="4" target="33" id="32" weight="20.0" />
+      <edge source="4" target="35" id="33" weight="1.0" />
+      <edge source="4" target="36" id="34" weight="1.0" />
+      <edge source="4" target="37" id="35" weight="1.0" />
+      <edge source="4" target="39" id="36" weight="1.0" />
+      <edge source="4" target="41" id="37" weight="1.0" />
+      <edge source="4" target="42" id="38" weight="1.0" />
+      <edge source="4" target="47" id="39" weight="1.0" />
+      <edge source="4" target="53" id="40" weight="1.0" />
+      <edge source="5" target="23" id="41" weight="1.0" />
+      <edge source="5" target="33" id="42" weight="2.0" />
+      <edge source="6" target="33" id="43" weight="1.0" />
+      <edge source="7" target="8" id="44" weight="2.0" />
+      <edge source="7" target="13" id="45" weight="1.0" />
+      <edge source="7" target="19" id="46" weight="2.0" />
+      <edge source="7" target="20" id="47" weight="4.0" />
+      <edge source="7" target="28" id="48" weight="1.0" />
+      <edge source="7" target="33" id="49" weight="34.0" />
+      <edge source="7" target="34" id="50" weight="1.0" />
+      <edge source="7" target="39" id="51" weight="2.0" />
+      <edge source="7" target="42" id="52" weight="2.0" />
+      <edge source="7" target="53" id="53" weight="2.0" />
+      <edge source="8" target="16" id="54" weight="1.0" />
+      <edge source="8" target="18" id="55" weight="1.0" />
+      <edge source="8" target="19" id="56" weight="1.0" />
+      <edge source="8" target="20" id="57" weight="1.0" />
+      <edge source="8" target="33" id="58" weight="6.0" />
+      <edge source="8" target="42" id="59" weight="1.0" />
+      <edge source="9" target="12" id="60" weight="1.0" />
+      <edge source="9" target="14" id="61" weight="1.0" />
+      <edge source="9" target="19" id="62" weight="1.0" />
+      <edge source="9" target="20" id="63" weight="3.0" />
+      <edge source="9" target="33" id="64" weight="7.0" />
+      <edge source="9" target="47" id="65" weight="2.0" />
+      <edge source="11" target="33" id="66" weight="3.0" />
+      <edge source="11" target="50" id="67" weight="1.0" />
+      <edge source="12" target="19" id="68" weight="1.0" />
+      <edge source="12" target="24" id="69" weight="1.0" />
+      <edge source="12" target="28" id="70" weight="1.0" />
+      <edge source="12" target="33" id="71" weight="7.0" />
+      <edge source="12" target="42" id="72" weight="2.0" />
+      <edge source="13" target="19" id="73" weight="8.0" />
+      <edge source="13" target="20" id="74" weight="3.0" />
+      <edge source="13" target="26" id="75" weight="1.0" />
+      <edge source="13" target="33" id="76" weight="19.0" />
+      <edge source="13" target="34" id="77" weight="1.0" />
+      <edge source="13" target="39" id="78" weight="4.0" />
+      <edge source="13" target="42" id="79" weight="1.0" />
+      <edge source="13" target="53" id="80" weight="1.0" />
+      <edge source="13" target="54" id="81" weight="1.0" />
+      <edge source="14" target="20" id="82" weight="1.0" />
+      <edge source="14" target="21" id="83" weight="1.0" />
+      <edge source="14" target="27" id="84" weight="1.0" />
+      <edge source="14" target="28" id="85" weight="1.0" />
+      <edge source="14" target="29" id="86" weight="1.0" />
+      <edge source="14" target="30" id="87" weight="1.0" />
+      <edge source="14" target="32" id="88" weight="1.0" />
+      <edge source="14" target="33" id="89" weight="2.0" />
+      <edge source="14" target="35" id="90" weight="1.0" />
+      <edge source="14" target="36" id="91" weight="1.0" />
+      <edge source="14" target="41" id="92" weight="1.0" />
+      <edge source="15" target="33" id="93" weight="1.0" />
+      <edge source="16" target="18" id="94" weight="1.0" />
+      <edge source="16" target="20" id="95" weight="1.0" />
+      <edge source="16" target="33" id="96" weight="1.0" />
+      <edge source="17" target="33" id="97" weight="2.0" />
+      <edge source="18" target="19" id="98" weight="2.0" />
+      <edge source="18" target="20" id="99" weight="2.0" />
+      <edge source="18" target="33" id="100" weight="5.0" />
+      <edge source="18" target="34" id="101" weight="1.0" />
+      <edge source="19" target="20" id="102" weight="11.0" />
+      <edge source="19" target="23" id="103" weight="1.0" />
+      <edge source="19" target="26" id="104" weight="1.0" />
+      <edge source="19" target="28" id="105" weight="2.0" />
+      <edge source="19" target="29" id="106" weight="1.0" />
+      <edge source="19" target="33" id="107" weight="105.0" />
+      <edge source="19" target="34" id="108" weight="5.0" />
+      <edge source="19" target="37" id="109" weight="1.0" />
+      <edge source="19" target="39" id="110" weight="1.0" />
+      <edge source="19" target="41" id="111" weight="7.0" />
+      <edge source="19" target="42" id="112" weight="8.0" />
+      <edge source="19" target="43" id="113" weight="1.0" />
+      <edge source="19" target="44" id="114" weight="1.0" />
+      <edge source="19" target="48" id="115" weight="1.0" />
+      <edge source="19" target="51" id="116" weight="1.0" />
+      <edge source="19" target="53" id="117" weight="3.0" />
+      <edge source="20" target="21" id="118" weight="1.0" />
+      <edge source="20" target="23" id="119" weight="1.0" />
+      <edge source="20" target="27" id="120" weight="1.0" />
+      <edge source="20" target="28" id="121" weight="3.0" />
+      <edge source="20" target="29" id="122" weight="2.0" />
+      <edge source="20" target="30" id="123" weight="1.0" />
+      <edge source="20" target="31" id="124" weight="1.0" />
+      <edge source="20" target="32" id="125" weight="1.0" />
+      <edge source="20" target="33" id="126" weight="40.0" />
+      <edge source="20" target="34" id="127" weight="2.0" />
+      <edge source="20" target="35" id="128" weight="1.0" />
+      <edge source="20" target="36" id="129" weight="1.0" />
+      <edge source="20" target="39" id="130" weight="1.0" />
+      <edge source="20" target="40" id="131" weight="1.0" />
+      <edge source="20" target="41" id="132" weight="1.0" />
+      <edge source="20" target="42" id="133" weight="4.0" />
+      <edge source="20" target="47" id="134" weight="2.0" />
+      <edge source="20" target="48" id="135" weight="1.0" />
+      <edge source="20" target="49" id="136" weight="2.0" />
+      <edge source="20" target="52" id="137" weight="2.0" />
+      <edge source="21" target="27" id="138" weight="1.0" />
+      <edge source="21" target="28" id="139" weight="1.0" />
+      <edge source="21" target="29" id="140" weight="1.0" />
+      <edge source="21" target="30" id="141" weight="1.0" />
+      <edge source="21" target="32" id="142" weight="1.0" />
+      <edge source="21" target="35" id="143" weight="1.0" />
+      <edge source="21" target="36" id="144" weight="1.0" />
+      <edge source="21" target="41" id="145" weight="1.0" />
+      <edge source="22" target="42" id="146" weight="1.0" />
+      <edge source="23" target="29" id="147" weight="1.0" />
+      <edge source="23" target="33" id="148" weight="10.0" />
+      <edge source="23" target="35" id="149" weight="1.0" />
+      <edge source="23" target="44" id="150" weight="2.0" />
+      <edge source="24" target="28" id="151" weight="1.0" />
+      <edge source="24" target="33" id="152" weight="1.0" />
+      <edge source="25" target="33" id="153" weight="2.0" />
+      <edge source="26" target="33" id="154" weight="1.0" />
+      <edge source="27" target="28" id="155" weight="1.0" />
+      <edge source="27" target="29" id="156" weight="1.0" />
+      <edge source="27" target="30" id="157" weight="1.0" />
+      <edge source="27" target="32" id="158" weight="1.0" />
+      <edge source="27" target="33" id="159" weight="6.0" />
+      <edge source="27" target="35" id="160" weight="1.0" />
+      <edge source="27" target="36" id="161" weight="1.0" />
+      <edge source="27" target="38" id="162" weight="3.0" />
+      <edge source="27" target="41" id="163" weight="1.0" />
+      <edge source="27" target="42" id="164" weight="2.0" />
+      <edge source="28" target="29" id="165" weight="2.0" />
+      <edge source="28" target="30" id="166" weight="1.0" />
+      <edge source="28" target="32" id="167" weight="1.0" />
+      <edge source="28" target="33" id="168" weight="6.0" />
+      <edge source="28" target="35" id="169" weight="1.0" />
+      <edge source="28" target="36" id="170" weight="1.0" />
+      <edge source="28" target="41" id="171" weight="1.0" />
+      <edge source="28" target="42" id="172" weight="1.0" />
+      <edge source="29" target="30" id="173" weight="1.0" />
+      <edge source="29" target="32" id="174" weight="1.0" />
+      <edge source="29" target="33" id="175" weight="2.0" />
+      <edge source="29" target="35" id="176" weight="1.0" />
+      <edge source="29" target="36" id="177" weight="1.0" />
+      <edge source="29" target="41" id="178" weight="1.0" />
+      <edge source="29" target="42" id="179" weight="1.0" />
+      <edge source="30" target="32" id="180" weight="1.0" />
+      <edge source="30" target="35" id="181" weight="1.0" />
+      <edge source="30" target="36" id="182" weight="1.0" />
+      <edge source="30" target="41" id="183" weight="1.0" />
+      <edge source="31" target="33" id="184" weight="1.0" />
+      <edge source="31" target="52" id="185" weight="1.0" />
+      <edge source="32" target="33" id="186" weight="1.0" />
+      <edge source="32" target="35" id="187" weight="1.0" />
+      <edge source="32" target="36" id="188" weight="1.0" />
+      <edge source="32" target="41" id="189" weight="1.0" />
+      <edge source="33" target="34" id="190" weight="9.0" />
+      <edge source="33" target="35" id="191" weight="4.0" />
+      <edge source="33" target="37" id="192" weight="4.0" />
+      <edge source="33" target="38" id="193" weight="10.0" />
+      <edge source="33" target="39" id="194" weight="12.0" />
+      <edge source="33" target="40" id="195" weight="1.0" />
+      <edge source="33" target="41" id="196" weight="8.0" />
+      <edge source="33" target="42" id="197" weight="27.0" />
+      <edge source="33" target="43" id="198" weight="2.0" />
+      <edge source="33" target="44" id="199" weight="2.0" />
+      <edge source="33" target="45" id="200" weight="1.0" />
+      <edge source="33" target="46" id="201" weight="1.0" />
+      <edge source="33" target="47" id="202" weight="3.0" />
+      <edge source="33" target="48" id="203" weight="1.0" />
+      <edge source="33" target="49" id="204" weight="11.0" />
+      <edge source="33" target="50" id="205" weight="1.0" />
+      <edge source="33" target="51" id="206" weight="2.0" />
+      <edge source="33" target="52" id="207" weight="2.0" />
+      <edge source="33" target="53" id="208" weight="6.0" />
+      <edge source="33" target="54" id="209" weight="1.0" />
+      <edge source="34" target="38" id="210" weight="1.0" />
+      <edge source="34" target="39" id="211" weight="1.0" />
+      <edge source="34" target="54" id="212" weight="1.0" />
+      <edge source="35" target="36" id="213" weight="1.0" />
+      <edge source="35" target="41" id="214" weight="1.0" />
+      <edge source="36" target="41" id="215" weight="1.0" />
+      <edge source="38" target="39" id="216" weight="1.0" />
+      <edge source="40" target="49" id="217" weight="1.0" />
+      <edge source="41" target="42" id="218" weight="1.0" />
+      <edge source="42" target="49" id="219" weight="7.0" />
+      <edge source="46" target="51" id="220" weight="1.0" />
+    </edges>
+  </graph>
+</gexf>

@@ -1,0 +1,1316 @@
+﻿{
+	"network": {
+		"items": [
+			{
+				"id": 12,
+				"label": "SILVA CRISTIAN",
+				"x": 0.2449,
+				"y": 0.7917,
+				"cluster": 4,
+				"weights": {
+					"Links": 5.0000
+				}
+			},
+			{
+				"id": 247,
+				"label": "ALVARO PATRICIO ESPEJO PINA",
+				"x": 0.3336,
+				"y": 0.7242,
+				"cluster": 5,
+				"weights": {
+					"Links": 3.0000
+				}
+			},
+			{
+				"id": 282,
+				"label": "NEOS LTDA.",
+				"x": -0.6699,
+				"y": 0.2413,
+				"cluster": 1,
+				"weights": {
+					"Links": 4.0000
+				}
+			},
+			{
+				"id": 306,
+				"label": "LABORATORIO PASTEUR S.A.",
+				"x": 0.8759,
+				"y": 0.0666,
+				"cluster": 9,
+				"weights": {
+					"Links": 3.0000
+				}
+			},
+			{
+				"id": 398,
+				"label": "UNIVERSIDAD DE CHILE",
+				"x": -0.4009,
+				"y": 0.1722,
+				"cluster": 3,
+				"weights": {
+					"Links": 11.0000
+				}
+			},
+			{
+				"id": 401,
+				"label": "MIGUEL NICOLAS HERRERA MARCHANT",
+				"x": -0.1390,
+				"y": -0.5445,
+				"cluster": 8,
+				"weights": {
+					"Links": 3.0000
+				}
+			},
+			{
+				"id": 403,
+				"label": "UNIVERSIDAD DE PLAYA ANCHA",
+				"x": -0.6767,
+				"y": 0.2256,
+				"cluster": 1,
+				"weights": {
+					"Links": 4.0000
+				}
+			},
+			{
+				"id": 409,
+				"label": "FUNDACION COPEC - UNIVERSIDAD CATOLICA",
+				"x": 0.0017,
+				"y": 0.0520,
+				"cluster": 3,
+				"weights": {
+					"Links": 5.0000
+				}
+			},
+			{
+				"id": 433,
+				"label": "ING. Y DESARROLLO TECN. S.A.",
+				"x": -0.6148,
+				"y": 0.3777,
+				"cluster": 3,
+				"weights": {
+					"Links": 3.0000
+				}
+			},
+			{
+				"id": 522,
+				"label": "UNIVERSIDAD DIEGO PORTALES",
+				"x": -0.7527,
+				"y": 0.3855,
+				"cluster": 13,
+				"weights": {
+					"Links": 2.0000
+				}
+			},
+			{
+				"id": 591,
+				"label": "FERNANDO TOMAS RUIZ URIOSTE",
+				"x": -0.0888,
+				"y": -0.5790,
+				"cluster": 6,
+				"weights": {
+					"Links": 5.0000
+				}
+			},
+			{
+				"id": 610,
+				"label": "UNIVERSIDAD DE LOS ANDES",
+				"x": -0.1431,
+				"y": 0.4034,
+				"cluster": 12,
+				"weights": {
+					"Links": 2.0000
+				}
+			},
+			{
+				"id": 617,
+				"label": "UNIVERSIDAD DEL BIO BIO",
+				"x": 0.8719,
+				"y": -0.3260,
+				"cluster": 15,
+				"weights": {
+					"Links": 2.0000
+				}
+			},
+			{
+				"id": 666,
+				"label": "PONTIFICIA UNIVERSIDAD CATOLICA DE VALPARAISO",
+				"x": 0.0351,
+				"y": 0.1446,
+				"cluster": 12,
+				"weights": {
+					"Links": 6.0000
+				}
+			},
+			{
+				"id": 712,
+				"label": "CANALES DANIEL",
+				"x": 0.2050,
+				"y": 0.8003,
+				"cluster": 4,
+				"weights": {
+					"Links": 5.0000
+				}
+			},
+			{
+				"id": 765,
+				"label": "ARTURO ANDRES TORRES CORTES",
+				"x": -1.0191,
+				"y": 0.5459,
+				"cluster": 13,
+				"weights": {
+					"Links": 1.0000
+				}
+			},
+			{
+				"id": 825,
+				"label": "SOC.DE FOM.AGR.TEMUCO",
+				"x": 0.7215,
+				"y": -0.3305,
+				"cluster": 2,
+				"weights": {
+					"Links": 4.0000
+				}
+			},
+			{
+				"id": 834,
+				"label": "DURAPLAST LTDA",
+				"x": 0.8810,
+				"y": 0.0395,
+				"cluster": 9,
+				"weights": {
+					"Links": 3.0000
+				}
+			},
+			{
+				"id": 914,
+				"label": "JAVIERA VALDES MIRANDA",
+				"x": -0.1763,
+				"y": -0.5631,
+				"cluster": 6,
+				"weights": {
+					"Links": 5.0000
+				}
+			},
+			{
+				"id": 930,
+				"label": "CORPORACION NACIONAL DEL COBRE DE CHILE",
+				"x": 0.0731,
+				"y": 0.0914,
+				"cluster": 18,
+				"weights": {
+					"Links": 2.0000
+				}
+			},
+			{
+				"id": 951,
+				"label": "DIAZ BORIS",
+				"x": 0.2797,
+				"y": 0.7801,
+				"cluster": 4,
+				"weights": {
+					"Links": 5.0000
+				}
+			},
+			{
+				"id": 983,
+				"label": "MARIA CECILIA HERNANDEZ VERA",
+				"x": -1.2535,
+				"y": -0.5087,
+				"cluster": 7,
+				"weights": {
+					"Links": 3.0000
+				}
+			},
+			{
+				"id": 993,
+				"label": "COPEC SA",
+				"x": 0.7170,
+				"y": -0.3364,
+				"cluster": 2,
+				"weights": {
+					"Links": 4.0000
+				}
+			},
+			{
+				"id": 1046,
+				"label": "UNIVERSIDAD SAN SEBASTIAN",
+				"x": 0.8842,
+				"y": -0.0480,
+				"cluster": 19,
+				"weights": {
+					"Links": 1.0000
+				}
+			},
+			{
+				"id": 1047,
+				"label": "UNIVERSIDAD DE ANTOFAGASTA",
+				"x": -1.2587,
+				"y": -0.4973,
+				"cluster": 7,
+				"weights": {
+					"Links": 3.0000
+				}
+			},
+			{
+				"id": 1158,
+				"label": "BIOTECNOLOGIAS DEL AGUA LTDA",
+				"x": -0.2724,
+				"y": 0.0704,
+				"cluster": 3,
+				"weights": {
+					"Links": 2.0000
+				}
+			},
+			{
+				"id": 1206,
+				"label": "UNIVERSIDAD DEL DESARROLLO",
+				"x": -0.6993,
+				"y": 0.3628,
+				"cluster": 3,
+				"weights": {
+					"Links": 1.0000
+				}
+			},
+			{
+				"id": 1356,
+				"label": "INVESTIGACIONES AGRICOLAS Y FORESTALES DEL MAULE S.A.",
+				"x": 1.3309,
+				"y": -0.0276,
+				"cluster": 10,
+				"weights": {
+					"Links": 3.0000
+				}
+			},
+			{
+				"id": 1430,
+				"label": "INSTITUTO DE INVESTIGACIONES AGROPECUARIAS INIA",
+				"x": -0.4783,
+				"y": -0.3075,
+				"cluster": 11,
+				"weights": {
+					"Links": 4.0000
+				}
+			},
+			{
+				"id": 1502,
+				"label": "UNIVIVERSIDAD FEDERAL DE SAO PAULO",
+				"x": 0.6349,
+				"y": -0.7357,
+				"cluster": 2,
+				"weights": {
+					"Links": 3.0000
+				}
+			},
+			{
+				"id": 1512,
+				"label": "UNIVERSIDAD DE CONCEPCION",
+				"x": 0.5023,
+				"y": -0.0187,
+				"cluster": 9,
+				"weights": {
+					"Links": 16.0000
+				}
+			},
+			{
+				"id": 1559,
+				"label": "UNIVERSIDAD TECNICA FEDERICO SANTA MARIA",
+				"x": -0.3389,
+				"y": 0.1662,
+				"cluster": 1,
+				"weights": {
+					"Links": 14.0000
+				}
+			},
+			{
+				"id": 1609,
+				"label": "UNIVERSIDAD DE VALPARAISO",
+				"x": -0.4080,
+				"y": 0.0627,
+				"cluster": 1,
+				"weights": {
+					"Links": 9.0000
+				}
+			},
+			{
+				"id": 1610,
+				"label": "CENTRO DE INVESTIGACION CIENTIFICO TECNOLOGICO PARA LA MINERIA, CICITEM",
+				"x": -0.9809,
+				"y": -0.3756,
+				"cluster": 7,
+				"weights": {
+					"Links": 4.0000
+				}
+			},
+			{
+				"id": 1622,
+				"label": "COMPANIA MINERA XSTRATA LOMAS BAYAS",
+				"x": -1.2639,
+				"y": -0.4861,
+				"cluster": 7,
+				"weights": {
+					"Links": 3.0000
+				}
+			},
+			{
+				"id": 1718,
+				"label": "ANGLO AMERICAN CHILE",
+				"x": -0.5984,
+				"y": 0.3964,
+				"cluster": 3,
+				"weights": {
+					"Links": 3.0000
+				}
+			},
+			{
+				"id": 1728,
+				"label": "FELIPE SEBASTIAN TEJO LAZO",
+				"x": 0.2852,
+				"y": 0.7492,
+				"cluster": 5,
+				"weights": {
+					"Links": 3.0000
+				}
+			},
+			{
+				"id": 1831,
+				"label": "UNIVERSIDAD CATOLICA DE TEMUCO",
+				"x": 0.7426,
+				"y": -0.6192,
+				"cluster": 15,
+				"weights": {
+					"Links": 2.0000
+				}
+			},
+			{
+				"id": 1838,
+				"label": "NICOLAS SEGUNDO VIDAL SILVA",
+				"x": 0.2333,
+				"y": 0.7671,
+				"cluster": 5,
+				"weights": {
+					"Links": 3.0000
+				}
+			},
+			{
+				"id": 1895,
+				"label": "BOBILLIER FELIPE",
+				"x": 0.3499,
+				"y": 0.7444,
+				"cluster": 4,
+				"weights": {
+					"Links": 5.0000
+				}
+			},
+			{
+				"id": 1969,
+				"label": "PONTIFICIA UNIVERSIDAD CATOLICA DE CHILE",
+				"x": -0.0589,
+				"y": -0.1794,
+				"cluster": 8,
+				"weights": {
+					"Links": 20.0000
+				}
+			},
+			{
+				"id": 2051,
+				"label": "UNIVIVERSIDAD DE CHILE",
+				"x": 0.6208,
+				"y": -0.7465,
+				"cluster": 2,
+				"weights": {
+					"Links": 3.0000
+				}
+			},
+			{
+				"id": 2058,
+				"label": "UNIVERSIDAD CENTRAL DE CHILE",
+				"x": -0.0920,
+				"y": 0.5531,
+				"cluster": 16,
+				"weights": {
+					"Links": 2.0000
+				}
+			},
+			{
+				"id": 2063,
+				"label": "ROSSANA GINOCCHIO CEA",
+				"x": -0.1938,
+				"y": -0.5289,
+				"cluster": 8,
+				"weights": {
+					"Links": 3.0000
+				}
+			},
+			{
+				"id": 2115,
+				"label": "UNIVERSIDAD TECNOLOGICA METROPOLITANA",
+				"x": -0.1460,
+				"y": 0.2117,
+				"cluster": 14,
+				"weights": {
+					"Links": 3.0000
+				}
+			},
+			{
+				"id": 2122,
+				"label": "LABORATORIOS ANDROMACO S.A.",
+				"x": 0.6057,
+				"y": -0.7563,
+				"cluster": 2,
+				"weights": {
+					"Links": 3.0000
+				}
+			},
+			{
+				"id": 2165,
+				"label": "UNIVERSIDAD CATOLICA DEL NORTE",
+				"x": -0.5947,
+				"y": -0.2055,
+				"cluster": 7,
+				"weights": {
+					"Links": 4.0000
+				}
+			},
+			{
+				"id": 2177,
+				"label": "INSTITUTO DE SEGURIDAD DE TRABAJO",
+				"x": -0.6822,
+				"y": 0.2093,
+				"cluster": 1,
+				"weights": {
+					"Links": 4.0000
+				}
+			},
+			{
+				"id": 2205,
+				"label": "CATALINA ANDREA LEON CORTES",
+				"x": -0.0377,
+				"y": -0.5792,
+				"cluster": 6,
+				"weights": {
+					"Links": 5.0000
+				}
+			},
+			{
+				"id": 2211,
+				"label": "SERVICIO SALUD CONCEPCION",
+				"x": 0.8842,
+				"y": 0.0113,
+				"cluster": 9,
+				"weights": {
+					"Links": 3.0000
+				}
+			},
+			{
+				"id": 2276,
+				"label": "INVERSIONES Y ASESORIA OLIVARES Y MELOSSI LTDA.",
+				"x": 1.3308,
+				"y": 0.0005,
+				"cluster": 10,
+				"weights": {
+					"Links": 3.0000
+				}
+			},
+			{
+				"id": 2406,
+				"label": "UNIVERSIDAD DE LA FRONTERA",
+				"x": 0.4236,
+				"y": -0.4594,
+				"cluster": 2,
+				"weights": {
+					"Links": 9.0000
+				}
+			},
+			{
+				"id": 2427,
+				"label": "UNIVERSIDAD ADOLFO IBANEZ",
+				"x": -0.0719,
+				"y": 0.2491,
+				"cluster": 16,
+				"weights": {
+					"Links": 3.0000
+				}
+			},
+			{
+				"id": 2479,
+				"label": "FUNDACION CHILE",
+				"x": -0.6224,
+				"y": -0.1073,
+				"cluster": 11,
+				"weights": {
+					"Links": 4.0000
+				}
+			},
+			{
+				"id": 2501,
+				"label": "UNIVERSIDAD DE TALCA",
+				"x": 1.0080,
+				"y": -0.0151,
+				"cluster": 10,
+				"weights": {
+					"Links": 4.0000
+				}
+			},
+			{
+				"id": 2605,
+				"label": "CENTROVET LTDA.",
+				"x": -0.7175,
+				"y": -0.0095,
+				"cluster": 1,
+				"weights": {
+					"Links": 3.0000
+				}
+			},
+			{
+				"id": 2668,
+				"label": "CONSEJO SUPERIOR DE INVESTIGACIONES CIENTIFICAS",
+				"x": 0.1886,
+				"y": 0.7766,
+				"cluster": 5,
+				"weights": {
+					"Links": 1.0000
+				}
+			},
+			{
+				"id": 2714,
+				"label": "MOLINERA GORBEA LTDA",
+				"x": 0.7199,
+				"y": -0.3338,
+				"cluster": 2,
+				"weights": {
+					"Links": 4.0000
+				}
+			},
+			{
+				"id": 2719,
+				"label": "SEURA PABLO",
+				"x": 0.3171,
+				"y": 0.7632,
+				"cluster": 4,
+				"weights": {
+					"Links": 5.0000
+				}
+			},
+			{
+				"id": 2788,
+				"label": "ALEXANDER ANTONIO BOUTAUD LE VILLE",
+				"x": -0.0014,
+				"y": -0.5741,
+				"cluster": 6,
+				"weights": {
+					"Links": 5.0000
+				}
+			},
+			{
+				"id": 2862,
+				"label": "INNPULSO CONSULTORES E INNOVACION LTDA.",
+				"x": -0.7171,
+				"y": -0.0190,
+				"cluster": 1,
+				"weights": {
+					"Links": 3.0000
+				}
+			},
+			{
+				"id": 2983,
+				"label": "UNIVERSIDAD ANDRES BELLO",
+				"x": -0.4706,
+				"y": -0.1213,
+				"cluster": 1,
+				"weights": {
+					"Links": 5.0000
+				}
+			},
+			{
+				"id": 3000,
+				"label": "FERMELO S.A.",
+				"x": 1.3312,
+				"y": -0.0135,
+				"cluster": 10,
+				"weights": {
+					"Links": 3.0000
+				}
+			},
+			{
+				"id": 3072,
+				"label": "A.N.A. THE ANDES NURSERY ASSOCIATION - VIVEROS ASOCIADOS CHILE LTDA.",
+				"x": -0.7620,
+				"y": -0.3441,
+				"cluster": 11,
+				"weights": {
+					"Links": 3.0000
+				}
+			},
+			{
+				"id": 3088,
+				"label": "CENTRO DE INVESTIGACION MINERA Y METALURGICA",
+				"x": -0.0514,
+				"y": -0.5522,
+				"cluster": 8,
+				"weights": {
+					"Links": 3.0000
+				}
+			},
+			{
+				"id": 3224,
+				"label": "UNIVERSIDAD DE LOS LAGOS",
+				"x": 0.8853,
+				"y": -0.0183,
+				"cluster": 17,
+				"weights": {
+					"Links": 1.0000
+				}
+			},
+			{
+				"id": 3260,
+				"label": "UNIVERSIDAD DE SANTIAGO DE CHILE",
+				"x": 0.1389,
+				"y": 0.4056,
+				"cluster": 5,
+				"weights": {
+					"Links": 16.0000
+				}
+			},
+			{
+				"id": 3280,
+				"label": "BIOTECNOLOGIA FRUTICULA S.A.",
+				"x": -0.7646,
+				"y": -0.3402,
+				"cluster": 11,
+				"weights": {
+					"Links": 3.0000
+				}
+			},
+			{
+				"id": 3323,
+				"label": "PIA MONSERRAT CORREA PENALOZA",
+				"x": -0.1274,
+				"y": -0.5745,
+				"cluster": 6,
+				"weights": {
+					"Links": 5.0000
+				}
+			},
+			{
+				"id": 3383,
+				"label": "UNIVERSIDAD AUSTRAL DE CHILE",
+				"x": -0.3126,
+				"y": 0.4402,
+				"cluster": 14,
+				"weights": {
+					"Links": 2.0000
+				}
+			}
+		],
+		"links": [
+			{
+				"source_id": 12,
+				"target_id": 712
+			},
+			{
+				"source_id": 12,
+				"target_id": 951
+			},
+			{
+				"source_id": 12,
+				"target_id": 1895
+			},
+			{
+				"source_id": 12,
+				"target_id": 2719
+			},
+			{
+				"source_id": 12,
+				"target_id": 3260
+			},
+			{
+				"source_id": 247,
+				"target_id": 1728
+			},
+			{
+				"source_id": 247,
+				"target_id": 1838
+			},
+			{
+				"source_id": 247,
+				"target_id": 3260
+			},
+			{
+				"source_id": 282,
+				"target_id": 403
+			},
+			{
+				"source_id": 282,
+				"target_id": 1559
+			},
+			{
+				"source_id": 282,
+				"target_id": 1609
+			},
+			{
+				"source_id": 282,
+				"target_id": 2177
+			},
+			{
+				"source_id": 306,
+				"target_id": 834
+			},
+			{
+				"source_id": 306,
+				"target_id": 1512
+			},
+			{
+				"source_id": 306,
+				"target_id": 2211
+			},
+			{
+				"source_id": 398,
+				"target_id": 409
+			},
+			{
+				"source_id": 398,
+				"target_id": 433
+			},
+			{
+				"source_id": 398,
+				"target_id": 522
+			},
+			{
+				"source_id": 398,
+				"target_id": 666
+			},
+			{
+				"source_id": 398,
+				"target_id": 1158
+			},
+			{
+				"source_id": 398,
+				"target_id": 1206
+			},
+			{
+				"source_id": 398,
+				"target_id": 1559
+			},
+			{
+				"source_id": 398,
+				"target_id": 1718
+			},
+			{
+				"source_id": 398,
+				"target_id": 1969
+			},
+			{
+				"source_id": 398,
+				"target_id": 2165
+			},
+			{
+				"source_id": 398,
+				"target_id": 3383
+			},
+			{
+				"source_id": 401,
+				"target_id": 1969
+			},
+			{
+				"source_id": 401,
+				"target_id": 2063
+			},
+			{
+				"source_id": 401,
+				"target_id": 3088
+			},
+			{
+				"source_id": 403,
+				"target_id": 1559
+			},
+			{
+				"source_id": 403,
+				"target_id": 1609
+			},
+			{
+				"source_id": 403,
+				"target_id": 2177
+			},
+			{
+				"source_id": 409,
+				"target_id": 1158
+			},
+			{
+				"source_id": 409,
+				"target_id": 1512
+			},
+			{
+				"source_id": 409,
+				"target_id": 1609
+			},
+			{
+				"source_id": 409,
+				"target_id": 1969
+			},
+			{
+				"source_id": 433,
+				"target_id": 1559
+			},
+			{
+				"source_id": 433,
+				"target_id": 1718
+			},
+			{
+				"source_id": 522,
+				"target_id": 765
+			},
+			{
+				"source_id": 591,
+				"target_id": 914
+			},
+			{
+				"source_id": 591,
+				"target_id": 1969
+			},
+			{
+				"source_id": 591,
+				"target_id": 2205
+			},
+			{
+				"source_id": 591,
+				"target_id": 2788
+			},
+			{
+				"source_id": 591,
+				"target_id": 3323
+			},
+			{
+				"source_id": 610,
+				"target_id": 666
+			},
+			{
+				"source_id": 610,
+				"target_id": 1559
+			},
+			{
+				"source_id": 617,
+				"target_id": 1512
+			},
+			{
+				"source_id": 617,
+				"target_id": 1831
+			},
+			{
+				"source_id": 666,
+				"target_id": 1512
+			},
+			{
+				"source_id": 666,
+				"target_id": 1559
+			},
+			{
+				"source_id": 666,
+				"target_id": 1969
+			},
+			{
+				"source_id": 666,
+				"target_id": 3260
+			},
+			{
+				"source_id": 712,
+				"target_id": 951
+			},
+			{
+				"source_id": 712,
+				"target_id": 1895
+			},
+			{
+				"source_id": 712,
+				"target_id": 2719
+			},
+			{
+				"source_id": 712,
+				"target_id": 3260
+			},
+			{
+				"source_id": 825,
+				"target_id": 993
+			},
+			{
+				"source_id": 825,
+				"target_id": 1512
+			},
+			{
+				"source_id": 825,
+				"target_id": 2406
+			},
+			{
+				"source_id": 825,
+				"target_id": 2714
+			},
+			{
+				"source_id": 834,
+				"target_id": 1512
+			},
+			{
+				"source_id": 834,
+				"target_id": 2211
+			},
+			{
+				"source_id": 914,
+				"target_id": 1969
+			},
+			{
+				"source_id": 914,
+				"target_id": 2205
+			},
+			{
+				"source_id": 914,
+				"target_id": 2788
+			},
+			{
+				"source_id": 914,
+				"target_id": 3323
+			},
+			{
+				"source_id": 930,
+				"target_id": 1512
+			},
+			{
+				"source_id": 930,
+				"target_id": 1559
+			},
+			{
+				"source_id": 951,
+				"target_id": 1895
+			},
+			{
+				"source_id": 951,
+				"target_id": 2719
+			},
+			{
+				"source_id": 951,
+				"target_id": 3260
+			},
+			{
+				"source_id": 983,
+				"target_id": 1047
+			},
+			{
+				"source_id": 983,
+				"target_id": 1610
+			},
+			{
+				"source_id": 983,
+				"target_id": 1622
+			},
+			{
+				"source_id": 993,
+				"target_id": 1512
+			},
+			{
+				"source_id": 993,
+				"target_id": 2406
+			},
+			{
+				"source_id": 993,
+				"target_id": 2714
+			},
+			{
+				"source_id": 1046,
+				"target_id": 1512
+			},
+			{
+				"source_id": 1047,
+				"target_id": 1610
+			},
+			{
+				"source_id": 1047,
+				"target_id": 1622
+			},
+			{
+				"source_id": 1356,
+				"target_id": 2276
+			},
+			{
+				"source_id": 1356,
+				"target_id": 2501
+			},
+			{
+				"source_id": 1356,
+				"target_id": 3000
+			},
+			{
+				"source_id": 1430,
+				"target_id": 1969
+			},
+			{
+				"source_id": 1430,
+				"target_id": 2479
+			},
+			{
+				"source_id": 1430,
+				"target_id": 3072
+			},
+			{
+				"source_id": 1430,
+				"target_id": 3280
+			},
+			{
+				"source_id": 1502,
+				"target_id": 2051
+			},
+			{
+				"source_id": 1502,
+				"target_id": 2122
+			},
+			{
+				"source_id": 1502,
+				"target_id": 2406
+			},
+			{
+				"source_id": 1512,
+				"target_id": 1969
+			},
+			{
+				"source_id": 1512,
+				"target_id": 2211
+			},
+			{
+				"source_id": 1512,
+				"target_id": 2406
+			},
+			{
+				"source_id": 1512,
+				"target_id": 2501
+			},
+			{
+				"source_id": 1512,
+				"target_id": 2714
+			},
+			{
+				"source_id": 1512,
+				"target_id": 3224
+			},
+			{
+				"source_id": 1512,
+				"target_id": 3260
+			},
+			{
+				"source_id": 1559,
+				"target_id": 1609
+			},
+			{
+				"source_id": 1559,
+				"target_id": 1718
+			},
+			{
+				"source_id": 1559,
+				"target_id": 2165
+			},
+			{
+				"source_id": 1559,
+				"target_id": 2177
+			},
+			{
+				"source_id": 1559,
+				"target_id": 2479
+			},
+			{
+				"source_id": 1559,
+				"target_id": 2983
+			},
+			{
+				"source_id": 1559,
+				"target_id": 3260
+			},
+			{
+				"source_id": 1609,
+				"target_id": 1969
+			},
+			{
+				"source_id": 1609,
+				"target_id": 2177
+			},
+			{
+				"source_id": 1609,
+				"target_id": 2605
+			},
+			{
+				"source_id": 1609,
+				"target_id": 2862
+			},
+			{
+				"source_id": 1609,
+				"target_id": 2983
+			},
+			{
+				"source_id": 1610,
+				"target_id": 1622
+			},
+			{
+				"source_id": 1610,
+				"target_id": 2165
+			},
+			{
+				"source_id": 1728,
+				"target_id": 1838
+			},
+			{
+				"source_id": 1728,
+				"target_id": 3260
+			},
+			{
+				"source_id": 1831,
+				"target_id": 2406
+			},
+			{
+				"source_id": 1838,
+				"target_id": 3260
+			},
+			{
+				"source_id": 1895,
+				"target_id": 2719
+			},
+			{
+				"source_id": 1895,
+				"target_id": 3260
+			},
+			{
+				"source_id": 1969,
+				"target_id": 2063
+			},
+			{
+				"source_id": 1969,
+				"target_id": 2115
+			},
+			{
+				"source_id": 1969,
+				"target_id": 2165
+			},
+			{
+				"source_id": 1969,
+				"target_id": 2205
+			},
+			{
+				"source_id": 1969,
+				"target_id": 2406
+			},
+			{
+				"source_id": 1969,
+				"target_id": 2427
+			},
+			{
+				"source_id": 1969,
+				"target_id": 2788
+			},
+			{
+				"source_id": 1969,
+				"target_id": 2983
+			},
+			{
+				"source_id": 1969,
+				"target_id": 3088
+			},
+			{
+				"source_id": 1969,
+				"target_id": 3260
+			},
+			{
+				"source_id": 1969,
+				"target_id": 3323
+			},
+			{
+				"source_id": 2051,
+				"target_id": 2122
+			},
+			{
+				"source_id": 2051,
+				"target_id": 2406
+			},
+			{
+				"source_id": 2058,
+				"target_id": 2427
+			},
+			{
+				"source_id": 2058,
+				"target_id": 3260
+			},
+			{
+				"source_id": 2063,
+				"target_id": 3088
+			},
+			{
+				"source_id": 2115,
+				"target_id": 3260
+			},
+			{
+				"source_id": 2115,
+				"target_id": 3383
+			},
+			{
+				"source_id": 2122,
+				"target_id": 2406
+			},
+			{
+				"source_id": 2205,
+				"target_id": 2788
+			},
+			{
+				"source_id": 2205,
+				"target_id": 3323
+			},
+			{
+				"source_id": 2276,
+				"target_id": 2501
+			},
+			{
+				"source_id": 2276,
+				"target_id": 3000
+			},
+			{
+				"source_id": 2406,
+				"target_id": 2714
+			},
+			{
+				"source_id": 2427,
+				"target_id": 3260
+			},
+			{
+				"source_id": 2479,
+				"target_id": 3072
+			},
+			{
+				"source_id": 2479,
+				"target_id": 3280
+			},
+			{
+				"source_id": 2501,
+				"target_id": 3000
+			},
+			{
+				"source_id": 2605,
+				"target_id": 2862
+			},
+			{
+				"source_id": 2605,
+				"target_id": 2983
+			},
+			{
+				"source_id": 2668,
+				"target_id": 3260
+			},
+			{
+				"source_id": 2719,
+				"target_id": 3260
+			},
+			{
+				"source_id": 2788,
+				"target_id": 3323
+			},
+			{
+				"source_id": 2862,
+				"target_id": 2983
+			},
+			{
+				"source_id": 3072,
+				"target_id": 3280
+			}
+		]
+	}
+}

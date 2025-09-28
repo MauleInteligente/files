@@ -1,0 +1,88 @@
+﻿{
+	"network": {
+		"items": [
+			{
+				"id": 1,
+				"label": "Brasil",
+				"x": 36.5293,
+				"y": -12.5671,
+				"cluster": 2,
+				"weights": {
+					"Links": 2.0000,
+					"Total link strength": 4.0000
+				}
+			},
+			{
+				"id": 2,
+				"label": "Bélgica",
+				"x": -26.7599,
+				"y": 22.6011,
+				"cluster": 1,
+				"weights": {
+					"Links": 1.0000,
+					"Total link strength": 2.0000
+				}
+			},
+			{
+				"id": 3,
+				"label": "Chile",
+				"x": 1.7331,
+				"y": -0.2562,
+				"cluster": 1,
+				"weights": {
+					"Links": 4.0000,
+					"Total link strength": 9.0000
+				}
+			},
+			{
+				"id": 4,
+				"label": "Italia",
+				"x": -21.2338,
+				"y": -23.9743,
+				"cluster": 1,
+				"weights": {
+					"Links": 1.0000,
+					"Total link strength": 3.0000
+				}
+			},
+			{
+				"id": 5,
+				"label": "India",
+				"x": 34.0033,
+				"y": 18.2953,
+				"cluster": 2,
+				"weights": {
+					"Links": 2.0000,
+					"Total link strength": 4.0000
+				}
+			}
+		],
+		"links": [
+			{
+				"source_id": 1,
+				"target_id": 3,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 1,
+				"target_id": 5,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 2,
+				"target_id": 3,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 3,
+				"target_id": 4,
+				"strength": 3.0000
+			},
+			{
+				"source_id": 3,
+				"target_id": 5,
+				"strength": 2.0000
+			}
+		]
+	}
+}

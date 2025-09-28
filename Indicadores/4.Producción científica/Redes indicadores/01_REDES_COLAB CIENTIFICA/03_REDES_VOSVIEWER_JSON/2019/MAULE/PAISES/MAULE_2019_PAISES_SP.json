@@ -1,0 +1,11135 @@
+﻿{
+	"network": {
+		"items": [
+			{
+				"id": 1,
+				"label": "albania",
+				"x": -0.6538,
+				"y": -0.0199,
+				"cluster": 1,
+				"weights": {
+					"Links": 57.0000,
+					"Total link strength": 59.0000,
+					"Documents": 2.0000,
+					"Citations": 526.0000,
+					"Norm. citations": 16.9391
+				},
+				"scores": {
+					"Avg. pub. year": 2019.0000,
+					"Avg. citations": 263.0000,
+					"Avg. norm. citations": 8.4695
+				}
+			},
+			{
+				"id": 2,
+				"label": "alemania",
+				"x": 0.3110,
+				"y": 0.1115,
+				"cluster": 6,
+				"weights": {
+					"Links": 69.0000,
+					"Total link strength": 163.0000,
+					"Documents": 34.0000,
+					"Citations": 1697.0000,
+					"Norm. citations": 54.6494
+				},
+				"scores": {
+					"Avg. pub. year": 2019.0000,
+					"Avg. citations": 49.9118,
+					"Avg. norm. citations": 1.6073
+				}
+			},
+			{
+				"id": 3,
+				"label": "arabia saudita",
+				"x": 1.0366,
+				"y": 0.2004,
+				"cluster": 6,
+				"weights": {
+					"Links": 3.0000,
+					"Total link strength": 7.0000,
+					"Documents": 3.0000,
+					"Citations": 66.0000,
+					"Norm. citations": 2.1254
+				},
+				"scores": {
+					"Avg. pub. year": 2019.0000,
+					"Avg. citations": 22.0000,
+					"Avg. norm. citations": 0.7085
+				}
+			},
+			{
+				"id": 4,
+				"label": "argelia",
+				"x": 2.1649,
+				"y": -0.0072,
+				"cluster": 5,
+				"weights": {
+					"Links": 3.0000,
+					"Total link strength": 3.0000,
+					"Documents": 1.0000,
+					"Citations": 20.0000,
+					"Norm. citations": 0.6441
+				},
+				"scores": {
+					"Avg. pub. year": 2019.0000,
+					"Avg. citations": 20.0000,
+					"Avg. norm. citations": 0.6441
+				}
+			},
+			{
+				"id": 5,
+				"label": "argentina",
+				"x": 0.1685,
+				"y": -0.0786,
+				"cluster": 2,
+				"weights": {
+					"Links": 30.0000,
+					"Total link strength": 60.0000,
+					"Documents": 17.0000,
+					"Citations": 367.0000,
+					"Norm. citations": 11.8187
+				},
+				"scores": {
+					"Avg. pub. year": 2019.0000,
+					"Avg. citations": 21.5882,
+					"Avg. norm. citations": 0.6952
+				}
+			},
+			{
+				"id": 6,
+				"label": "australia",
+				"x": -0.2715,
+				"y": -0.0420,
+				"cluster": 1,
+				"weights": {
+					"Links": 62.0000,
+					"Total link strength": 104.0000,
+					"Documents": 10.0000,
+					"Citations": 1389.0000,
+					"Norm. citations": 44.7307
+				},
+				"scores": {
+					"Avg. pub. year": 2019.0000,
+					"Avg. citations": 138.9000,
+					"Avg. norm. citations": 4.4731
+				}
+			},
+			{
+				"id": 7,
+				"label": "austria",
+				"x": -0.6722,
+				"y": 0.0381,
+				"cluster": 1,
+				"weights": {
+					"Links": 57.0000,
+					"Total link strength": 59.0000,
+					"Documents": 3.0000,
+					"Citations": 532.0000,
+					"Norm. citations": 17.1323
+				},
+				"scores": {
+					"Avg. pub. year": 2019.0000,
+					"Avg. citations": 177.3333,
+					"Avg. norm. citations": 5.7108
+				}
+			},
+			{
+				"id": 8,
+				"label": "bolivia",
+				"x": -0.3036,
+				"y": 0.5734,
+				"cluster": 3,
+				"weights": {
+					"Links": 3.0000,
+					"Total link strength": 3.0000,
+					"Documents": 1.0000,
+					"Citations": 1.0000,
+					"Norm. citations": 0.0322
+				},
+				"scores": {
+					"Avg. pub. year": 2019.0000,
+					"Avg. citations": 1.0000,
+					"Avg. norm. citations": 0.0322
+				}
+			},
+			{
+				"id": 9,
+				"label": "bosnia y herzegovina",
+				"x": 0.0729,
+				"y": -0.1446,
+				"cluster": 2,
+				"weights": {
+					"Links": 20.0000,
+					"Total link strength": 20.0000,
+					"Documents": 1.0000,
+					"Citations": 6.0000,
+					"Norm. citations": 0.1932
+				},
+				"scores": {
+					"Avg. pub. year": 2019.0000,
+					"Avg. citations": 6.0000,
+					"Avg. norm. citations": 0.1932
+				}
+			},
+			{
+				"id": 10,
+				"label": "botsuana",
+				"x": -0.7577,
+				"y": 0.0163,
+				"cluster": 1,
+				"weights": {
+					"Links": 57.0000,
+					"Total link strength": 57.0000,
+					"Documents": 1.0000,
+					"Citations": 521.0000,
+					"Norm. citations": 16.7780
+				},
+				"scores": {
+					"Avg. pub. year": 2019.0000,
+					"Avg. citations": 521.0000,
+					"Avg. norm. citations": 16.7780
+				}
+			},
+			{
+				"id": 11,
+				"label": "brasil",
+				"x": 0.1283,
+				"y": 0.3180,
+				"cluster": 3,
+				"weights": {
+					"Links": 71.0000,
+					"Total link strength": 181.0000,
+					"Documents": 57.0000,
+					"Citations": 1357.0000,
+					"Norm. citations": 43.7002
+				},
+				"scores": {
+					"Avg. pub. year": 2019.0000,
+					"Avg. citations": 23.8070,
+					"Avg. norm. citations": 0.7667
+				}
+			},
+			{
+				"id": 12,
+				"label": "bulgaria",
+				"x": -0.7633,
+				"y": -0.0438,
+				"cluster": 1,
+				"weights": {
+					"Links": 57.0000,
+					"Total link strength": 57.0000,
+					"Documents": 1.0000,
+					"Citations": 521.0000,
+					"Norm. citations": 16.7780
+				},
+				"scores": {
+					"Avg. pub. year": 2019.0000,
+					"Avg. citations": 521.0000,
+					"Avg. norm. citations": 16.7780
+				}
+			},
+			{
+				"id": 13,
+				"label": "bélgica",
+				"x": 0.2342,
+				"y": -0.1503,
+				"cluster": 2,
+				"weights": {
+					"Links": 21.0000,
+					"Total link strength": 41.0000,
+					"Documents": 7.0000,
+					"Citations": 132.0000,
+					"Norm. citations": 4.2509
+				},
+				"scores": {
+					"Avg. pub. year": 2019.0000,
+					"Avg. citations": 18.8571,
+					"Avg. norm. citations": 0.6073
+				}
+			},
+			{
+				"id": 14,
+				"label": "camboya",
+				"x": -0.7457,
+				"y": -0.0811,
+				"cluster": 1,
+				"weights": {
+					"Links": 57.0000,
+					"Total link strength": 57.0000,
+					"Documents": 1.0000,
+					"Citations": 521.0000,
+					"Norm. citations": 16.7780
+				},
+				"scores": {
+					"Avg. pub. year": 2019.0000,
+					"Avg. citations": 521.0000,
+					"Avg. norm. citations": 16.7780
+				}
+			},
+			{
+				"id": 15,
+				"label": "canadá",
+				"x": -0.2385,
+				"y": 0.1067,
+				"cluster": 6,
+				"weights": {
+					"Links": 62.0000,
+					"Total link strength": 94.0000,
+					"Documents": 12.0000,
+					"Citations": 670.0000,
+					"Norm. citations": 21.5764
+				},
+				"scores": {
+					"Avg. pub. year": 2019.0000,
+					"Avg. citations": 55.8333,
+					"Avg. norm. citations": 1.7980
+				}
+			},
+			{
+				"id": 17,
+				"label": "catar",
+				"x": 1.6101,
+				"y": -0.5241,
+				"cluster": 4,
+				"weights": {
+					"Links": 3.0000,
+					"Total link strength": 3.0000,
+					"Documents": 1.0000,
+					"Citations": 3.0000,
+					"Norm. citations": 0.0966
+				},
+				"scores": {
+					"Avg. pub. year": 2019.0000,
+					"Avg. citations": 3.0000,
+					"Avg. norm. citations": 0.0966
+				}
+			},
+			{
+				"id": 18,
+				"label": "chad",
+				"x": -0.6866,
+				"y": -0.0081,
+				"cluster": 1,
+				"weights": {
+					"Links": 57.0000,
+					"Total link strength": 57.0000,
+					"Documents": 1.0000,
+					"Citations": 521.0000,
+					"Norm. citations": 16.7780
+				},
+				"scores": {
+					"Avg. pub. year": 2019.0000,
+					"Avg. citations": 521.0000,
+					"Avg. norm. citations": 16.7780
+				}
+			},
+			{
+				"id": 19,
+				"label": "chequia",
+				"x": -0.5075,
+				"y": -0.0285,
+				"cluster": 1,
+				"weights": {
+					"Links": 61.0000,
+					"Total link strength": 75.0000,
+					"Documents": 2.0000,
+					"Citations": 591.0000,
+					"Norm. citations": 19.0323
+				},
+				"scores": {
+					"Avg. pub. year": 2019.0000,
+					"Avg. citations": 295.5000,
+					"Avg. norm. citations": 9.5161
+				}
+			},
+			{
+				"id": 20,
+				"label": "china",
+				"x": -0.5602,
+				"y": -0.0671,
+				"cluster": 1,
+				"weights": {
+					"Links": 58.0000,
+					"Total link strength": 74.0000,
+					"Documents": 13.0000,
+					"Citations": 940.0000,
+					"Norm. citations": 30.2713
+				},
+				"scores": {
+					"Avg. pub. year": 2019.0000,
+					"Avg. citations": 72.3077,
+					"Avg. norm. citations": 2.3286
+				}
+			},
+			{
+				"id": 21,
+				"label": "colombia",
+				"x": -0.2871,
+				"y": 0.2484,
+				"cluster": 3,
+				"weights": {
+					"Links": 68.0000,
+					"Total link strength": 137.0000,
+					"Documents": 28.0000,
+					"Citations": 938.0000,
+					"Norm. citations": 30.2069
+				},
+				"scores": {
+					"Avg. pub. year": 2019.0000,
+					"Avg. citations": 33.5000,
+					"Avg. norm. citations": 1.0788
+				}
+			},
+			{
+				"id": 22,
+				"label": "corea del sur",
+				"x": 0.2709,
+				"y": -0.4427,
+				"cluster": 7,
+				"weights": {
+					"Links": 2.0000,
+					"Total link strength": 2.0000,
+					"Documents": 1.0000,
+					"Citations": 98.0000,
+					"Norm. citations": 3.1559
+				},
+				"scores": {
+					"Avg. pub. year": 2019.0000,
+					"Avg. citations": 98.0000,
+					"Avg. norm. citations": 3.1559
+				}
+			},
+			{
+				"id": 23,
+				"label": "costa rica",
+				"x": 0.0969,
+				"y": -0.0775,
+				"cluster": 2,
+				"weights": {
+					"Links": 30.0000,
+					"Total link strength": 47.0000,
+					"Documents": 5.0000,
+					"Citations": 252.0000,
+					"Norm. citations": 8.1153
+				},
+				"scores": {
+					"Avg. pub. year": 2019.0000,
+					"Avg. citations": 50.4000,
+					"Avg. norm. citations": 1.6231
+				}
+			},
+			{
+				"id": 24,
+				"label": "croacia",
+				"x": -0.6684,
+				"y": 0.0103,
+				"cluster": 1,
+				"weights": {
+					"Links": 57.0000,
+					"Total link strength": 58.0000,
+					"Documents": 2.0000,
+					"Citations": 530.0000,
+					"Norm. citations": 17.0679
+				},
+				"scores": {
+					"Avg. pub. year": 2019.0000,
+					"Avg. citations": 265.0000,
+					"Avg. norm. citations": 8.5339
+				}
+			},
+			{
+				"id": 25,
+				"label": "cuba",
+				"x": 1.3178,
+				"y": 0.3802,
+				"cluster": 6,
+				"weights": {
+					"Links": 2.0000,
+					"Total link strength": 3.0000,
+					"Documents": 2.0000,
+					"Citations": 13.0000,
+					"Norm. citations": 0.4186
+				},
+				"scores": {
+					"Avg. pub. year": 2019.0000,
+					"Avg. citations": 6.5000,
+					"Avg. norm. citations": 0.2093
+				}
+			},
+			{
+				"id": 26,
+				"label": "côte d'ivoire",
+				"x": -0.7657,
+				"y": -0.0235,
+				"cluster": 1,
+				"weights": {
+					"Links": 57.0000,
+					"Total link strength": 57.0000,
+					"Documents": 1.0000,
+					"Citations": 521.0000,
+					"Norm. citations": 16.7780
+				},
+				"scores": {
+					"Avg. pub. year": 2019.0000,
+					"Avg. citations": 521.0000,
+					"Avg. norm. citations": 16.7780
+				}
+			},
+			{
+				"id": 27,
+				"label": "dinamarca",
+				"x": -0.2752,
+				"y": -0.1038,
+				"cluster": 2,
+				"weights": {
+					"Links": 64.0000,
+					"Total link strength": 87.0000,
+					"Documents": 7.0000,
+					"Citations": 573.0000,
+					"Norm. citations": 18.4526
+				},
+				"scores": {
+					"Avg. pub. year": 2019.0000,
+					"Avg. citations": 81.8571,
+					"Avg. norm. citations": 2.6361
+				}
+			},
+			{
+				"id": 28,
+				"label": "ecuador",
+				"x": -0.4212,
+				"y": 0.3495,
+				"cluster": 3,
+				"weights": {
+					"Links": 61.0000,
+					"Total link strength": 70.0000,
+					"Documents": 6.0000,
+					"Citations": 607.0000,
+					"Norm. citations": 19.5475
+				},
+				"scores": {
+					"Avg. pub. year": 2019.0000,
+					"Avg. citations": 101.1667,
+					"Avg. norm. citations": 3.2579
+				}
+			},
+			{
+				"id": 29,
+				"label": "eslovaquia",
+				"x": -0.5076,
+				"y": -0.0086,
+				"cluster": 1,
+				"weights": {
+					"Links": 61.0000,
+					"Total link strength": 75.0000,
+					"Documents": 2.0000,
+					"Citations": 591.0000,
+					"Norm. citations": 19.0323
+				},
+				"scores": {
+					"Avg. pub. year": 2019.0000,
+					"Avg. citations": 295.5000,
+					"Avg. norm. citations": 9.5161
+				}
+			},
+			{
+				"id": 30,
+				"label": "eslovenia",
+				"x": -0.7391,
+				"y": -0.0514,
+				"cluster": 1,
+				"weights": {
+					"Links": 57.0000,
+					"Total link strength": 57.0000,
+					"Documents": 1.0000,
+					"Citations": 521.0000,
+					"Norm. citations": 16.7780
+				},
+				"scores": {
+					"Avg. pub. year": 2019.0000,
+					"Avg. citations": 521.0000,
+					"Avg. norm. citations": 16.7780
+				}
+			},
+			{
+				"id": 31,
+				"label": "españa",
+				"x": 0.8261,
+				"y": -0.2403,
+				"cluster": 4,
+				"weights": {
+					"Links": 72.0000,
+					"Total link strength": 330.0000,
+					"Documents": 144.0000,
+					"Citations": 4386.0000,
+					"Norm. citations": 141.2446
+				},
+				"scores": {
+					"Avg. pub. year": 2019.0000,
+					"Avg. citations": 30.4583,
+					"Avg. norm. citations": 0.9809
+				}
+			},
+			{
+				"id": 32,
+				"label": "estados unidos",
+				"x": 0.5807,
+				"y": -0.2226,
+				"cluster": 4,
+				"weights": {
+					"Links": 71.0000,
+					"Total link strength": 250.0000,
+					"Documents": 80.0000,
+					"Citations": 6775.0000,
+					"Norm. citations": 218.1788
+				},
+				"scores": {
+					"Avg. pub. year": 2019.0000,
+					"Avg. citations": 84.6875,
+					"Avg. norm. citations": 2.7272
+				}
+			},
+			{
+				"id": 33,
+				"label": "etiopía",
+				"x": -0.7408,
+				"y": -0.0226,
+				"cluster": 1,
+				"weights": {
+					"Links": 57.0000,
+					"Total link strength": 57.0000,
+					"Documents": 1.0000,
+					"Citations": 521.0000,
+					"Norm. citations": 16.7780
+				},
+				"scores": {
+					"Avg. pub. year": 2019.0000,
+					"Avg. citations": 521.0000,
+					"Avg. norm. citations": 16.7780
+				}
+			},
+			{
+				"id": 34,
+				"label": "finlandia",
+				"x": -0.4872,
+				"y": -0.0214,
+				"cluster": 1,
+				"weights": {
+					"Links": 61.0000,
+					"Total link strength": 78.0000,
+					"Documents": 3.0000,
+					"Citations": 630.0000,
+					"Norm. citations": 20.2882
+				},
+				"scores": {
+					"Avg. pub. year": 2019.0000,
+					"Avg. citations": 210.0000,
+					"Avg. norm. citations": 6.7627
+				}
+			},
+			{
+				"id": 35,
+				"label": "francia",
+				"x": 1.5977,
+				"y": -0.0123,
+				"cluster": 5,
+				"weights": {
+					"Links": 28.0000,
+					"Total link strength": 104.0000,
+					"Documents": 37.0000,
+					"Citations": 1016.0000,
+					"Norm. citations": 32.7188
+				},
+				"scores": {
+					"Avg. pub. year": 2019.0000,
+					"Avg. citations": 27.4595,
+					"Avg. norm. citations": 0.8843
+				}
+			},
+			{
+				"id": 36,
+				"label": "gambia",
+				"x": -0.7572,
+				"y": -0.0644,
+				"cluster": 1,
+				"weights": {
+					"Links": 57.0000,
+					"Total link strength": 57.0000,
+					"Documents": 1.0000,
+					"Citations": 521.0000,
+					"Norm. citations": 16.7780
+				},
+				"scores": {
+					"Avg. pub. year": 2019.0000,
+					"Avg. citations": 521.0000,
+					"Avg. norm. citations": 16.7780
+				}
+			},
+			{
+				"id": 37,
+				"label": "georgia",
+				"x": -0.7127,
+				"y": -0.0070,
+				"cluster": 1,
+				"weights": {
+					"Links": 57.0000,
+					"Total link strength": 57.0000,
+					"Documents": 1.0000,
+					"Citations": 521.0000,
+					"Norm. citations": 16.7780
+				},
+				"scores": {
+					"Avg. pub. year": 2019.0000,
+					"Avg. citations": 521.0000,
+					"Avg. norm. citations": 16.7780
+				}
+			},
+			{
+				"id": 38,
+				"label": "ghana",
+				"x": -0.6487,
+				"y": -0.0790,
+				"cluster": 1,
+				"weights": {
+					"Links": 57.0000,
+					"Total link strength": 60.0000,
+					"Documents": 2.0000,
+					"Citations": 533.0000,
+					"Norm. citations": 17.1645
+				},
+				"scores": {
+					"Avg. pub. year": 2019.0000,
+					"Avg. citations": 266.5000,
+					"Avg. norm. citations": 8.5822
+				}
+			},
+			{
+				"id": 39,
+				"label": "grecia",
+				"x": 2.9377,
+				"y": 0.2375,
+				"cluster": 5,
+				"weights": {
+					"Links": 1.0000,
+					"Total link strength": 1.0000,
+					"Documents": 1.0000,
+					"Citations": 6.0000,
+					"Norm. citations": 0.1932
+				},
+				"scores": {
+					"Avg. pub. year": 2019.0000,
+					"Avg. citations": 6.0000,
+					"Avg. norm. citations": 0.1932
+				}
+			},
+			{
+				"id": 40,
+				"label": "hong kong",
+				"x": 0.9161,
+				"y": -0.2421,
+				"cluster": 4,
+				"weights": {
+					"Links": 12.0000,
+					"Total link strength": 16.0000,
+					"Documents": 3.0000,
+					"Citations": 141.0000,
+					"Norm. citations": 4.5407
+				},
+				"scores": {
+					"Avg. pub. year": 2019.0000,
+					"Avg. citations": 47.0000,
+					"Avg. norm. citations": 1.5136
+				}
+			},
+			{
+				"id": 41,
+				"label": "hungría",
+				"x": -0.6987,
+				"y": -0.0814,
+				"cluster": 1,
+				"weights": {
+					"Links": 57.0000,
+					"Total link strength": 57.0000,
+					"Documents": 1.0000,
+					"Citations": 521.0000,
+					"Norm. citations": 16.7780
+				},
+				"scores": {
+					"Avg. pub. year": 2019.0000,
+					"Avg. citations": 521.0000,
+					"Avg. norm. citations": 16.7780
+				}
+			},
+			{
+				"id": 42,
+				"label": "india",
+				"x": -0.0934,
+				"y": -0.2198,
+				"cluster": 7,
+				"weights": {
+					"Links": 66.0000,
+					"Total link strength": 99.0000,
+					"Documents": 10.0000,
+					"Citations": 1098.0000,
+					"Norm. citations": 35.3595
+				},
+				"scores": {
+					"Avg. pub. year": 2019.0000,
+					"Avg. citations": 109.8000,
+					"Avg. norm. citations": 3.5359
+				}
+			},
+			{
+				"id": 43,
+				"label": "irlanda",
+				"x": -0.6547,
+				"y": -0.0542,
+				"cluster": 1,
+				"weights": {
+					"Links": 57.0000,
+					"Total link strength": 59.0000,
+					"Documents": 2.0000,
+					"Citations": 545.0000,
+					"Norm. citations": 17.5509
+				},
+				"scores": {
+					"Avg. pub. year": 2019.0000,
+					"Avg. citations": 272.5000,
+					"Avg. norm. citations": 8.7755
+				}
+			},
+			{
+				"id": 44,
+				"label": "irán",
+				"x": -0.4603,
+				"y": 0.0043,
+				"cluster": 1,
+				"weights": {
+					"Links": 61.0000,
+					"Total link strength": 85.0000,
+					"Documents": 7.0000,
+					"Citations": 744.0000,
+					"Norm. citations": 23.9594
+				},
+				"scores": {
+					"Avg. pub. year": 2019.0000,
+					"Avg. citations": 106.2857,
+					"Avg. norm. citations": 3.4228
+				}
+			},
+			{
+				"id": 45,
+				"label": "islandia",
+				"x": -0.6961,
+				"y": 0.0215,
+				"cluster": 1,
+				"weights": {
+					"Links": 57.0000,
+					"Total link strength": 57.0000,
+					"Documents": 1.0000,
+					"Citations": 521.0000,
+					"Norm. citations": 16.7780
+				},
+				"scores": {
+					"Avg. pub. year": 2019.0000,
+					"Avg. citations": 521.0000,
+					"Avg. norm. citations": 16.7780
+				}
+			},
+			{
+				"id": 46,
+				"label": "israel",
+				"x": -0.6667,
+				"y": -0.0975,
+				"cluster": 1,
+				"weights": {
+					"Links": 57.0000,
+					"Total link strength": 59.0000,
+					"Documents": 2.0000,
+					"Citations": 528.0000,
+					"Norm. citations": 17.0035
+				},
+				"scores": {
+					"Avg. pub. year": 2019.0000,
+					"Avg. citations": 264.0000,
+					"Avg. norm. citations": 8.5017
+				}
+			},
+			{
+				"id": 47,
+				"label": "italia",
+				"x": -0.1588,
+				"y": -0.0594,
+				"cluster": 2,
+				"weights": {
+					"Links": 66.0000,
+					"Total link strength": 138.0000,
+					"Documents": 19.0000,
+					"Citations": 940.0000,
+					"Norm. citations": 30.2713
+				},
+				"scores": {
+					"Avg. pub. year": 2019.0000,
+					"Avg. citations": 49.4737,
+					"Avg. norm. citations": 1.5932
+				}
+			},
+			{
+				"id": 48,
+				"label": "jordania",
+				"x": 0.8879,
+				"y": 0.2269,
+				"cluster": 8,
+				"weights": {
+					"Links": 2.0000,
+					"Total link strength": 2.0000,
+					"Documents": 1.0000,
+					"Citations": 193.0000,
+					"Norm. citations": 6.2153
+				},
+				"scores": {
+					"Avg. pub. year": 2019.0000,
+					"Avg. citations": 193.0000,
+					"Avg. norm. citations": 6.2153
+				}
+			},
+			{
+				"id": 49,
+				"label": "kenia",
+				"x": -0.7319,
+				"y": -0.0949,
+				"cluster": 1,
+				"weights": {
+					"Links": 57.0000,
+					"Total link strength": 57.0000,
+					"Documents": 1.0000,
+					"Citations": 521.0000,
+					"Norm. citations": 16.7780
+				},
+				"scores": {
+					"Avg. pub. year": 2019.0000,
+					"Avg. citations": 521.0000,
+					"Avg. norm. citations": 16.7780
+				}
+			},
+			{
+				"id": 50,
+				"label": "letonia",
+				"x": -0.7184,
+				"y": 0.0273,
+				"cluster": 1,
+				"weights": {
+					"Links": 57.0000,
+					"Total link strength": 57.0000,
+					"Documents": 1.0000,
+					"Citations": 521.0000,
+					"Norm. citations": 16.7780
+				},
+				"scores": {
+					"Avg. pub. year": 2019.0000,
+					"Avg. citations": 521.0000,
+					"Avg. norm. citations": 16.7780
+				}
+			},
+			{
+				"id": 51,
+				"label": "lituania",
+				"x": -0.1021,
+				"y": -0.4880,
+				"cluster": 2,
+				"weights": {
+					"Links": 2.0000,
+					"Total link strength": 2.0000,
+					"Documents": 1.0000,
+					"Citations": 37.0000,
+					"Norm. citations": 1.1915
+				},
+				"scores": {
+					"Avg. pub. year": 2019.0000,
+					"Avg. citations": 37.0000,
+					"Avg. norm. citations": 1.1915
+				}
+			},
+			{
+				"id": 52,
+				"label": "luxemburgo",
+				"x": -0.3799,
+				"y": -0.0842,
+				"cluster": 2,
+				"weights": {
+					"Links": 63.0000,
+					"Total link strength": 85.0000,
+					"Documents": 3.0000,
+					"Citations": 532.0000,
+					"Norm. citations": 17.1323
+				},
+				"scores": {
+					"Avg. pub. year": 2019.0000,
+					"Avg. citations": 177.3333,
+					"Avg. norm. citations": 5.7108
+				}
+			},
+			{
+				"id": 53,
+				"label": "macedonia del norte",
+				"x": -0.7138,
+				"y": 0.0500,
+				"cluster": 1,
+				"weights": {
+					"Links": 57.0000,
+					"Total link strength": 57.0000,
+					"Documents": 1.0000,
+					"Citations": 521.0000,
+					"Norm. citations": 16.7780
+				},
+				"scores": {
+					"Avg. pub. year": 2019.0000,
+					"Avg. citations": 521.0000,
+					"Avg. norm. citations": 16.7780
+				}
+			},
+			{
+				"id": 54,
+				"label": "malasia",
+				"x": -0.7213,
+				"y": -0.0727,
+				"cluster": 1,
+				"weights": {
+					"Links": 57.0000,
+					"Total link strength": 57.0000,
+					"Documents": 1.0000,
+					"Citations": 521.0000,
+					"Norm. citations": 16.7780
+				},
+				"scores": {
+					"Avg. pub. year": 2019.0000,
+					"Avg. citations": 521.0000,
+					"Avg. norm. citations": 16.7780
+				}
+			},
+			{
+				"id": 55,
+				"label": "malta",
+				"x": -0.5070,
+				"y": 0.0067,
+				"cluster": 1,
+				"weights": {
+					"Links": 61.0000,
+					"Total link strength": 75.0000,
+					"Documents": 2.0000,
+					"Citations": 591.0000,
+					"Norm. citations": 19.0323
+				},
+				"scores": {
+					"Avg. pub. year": 2019.0000,
+					"Avg. citations": 295.5000,
+					"Avg. norm. citations": 9.5161
+				}
+			},
+			{
+				"id": 56,
+				"label": "marruecos",
+				"x": 0.0676,
+				"y": -0.1402,
+				"cluster": 2,
+				"weights": {
+					"Links": 20.0000,
+					"Total link strength": 20.0000,
+					"Documents": 1.0000,
+					"Citations": 6.0000,
+					"Norm. citations": 0.1932
+				},
+				"scores": {
+					"Avg. pub. year": 2019.0000,
+					"Avg. citations": 6.0000,
+					"Avg. norm. citations": 0.1932
+				}
+			},
+			{
+				"id": 57,
+				"label": "maule",
+				"x": 1.0653,
+				"y": 0.0787,
+				"cluster": 5,
+				"weights": {
+					"Links": 86.0000,
+					"Total link strength": 623.0000,
+					"Documents": 366.0000,
+					"Citations": 7871.0000,
+					"Norm. citations": 253.4739
+				},
+				"scores": {
+					"Avg. pub. year": 2019.0000,
+					"Avg. citations": 21.5055,
+					"Avg. norm. citations": 0.6926
+				}
+			},
+			{
+				"id": 58,
+				"label": "mozambique",
+				"x": 0.8181,
+				"y": 0.7528,
+				"cluster": 3,
+				"weights": {
+					"Links": 2.0000,
+					"Total link strength": 2.0000,
+					"Documents": 1.0000,
+					"Citations": 0.0000,
+					"Norm. citations": 0.0000
+				},
+				"scores": {
+					"Avg. pub. year": 2019.0000,
+					"Avg. citations": 0.0000,
+					"Avg. norm. citations": 0.0000
+				}
+			},
+			{
+				"id": 59,
+				"label": "méxico",
+				"x": 0.2684,
+				"y": -0.0021,
+				"cluster": 9,
+				"weights": {
+					"Links": 20.0000,
+					"Total link strength": 34.0000,
+					"Documents": 8.0000,
+					"Citations": 155.0000,
+					"Norm. citations": 4.9915
+				},
+				"scores": {
+					"Avg. pub. year": 2019.0000,
+					"Avg. citations": 19.3750,
+					"Avg. norm. citations": 0.6239
+				}
+			},
+			{
+				"id": 60,
+				"label": "nepal",
+				"x": -0.7124,
+				"y": -0.0400,
+				"cluster": 1,
+				"weights": {
+					"Links": 57.0000,
+					"Total link strength": 57.0000,
+					"Documents": 1.0000,
+					"Citations": 521.0000,
+					"Norm. citations": 16.7780
+				},
+				"scores": {
+					"Avg. pub. year": 2019.0000,
+					"Avg. citations": 521.0000,
+					"Avg. norm. citations": 16.7780
+				}
+			},
+			{
+				"id": 61,
+				"label": "netherlands",
+				"x": -0.4352,
+				"y": 0.2301,
+				"cluster": 3,
+				"weights": {
+					"Links": 63.0000,
+					"Total link strength": 89.0000,
+					"Documents": 8.0000,
+					"Citations": 1938.0000,
+					"Norm. citations": 62.4104
+				},
+				"scores": {
+					"Avg. pub. year": 2019.0000,
+					"Avg. citations": 242.2500,
+					"Avg. norm. citations": 7.8013
+				}
+			},
+			{
+				"id": 62,
+				"label": "nigeria",
+				"x": -0.4222,
+				"y": -0.0902,
+				"cluster": 2,
+				"weights": {
+					"Links": 63.0000,
+					"Total link strength": 77.0000,
+					"Documents": 2.0000,
+					"Citations": 527.0000,
+					"Norm. citations": 16.9713
+				},
+				"scores": {
+					"Avg. pub. year": 2019.0000,
+					"Avg. citations": 263.5000,
+					"Avg. norm. citations": 8.4856
+				}
+			},
+			{
+				"id": 63,
+				"label": "noruega",
+				"x": -0.6899,
+				"y": -0.0602,
+				"cluster": 1,
+				"weights": {
+					"Links": 57.0000,
+					"Total link strength": 57.0000,
+					"Documents": 1.0000,
+					"Citations": 521.0000,
+					"Norm. citations": 16.7780
+				},
+				"scores": {
+					"Avg. pub. year": 2019.0000,
+					"Avg. citations": 521.0000,
+					"Avg. norm. citations": 16.7780
+				}
+			},
+			{
+				"id": 64,
+				"label": "nueva zelanda",
+				"x": -0.4245,
+				"y": -0.0637,
+				"cluster": 1,
+				"weights": {
+					"Links": 59.0000,
+					"Total link strength": 71.0000,
+					"Documents": 4.0000,
+					"Citations": 4467.0000,
+					"Norm. citations": 143.8531
+				},
+				"scores": {
+					"Avg. pub. year": 2019.0000,
+					"Avg. citations": 1116.7500,
+					"Avg. norm. citations": 35.9633
+				}
+			},
+			{
+				"id": 65,
+				"label": "pakistán",
+				"x": -0.6927,
+				"y": -0.1035,
+				"cluster": 1,
+				"weights": {
+					"Links": 57.0000,
+					"Total link strength": 58.0000,
+					"Documents": 2.0000,
+					"Citations": 523.0000,
+					"Norm. citations": 16.8424
+				},
+				"scores": {
+					"Avg. pub. year": 2019.0000,
+					"Avg. citations": 261.5000,
+					"Avg. norm. citations": 8.4212
+				}
+			},
+			{
+				"id": 66,
+				"label": "panamá",
+				"x": -0.2948,
+				"y": 0.6246,
+				"cluster": 3,
+				"weights": {
+					"Links": 6.0000,
+					"Total link strength": 6.0000,
+					"Documents": 1.0000,
+					"Citations": 8.0000,
+					"Norm. citations": 0.2576
+				},
+				"scores": {
+					"Avg. pub. year": 2019.0000,
+					"Avg. citations": 8.0000,
+					"Avg. norm. citations": 0.2576
+				}
+			},
+			{
+				"id": 67,
+				"label": "paraguay",
+				"x": 1.5207,
+				"y": -0.3462,
+				"cluster": 4,
+				"weights": {
+					"Links": 5.0000,
+					"Total link strength": 31.0000,
+					"Documents": 15.0000,
+					"Citations": 276.0000,
+					"Norm. citations": 8.8882
+				},
+				"scores": {
+					"Avg. pub. year": 2019.0000,
+					"Avg. citations": 18.4000,
+					"Avg. norm. citations": 0.5925
+				}
+			},
+			{
+				"id": 68,
+				"label": "perú",
+				"x": -0.6337,
+				"y": 0.0576,
+				"cluster": 1,
+				"weights": {
+					"Links": 57.0000,
+					"Total link strength": 67.0000,
+					"Documents": 8.0000,
+					"Citations": 546.0000,
+					"Norm. citations": 17.5831
+				},
+				"scores": {
+					"Avg. pub. year": 2019.0000,
+					"Avg. citations": 68.2500,
+					"Avg. norm. citations": 2.1979
+				}
+			},
+			{
+				"id": 69,
+				"label": "polonia",
+				"x": -0.6932,
+				"y": 0.0513,
+				"cluster": 1,
+				"weights": {
+					"Links": 57.0000,
+					"Total link strength": 58.0000,
+					"Documents": 2.0000,
+					"Citations": 525.0000,
+					"Norm. citations": 16.9068
+				},
+				"scores": {
+					"Avg. pub. year": 2019.0000,
+					"Avg. citations": 262.5000,
+					"Avg. norm. citations": 8.4534
+				}
+			},
+			{
+				"id": 70,
+				"label": "portugal",
+				"x": 1.8071,
+				"y": -0.4089,
+				"cluster": 4,
+				"weights": {
+					"Links": 4.0000,
+					"Total link strength": 18.0000,
+					"Documents": 8.0000,
+					"Citations": 241.0000,
+					"Norm. citations": 7.7610
+				},
+				"scores": {
+					"Avg. pub. year": 2019.0000,
+					"Avg. citations": 30.1250,
+					"Avg. norm. citations": 0.9701
+				}
+			},
+			{
+				"id": 71,
+				"label": "puerto rico",
+				"x": 1.3087,
+				"y": -0.5739,
+				"cluster": 4,
+				"weights": {
+					"Links": 2.0000,
+					"Total link strength": 4.0000,
+					"Documents": 2.0000,
+					"Citations": 16.0000,
+					"Norm. citations": 0.5153
+				},
+				"scores": {
+					"Avg. pub. year": 2019.0000,
+					"Avg. citations": 8.0000,
+					"Avg. norm. citations": 0.2576
+				}
+			},
+			{
+				"id": 72,
+				"label": "reino unido",
+				"x": 0.1602,
+				"y": 0.0444,
+				"cluster": 8,
+				"weights": {
+					"Links": 69.0000,
+					"Total link strength": 172.0000,
+					"Documents": 36.0000,
+					"Citations": 1523.0000,
+					"Norm. citations": 49.0460
+				},
+				"scores": {
+					"Avg. pub. year": 2019.0000,
+					"Avg. citations": 42.3056,
+					"Avg. norm. citations": 1.3624
+				}
+			},
+			{
+				"id": 73,
+				"label": "rumania",
+				"x": 0.9929,
+				"y": -0.2629,
+				"cluster": 4,
+				"weights": {
+					"Links": 3.0000,
+					"Total link strength": 3.0000,
+					"Documents": 1.0000,
+					"Citations": 10.0000,
+					"Norm. citations": 0.3220
+				},
+				"scores": {
+					"Avg. pub. year": 2019.0000,
+					"Avg. citations": 10.0000,
+					"Avg. norm. citations": 0.3220
+				}
+			},
+			{
+				"id": 74,
+				"label": "rusia",
+				"x": 2.1482,
+				"y": -0.0080,
+				"cluster": 5,
+				"weights": {
+					"Links": 4.0000,
+					"Total link strength": 12.0000,
+					"Documents": 5.0000,
+					"Citations": 58.0000,
+					"Norm. citations": 1.8678
+				},
+				"scores": {
+					"Avg. pub. year": 2019.0000,
+					"Avg. citations": 11.6000,
+					"Avg. norm. citations": 0.3736
+				}
+			},
+			{
+				"id": 75,
+				"label": "senegal",
+				"x": -0.7149,
+				"y": -0.1009,
+				"cluster": 1,
+				"weights": {
+					"Links": 57.0000,
+					"Total link strength": 57.0000,
+					"Documents": 1.0000,
+					"Citations": 521.0000,
+					"Norm. citations": 16.7780
+				},
+				"scores": {
+					"Avg. pub. year": 2019.0000,
+					"Avg. citations": 521.0000,
+					"Avg. norm. citations": 16.7780
+				}
+			},
+			{
+				"id": 76,
+				"label": "serbia",
+				"x": 2.9156,
+				"y": 0.3772,
+				"cluster": 5,
+				"weights": {
+					"Links": 1.0000,
+					"Total link strength": 1.0000,
+					"Documents": 1.0000,
+					"Citations": 9.0000,
+					"Norm. citations": 0.2898
+				},
+				"scores": {
+					"Avg. pub. year": 2019.0000,
+					"Avg. citations": 9.0000,
+					"Avg. norm. citations": 0.2898
+				}
+			},
+			{
+				"id": 77,
+				"label": "singapur",
+				"x": -0.7320,
+				"y": 0.0462,
+				"cluster": 1,
+				"weights": {
+					"Links": 57.0000,
+					"Total link strength": 57.0000,
+					"Documents": 1.0000,
+					"Citations": 521.0000,
+					"Norm. citations": 16.7780
+				},
+				"scores": {
+					"Avg. pub. year": 2019.0000,
+					"Avg. citations": 521.0000,
+					"Avg. norm. citations": 16.7780
+				}
+			},
+			{
+				"id": 78,
+				"label": "sri lanka",
+				"x": -0.7459,
+				"y": 0.0327,
+				"cluster": 1,
+				"weights": {
+					"Links": 57.0000,
+					"Total link strength": 57.0000,
+					"Documents": 1.0000,
+					"Citations": 521.0000,
+					"Norm. citations": 16.7780
+				},
+				"scores": {
+					"Avg. pub. year": 2019.0000,
+					"Avg. citations": 521.0000,
+					"Avg. norm. citations": 16.7780
+				}
+			},
+			{
+				"id": 79,
+				"label": "sudáfrica",
+				"x": -0.3341,
+				"y": 0.0026,
+				"cluster": 2,
+				"weights": {
+					"Links": 64.0000,
+					"Total link strength": 82.0000,
+					"Documents": 5.0000,
+					"Citations": 590.0000,
+					"Norm. citations": 19.0001
+				},
+				"scores": {
+					"Avg. pub. year": 2019.0000,
+					"Avg. citations": 118.0000,
+					"Avg. norm. citations": 3.8000
+				}
+			},
+			{
+				"id": 80,
+				"label": "suecia",
+				"x": -0.2793,
+				"y": -0.0645,
+				"cluster": 2,
+				"weights": {
+					"Links": 65.0000,
+					"Total link strength": 116.0000,
+					"Documents": 8.0000,
+					"Citations": 1452.0000,
+					"Norm. citations": 46.7595
+				},
+				"scores": {
+					"Avg. pub. year": 2019.0000,
+					"Avg. citations": 181.5000,
+					"Avg. norm. citations": 5.8449
+				}
+			},
+			{
+				"id": 81,
+				"label": "suiza",
+				"x": -0.3130,
+				"y": -0.2482,
+				"cluster": 2,
+				"weights": {
+					"Links": 64.0000,
+					"Total link strength": 80.0000,
+					"Documents": 4.0000,
+					"Citations": 567.0000,
+					"Norm. citations": 18.2594
+				},
+				"scores": {
+					"Avg. pub. year": 2019.0000,
+					"Avg. citations": 141.7500,
+					"Avg. norm. citations": 4.5648
+				}
+			},
+			{
+				"id": 82,
+				"label": "taiwán",
+				"x": 0.2870,
+				"y": 0.3729,
+				"cluster": 6,
+				"weights": {
+					"Links": 4.0000,
+					"Total link strength": 4.0000,
+					"Documents": 1.0000,
+					"Citations": 9.0000,
+					"Norm. citations": 0.2898
+				},
+				"scores": {
+					"Avg. pub. year": 2019.0000,
+					"Avg. citations": 9.0000,
+					"Avg. norm. citations": 0.2898
+				}
+			},
+			{
+				"id": 83,
+				"label": "tanzania",
+				"x": -0.7373,
+				"y": 0.0068,
+				"cluster": 1,
+				"weights": {
+					"Links": 57.0000,
+					"Total link strength": 57.0000,
+					"Documents": 1.0000,
+					"Citations": 521.0000,
+					"Norm. citations": 16.7780
+				},
+				"scores": {
+					"Avg. pub. year": 2019.0000,
+					"Avg. citations": 521.0000,
+					"Avg. norm. citations": 16.7780
+				}
+			},
+			{
+				"id": 84,
+				"label": "togo",
+				"x": -0.7631,
+				"y": -0.0037,
+				"cluster": 1,
+				"weights": {
+					"Links": 57.0000,
+					"Total link strength": 57.0000,
+					"Documents": 1.0000,
+					"Citations": 521.0000,
+					"Norm. citations": 16.7780
+				},
+				"scores": {
+					"Avg. pub. year": 2019.0000,
+					"Avg. citations": 521.0000,
+					"Avg. norm. citations": 16.7780
+				}
+			},
+			{
+				"id": 85,
+				"label": "turquía",
+				"x": 0.0679,
+				"y": -0.1496,
+				"cluster": 2,
+				"weights": {
+					"Links": 20.0000,
+					"Total link strength": 20.0000,
+					"Documents": 1.0000,
+					"Citations": 6.0000,
+					"Norm. citations": 0.1932
+				},
+				"scores": {
+					"Avg. pub. year": 2019.0000,
+					"Avg. citations": 6.0000,
+					"Avg. norm. citations": 0.1932
+				}
+			},
+			{
+				"id": 86,
+				"label": "túnez",
+				"x": 2.1089,
+				"y": 0.0483,
+				"cluster": 5,
+				"weights": {
+					"Links": 2.0000,
+					"Total link strength": 3.0000,
+					"Documents": 2.0000,
+					"Citations": 56.0000,
+					"Norm. citations": 1.8034
+				},
+				"scores": {
+					"Avg. pub. year": 2019.0000,
+					"Avg. citations": 28.0000,
+					"Avg. norm. citations": 0.9017
+				}
+			},
+			{
+				"id": 87,
+				"label": "uruguay",
+				"x": 0.3766,
+				"y": 0.4892,
+				"cluster": 3,
+				"weights": {
+					"Links": 6.0000,
+					"Total link strength": 12.0000,
+					"Documents": 6.0000,
+					"Citations": 142.0000,
+					"Norm. citations": 4.5729
+				},
+				"scores": {
+					"Avg. pub. year": 2019.0000,
+					"Avg. citations": 23.6667,
+					"Avg. norm. citations": 0.7621
+				}
+			},
+			{
+				"id": 88,
+				"label": "venezuela",
+				"x": -0.2936,
+				"y": 0.6244,
+				"cluster": 3,
+				"weights": {
+					"Links": 6.0000,
+					"Total link strength": 6.0000,
+					"Documents": 1.0000,
+					"Citations": 8.0000,
+					"Norm. citations": 0.2576
+				},
+				"scores": {
+					"Avg. pub. year": 2019.0000,
+					"Avg. citations": 8.0000,
+					"Avg. norm. citations": 0.2576
+				}
+			},
+			{
+				"id": 89,
+				"label": "zambia",
+				"x": -0.6848,
+				"y": -0.0341,
+				"cluster": 1,
+				"weights": {
+					"Links": 57.0000,
+					"Total link strength": 57.0000,
+					"Documents": 1.0000,
+					"Citations": 521.0000,
+					"Norm. citations": 16.7780
+				},
+				"scores": {
+					"Avg. pub. year": 2019.0000,
+					"Avg. citations": 521.0000,
+					"Avg. norm. citations": 16.7780
+				}
+			}
+		],
+		"links": [
+			{
+				"source_id": 1,
+				"target_id": 2,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 1,
+				"target_id": 6,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 1,
+				"target_id": 7,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 1,
+				"target_id": 10,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 1,
+				"target_id": 11,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 1,
+				"target_id": 12,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 1,
+				"target_id": 14,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 1,
+				"target_id": 15,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 1,
+				"target_id": 18,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 1,
+				"target_id": 19,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 1,
+				"target_id": 20,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 1,
+				"target_id": 21,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 1,
+				"target_id": 24,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 1,
+				"target_id": 26,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 1,
+				"target_id": 27,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 1,
+				"target_id": 28,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 1,
+				"target_id": 29,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 1,
+				"target_id": 30,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 1,
+				"target_id": 31,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 1,
+				"target_id": 32,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 1,
+				"target_id": 33,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 1,
+				"target_id": 34,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 1,
+				"target_id": 36,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 1,
+				"target_id": 37,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 1,
+				"target_id": 38,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 1,
+				"target_id": 41,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 1,
+				"target_id": 42,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 1,
+				"target_id": 43,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 1,
+				"target_id": 44,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 1,
+				"target_id": 45,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 1,
+				"target_id": 46,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 1,
+				"target_id": 47,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 1,
+				"target_id": 49,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 1,
+				"target_id": 50,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 1,
+				"target_id": 52,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 1,
+				"target_id": 53,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 1,
+				"target_id": 54,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 1,
+				"target_id": 55,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 1,
+				"target_id": 57,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 1,
+				"target_id": 60,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 1,
+				"target_id": 61,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 1,
+				"target_id": 62,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 1,
+				"target_id": 63,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 1,
+				"target_id": 64,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 1,
+				"target_id": 65,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 1,
+				"target_id": 68,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 1,
+				"target_id": 69,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 1,
+				"target_id": 72,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 1,
+				"target_id": 75,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 1,
+				"target_id": 77,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 1,
+				"target_id": 78,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 1,
+				"target_id": 79,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 1,
+				"target_id": 80,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 1,
+				"target_id": 81,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 1,
+				"target_id": 83,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 1,
+				"target_id": 84,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 1,
+				"target_id": 89,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 2,
+				"target_id": 3,
+				"strength": 3.0000
+			},
+			{
+				"source_id": 2,
+				"target_id": 5,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 2,
+				"target_id": 6,
+				"strength": 3.0000
+			},
+			{
+				"source_id": 2,
+				"target_id": 7,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 2,
+				"target_id": 9,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 2,
+				"target_id": 10,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 2,
+				"target_id": 11,
+				"strength": 5.0000
+			},
+			{
+				"source_id": 2,
+				"target_id": 12,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 2,
+				"target_id": 13,
+				"strength": 3.0000
+			},
+			{
+				"source_id": 2,
+				"target_id": 14,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 2,
+				"target_id": 15,
+				"strength": 3.0000
+			},
+			{
+				"source_id": 2,
+				"target_id": 18,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 2,
+				"target_id": 19,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 2,
+				"target_id": 20,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 2,
+				"target_id": 21,
+				"strength": 3.0000
+			},
+			{
+				"source_id": 2,
+				"target_id": 23,
+				"strength": 3.0000
+			},
+			{
+				"source_id": 2,
+				"target_id": 24,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 2,
+				"target_id": 25,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 2,
+				"target_id": 26,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 2,
+				"target_id": 27,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 2,
+				"target_id": 28,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 2,
+				"target_id": 29,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 2,
+				"target_id": 30,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 2,
+				"target_id": 31,
+				"strength": 7.0000
+			},
+			{
+				"source_id": 2,
+				"target_id": 32,
+				"strength": 9.0000
+			},
+			{
+				"source_id": 2,
+				"target_id": 33,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 2,
+				"target_id": 34,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 2,
+				"target_id": 35,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 2,
+				"target_id": 36,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 2,
+				"target_id": 37,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 2,
+				"target_id": 38,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 2,
+				"target_id": 40,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 2,
+				"target_id": 41,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 2,
+				"target_id": 42,
+				"strength": 3.0000
+			},
+			{
+				"source_id": 2,
+				"target_id": 43,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 2,
+				"target_id": 44,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 2,
+				"target_id": 45,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 2,
+				"target_id": 46,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 2,
+				"target_id": 47,
+				"strength": 7.0000
+			},
+			{
+				"source_id": 2,
+				"target_id": 49,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 2,
+				"target_id": 50,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 2,
+				"target_id": 52,
+				"strength": 3.0000
+			},
+			{
+				"source_id": 2,
+				"target_id": 53,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 2,
+				"target_id": 54,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 2,
+				"target_id": 55,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 2,
+				"target_id": 56,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 2,
+				"target_id": 57,
+				"strength": 30.0000
+			},
+			{
+				"source_id": 2,
+				"target_id": 59,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 2,
+				"target_id": 60,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 2,
+				"target_id": 61,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 2,
+				"target_id": 62,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 2,
+				"target_id": 63,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 2,
+				"target_id": 64,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 2,
+				"target_id": 65,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 2,
+				"target_id": 68,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 2,
+				"target_id": 69,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 2,
+				"target_id": 72,
+				"strength": 9.0000
+			},
+			{
+				"source_id": 2,
+				"target_id": 75,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 2,
+				"target_id": 77,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 2,
+				"target_id": 78,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 2,
+				"target_id": 79,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 2,
+				"target_id": 80,
+				"strength": 5.0000
+			},
+			{
+				"source_id": 2,
+				"target_id": 81,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 2,
+				"target_id": 82,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 2,
+				"target_id": 83,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 2,
+				"target_id": 84,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 2,
+				"target_id": 85,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 2,
+				"target_id": 89,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 3,
+				"target_id": 32,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 3,
+				"target_id": 57,
+				"strength": 3.0000
+			},
+			{
+				"source_id": 4,
+				"target_id": 35,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 4,
+				"target_id": 57,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 4,
+				"target_id": 74,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 5,
+				"target_id": 6,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 5,
+				"target_id": 9,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 5,
+				"target_id": 11,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 5,
+				"target_id": 13,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 5,
+				"target_id": 15,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 5,
+				"target_id": 19,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 5,
+				"target_id": 21,
+				"strength": 4.0000
+			},
+			{
+				"source_id": 5,
+				"target_id": 23,
+				"strength": 3.0000
+			},
+			{
+				"source_id": 5,
+				"target_id": 27,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 5,
+				"target_id": 29,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 5,
+				"target_id": 31,
+				"strength": 3.0000
+			},
+			{
+				"source_id": 5,
+				"target_id": 32,
+				"strength": 3.0000
+			},
+			{
+				"source_id": 5,
+				"target_id": 34,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 5,
+				"target_id": 35,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 5,
+				"target_id": 42,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 5,
+				"target_id": 44,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 5,
+				"target_id": 47,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 5,
+				"target_id": 52,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 5,
+				"target_id": 55,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 5,
+				"target_id": 56,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 5,
+				"target_id": 57,
+				"strength": 16.0000
+			},
+			{
+				"source_id": 5,
+				"target_id": 59,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 5,
+				"target_id": 61,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 5,
+				"target_id": 62,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 5,
+				"target_id": 72,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 5,
+				"target_id": 79,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 5,
+				"target_id": 80,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 5,
+				"target_id": 81,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 5,
+				"target_id": 85,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 6,
+				"target_id": 7,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 6,
+				"target_id": 10,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 6,
+				"target_id": 11,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 6,
+				"target_id": 12,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 6,
+				"target_id": 14,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 6,
+				"target_id": 15,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 6,
+				"target_id": 18,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 6,
+				"target_id": 19,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 6,
+				"target_id": 20,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 6,
+				"target_id": 21,
+				"strength": 3.0000
+			},
+			{
+				"source_id": 6,
+				"target_id": 23,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 6,
+				"target_id": 24,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 6,
+				"target_id": 26,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 6,
+				"target_id": 27,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 6,
+				"target_id": 28,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 6,
+				"target_id": 29,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 6,
+				"target_id": 30,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 6,
+				"target_id": 31,
+				"strength": 6.0000
+			},
+			{
+				"source_id": 6,
+				"target_id": 32,
+				"strength": 7.0000
+			},
+			{
+				"source_id": 6,
+				"target_id": 33,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 6,
+				"target_id": 34,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 6,
+				"target_id": 35,
+				"strength": 4.0000
+			},
+			{
+				"source_id": 6,
+				"target_id": 36,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 6,
+				"target_id": 37,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 6,
+				"target_id": 38,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 6,
+				"target_id": 40,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 6,
+				"target_id": 41,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 6,
+				"target_id": 42,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 6,
+				"target_id": 43,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 6,
+				"target_id": 44,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 6,
+				"target_id": 45,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 6,
+				"target_id": 46,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 6,
+				"target_id": 47,
+				"strength": 3.0000
+			},
+			{
+				"source_id": 6,
+				"target_id": 49,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 6,
+				"target_id": 50,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 6,
+				"target_id": 52,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 6,
+				"target_id": 53,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 6,
+				"target_id": 54,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 6,
+				"target_id": 55,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 6,
+				"target_id": 57,
+				"strength": 7.0000
+			},
+			{
+				"source_id": 6,
+				"target_id": 59,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 6,
+				"target_id": 60,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 6,
+				"target_id": 61,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 6,
+				"target_id": 62,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 6,
+				"target_id": 63,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 6,
+				"target_id": 64,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 6,
+				"target_id": 65,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 6,
+				"target_id": 68,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 6,
+				"target_id": 69,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 6,
+				"target_id": 72,
+				"strength": 3.0000
+			},
+			{
+				"source_id": 6,
+				"target_id": 75,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 6,
+				"target_id": 77,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 6,
+				"target_id": 78,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 6,
+				"target_id": 79,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 6,
+				"target_id": 80,
+				"strength": 3.0000
+			},
+			{
+				"source_id": 6,
+				"target_id": 81,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 6,
+				"target_id": 83,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 6,
+				"target_id": 84,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 6,
+				"target_id": 89,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 7,
+				"target_id": 10,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 7,
+				"target_id": 11,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 7,
+				"target_id": 12,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 7,
+				"target_id": 14,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 7,
+				"target_id": 15,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 7,
+				"target_id": 18,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 7,
+				"target_id": 19,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 7,
+				"target_id": 20,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 7,
+				"target_id": 21,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 7,
+				"target_id": 24,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 7,
+				"target_id": 26,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 7,
+				"target_id": 27,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 7,
+				"target_id": 28,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 7,
+				"target_id": 29,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 7,
+				"target_id": 30,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 7,
+				"target_id": 31,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 7,
+				"target_id": 32,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 7,
+				"target_id": 33,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 7,
+				"target_id": 34,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 7,
+				"target_id": 36,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 7,
+				"target_id": 37,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 7,
+				"target_id": 38,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 7,
+				"target_id": 41,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 7,
+				"target_id": 42,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 7,
+				"target_id": 43,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 7,
+				"target_id": 44,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 7,
+				"target_id": 45,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 7,
+				"target_id": 46,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 7,
+				"target_id": 47,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 7,
+				"target_id": 49,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 7,
+				"target_id": 50,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 7,
+				"target_id": 52,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 7,
+				"target_id": 53,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 7,
+				"target_id": 54,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 7,
+				"target_id": 55,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 7,
+				"target_id": 57,
+				"strength": 3.0000
+			},
+			{
+				"source_id": 7,
+				"target_id": 60,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 7,
+				"target_id": 61,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 7,
+				"target_id": 62,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 7,
+				"target_id": 63,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 7,
+				"target_id": 64,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 7,
+				"target_id": 65,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 7,
+				"target_id": 68,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 7,
+				"target_id": 69,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 7,
+				"target_id": 72,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 7,
+				"target_id": 75,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 7,
+				"target_id": 77,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 7,
+				"target_id": 78,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 7,
+				"target_id": 79,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 7,
+				"target_id": 80,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 7,
+				"target_id": 81,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 7,
+				"target_id": 83,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 7,
+				"target_id": 84,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 7,
+				"target_id": 89,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 8,
+				"target_id": 21,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 8,
+				"target_id": 28,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 8,
+				"target_id": 57,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 9,
+				"target_id": 11,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 9,
+				"target_id": 13,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 9,
+				"target_id": 21,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 9,
+				"target_id": 23,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 9,
+				"target_id": 27,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 9,
+				"target_id": 31,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 9,
+				"target_id": 32,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 9,
+				"target_id": 42,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 9,
+				"target_id": 47,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 9,
+				"target_id": 52,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 9,
+				"target_id": 56,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 9,
+				"target_id": 57,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 9,
+				"target_id": 62,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 9,
+				"target_id": 72,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 9,
+				"target_id": 79,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 9,
+				"target_id": 80,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 9,
+				"target_id": 81,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 9,
+				"target_id": 85,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 10,
+				"target_id": 11,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 10,
+				"target_id": 12,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 10,
+				"target_id": 14,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 10,
+				"target_id": 15,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 10,
+				"target_id": 18,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 10,
+				"target_id": 19,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 10,
+				"target_id": 20,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 10,
+				"target_id": 21,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 10,
+				"target_id": 24,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 10,
+				"target_id": 26,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 10,
+				"target_id": 27,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 10,
+				"target_id": 28,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 10,
+				"target_id": 29,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 10,
+				"target_id": 30,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 10,
+				"target_id": 31,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 10,
+				"target_id": 32,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 10,
+				"target_id": 33,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 10,
+				"target_id": 34,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 10,
+				"target_id": 36,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 10,
+				"target_id": 37,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 10,
+				"target_id": 38,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 10,
+				"target_id": 41,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 10,
+				"target_id": 42,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 10,
+				"target_id": 43,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 10,
+				"target_id": 44,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 10,
+				"target_id": 45,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 10,
+				"target_id": 46,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 10,
+				"target_id": 47,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 10,
+				"target_id": 49,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 10,
+				"target_id": 50,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 10,
+				"target_id": 52,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 10,
+				"target_id": 53,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 10,
+				"target_id": 54,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 10,
+				"target_id": 55,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 10,
+				"target_id": 57,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 10,
+				"target_id": 60,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 10,
+				"target_id": 61,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 10,
+				"target_id": 62,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 10,
+				"target_id": 63,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 10,
+				"target_id": 64,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 10,
+				"target_id": 65,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 10,
+				"target_id": 68,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 10,
+				"target_id": 69,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 10,
+				"target_id": 72,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 10,
+				"target_id": 75,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 10,
+				"target_id": 77,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 10,
+				"target_id": 78,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 10,
+				"target_id": 79,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 10,
+				"target_id": 80,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 10,
+				"target_id": 81,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 10,
+				"target_id": 83,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 10,
+				"target_id": 84,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 10,
+				"target_id": 89,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 11,
+				"target_id": 12,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 11,
+				"target_id": 13,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 11,
+				"target_id": 14,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 11,
+				"target_id": 15,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 11,
+				"target_id": 18,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 11,
+				"target_id": 19,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 11,
+				"target_id": 20,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 11,
+				"target_id": 21,
+				"strength": 3.0000
+			},
+			{
+				"source_id": 11,
+				"target_id": 23,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 11,
+				"target_id": 24,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 11,
+				"target_id": 26,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 11,
+				"target_id": 27,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 11,
+				"target_id": 28,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 11,
+				"target_id": 29,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 11,
+				"target_id": 30,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 11,
+				"target_id": 31,
+				"strength": 9.0000
+			},
+			{
+				"source_id": 11,
+				"target_id": 32,
+				"strength": 9.0000
+			},
+			{
+				"source_id": 11,
+				"target_id": 33,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 11,
+				"target_id": 34,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 11,
+				"target_id": 35,
+				"strength": 4.0000
+			},
+			{
+				"source_id": 11,
+				"target_id": 36,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 11,
+				"target_id": 37,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 11,
+				"target_id": 38,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 11,
+				"target_id": 40,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 11,
+				"target_id": 41,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 11,
+				"target_id": 42,
+				"strength": 3.0000
+			},
+			{
+				"source_id": 11,
+				"target_id": 43,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 11,
+				"target_id": 44,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 11,
+				"target_id": 45,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 11,
+				"target_id": 46,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 11,
+				"target_id": 47,
+				"strength": 8.0000
+			},
+			{
+				"source_id": 11,
+				"target_id": 49,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 11,
+				"target_id": 50,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 11,
+				"target_id": 52,
+				"strength": 3.0000
+			},
+			{
+				"source_id": 11,
+				"target_id": 53,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 11,
+				"target_id": 54,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 11,
+				"target_id": 55,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 11,
+				"target_id": 56,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 11,
+				"target_id": 57,
+				"strength": 55.0000
+			},
+			{
+				"source_id": 11,
+				"target_id": 58,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 11,
+				"target_id": 59,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 11,
+				"target_id": 60,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 11,
+				"target_id": 61,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 11,
+				"target_id": 62,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 11,
+				"target_id": 63,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 11,
+				"target_id": 64,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 11,
+				"target_id": 65,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 11,
+				"target_id": 66,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 11,
+				"target_id": 68,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 11,
+				"target_id": 69,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 11,
+				"target_id": 72,
+				"strength": 6.0000
+			},
+			{
+				"source_id": 11,
+				"target_id": 75,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 11,
+				"target_id": 77,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 11,
+				"target_id": 78,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 11,
+				"target_id": 79,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 11,
+				"target_id": 80,
+				"strength": 4.0000
+			},
+			{
+				"source_id": 11,
+				"target_id": 81,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 11,
+				"target_id": 82,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 11,
+				"target_id": 83,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 11,
+				"target_id": 84,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 11,
+				"target_id": 85,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 11,
+				"target_id": 87,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 11,
+				"target_id": 88,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 11,
+				"target_id": 89,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 12,
+				"target_id": 14,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 12,
+				"target_id": 15,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 12,
+				"target_id": 18,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 12,
+				"target_id": 19,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 12,
+				"target_id": 20,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 12,
+				"target_id": 21,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 12,
+				"target_id": 24,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 12,
+				"target_id": 26,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 12,
+				"target_id": 27,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 12,
+				"target_id": 28,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 12,
+				"target_id": 29,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 12,
+				"target_id": 30,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 12,
+				"target_id": 31,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 12,
+				"target_id": 32,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 12,
+				"target_id": 33,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 12,
+				"target_id": 34,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 12,
+				"target_id": 36,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 12,
+				"target_id": 37,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 12,
+				"target_id": 38,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 12,
+				"target_id": 41,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 12,
+				"target_id": 42,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 12,
+				"target_id": 43,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 12,
+				"target_id": 44,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 12,
+				"target_id": 45,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 12,
+				"target_id": 46,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 12,
+				"target_id": 47,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 12,
+				"target_id": 49,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 12,
+				"target_id": 50,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 12,
+				"target_id": 52,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 12,
+				"target_id": 53,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 12,
+				"target_id": 54,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 12,
+				"target_id": 55,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 12,
+				"target_id": 57,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 12,
+				"target_id": 60,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 12,
+				"target_id": 61,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 12,
+				"target_id": 62,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 12,
+				"target_id": 63,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 12,
+				"target_id": 64,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 12,
+				"target_id": 65,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 12,
+				"target_id": 68,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 12,
+				"target_id": 69,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 12,
+				"target_id": 72,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 12,
+				"target_id": 75,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 12,
+				"target_id": 77,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 12,
+				"target_id": 78,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 12,
+				"target_id": 79,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 12,
+				"target_id": 80,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 12,
+				"target_id": 81,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 12,
+				"target_id": 83,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 12,
+				"target_id": 84,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 12,
+				"target_id": 89,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 13,
+				"target_id": 21,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 13,
+				"target_id": 23,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 13,
+				"target_id": 27,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 13,
+				"target_id": 31,
+				"strength": 4.0000
+			},
+			{
+				"source_id": 13,
+				"target_id": 32,
+				"strength": 5.0000
+			},
+			{
+				"source_id": 13,
+				"target_id": 35,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 13,
+				"target_id": 42,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 13,
+				"target_id": 47,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 13,
+				"target_id": 52,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 13,
+				"target_id": 56,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 13,
+				"target_id": 57,
+				"strength": 7.0000
+			},
+			{
+				"source_id": 13,
+				"target_id": 62,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 13,
+				"target_id": 72,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 13,
+				"target_id": 79,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 13,
+				"target_id": 80,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 13,
+				"target_id": 81,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 13,
+				"target_id": 85,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 14,
+				"target_id": 15,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 14,
+				"target_id": 18,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 14,
+				"target_id": 19,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 14,
+				"target_id": 20,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 14,
+				"target_id": 21,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 14,
+				"target_id": 24,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 14,
+				"target_id": 26,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 14,
+				"target_id": 27,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 14,
+				"target_id": 28,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 14,
+				"target_id": 29,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 14,
+				"target_id": 30,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 14,
+				"target_id": 31,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 14,
+				"target_id": 32,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 14,
+				"target_id": 33,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 14,
+				"target_id": 34,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 14,
+				"target_id": 36,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 14,
+				"target_id": 37,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 14,
+				"target_id": 38,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 14,
+				"target_id": 41,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 14,
+				"target_id": 42,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 14,
+				"target_id": 43,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 14,
+				"target_id": 44,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 14,
+				"target_id": 45,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 14,
+				"target_id": 46,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 14,
+				"target_id": 47,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 14,
+				"target_id": 49,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 14,
+				"target_id": 50,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 14,
+				"target_id": 52,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 14,
+				"target_id": 53,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 14,
+				"target_id": 54,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 14,
+				"target_id": 55,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 14,
+				"target_id": 57,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 14,
+				"target_id": 60,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 14,
+				"target_id": 61,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 14,
+				"target_id": 62,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 14,
+				"target_id": 63,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 14,
+				"target_id": 64,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 14,
+				"target_id": 65,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 14,
+				"target_id": 68,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 14,
+				"target_id": 69,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 14,
+				"target_id": 72,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 14,
+				"target_id": 75,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 14,
+				"target_id": 77,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 14,
+				"target_id": 78,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 14,
+				"target_id": 79,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 14,
+				"target_id": 80,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 14,
+				"target_id": 81,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 14,
+				"target_id": 83,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 14,
+				"target_id": 84,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 14,
+				"target_id": 89,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 15,
+				"target_id": 18,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 15,
+				"target_id": 19,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 15,
+				"target_id": 20,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 15,
+				"target_id": 21,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 15,
+				"target_id": 23,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 15,
+				"target_id": 24,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 15,
+				"target_id": 26,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 15,
+				"target_id": 27,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 15,
+				"target_id": 28,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 15,
+				"target_id": 29,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 15,
+				"target_id": 30,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 15,
+				"target_id": 31,
+				"strength": 4.0000
+			},
+			{
+				"source_id": 15,
+				"target_id": 32,
+				"strength": 4.0000
+			},
+			{
+				"source_id": 15,
+				"target_id": 33,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 15,
+				"target_id": 34,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 15,
+				"target_id": 35,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 15,
+				"target_id": 36,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 15,
+				"target_id": 37,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 15,
+				"target_id": 38,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 15,
+				"target_id": 41,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 15,
+				"target_id": 42,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 15,
+				"target_id": 43,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 15,
+				"target_id": 44,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 15,
+				"target_id": 45,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 15,
+				"target_id": 46,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 15,
+				"target_id": 47,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 15,
+				"target_id": 49,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 15,
+				"target_id": 50,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 15,
+				"target_id": 52,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 15,
+				"target_id": 53,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 15,
+				"target_id": 54,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 15,
+				"target_id": 55,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 15,
+				"target_id": 57,
+				"strength": 11.0000
+			},
+			{
+				"source_id": 15,
+				"target_id": 59,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 15,
+				"target_id": 60,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 15,
+				"target_id": 61,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 15,
+				"target_id": 62,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 15,
+				"target_id": 63,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 15,
+				"target_id": 64,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 15,
+				"target_id": 65,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 15,
+				"target_id": 68,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 15,
+				"target_id": 69,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 15,
+				"target_id": 72,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 15,
+				"target_id": 75,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 15,
+				"target_id": 77,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 15,
+				"target_id": 78,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 15,
+				"target_id": 79,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 15,
+				"target_id": 80,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 15,
+				"target_id": 81,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 15,
+				"target_id": 82,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 15,
+				"target_id": 83,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 15,
+				"target_id": 84,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 15,
+				"target_id": 89,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 17,
+				"target_id": 31,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 17,
+				"target_id": 32,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 17,
+				"target_id": 57,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 18,
+				"target_id": 19,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 18,
+				"target_id": 20,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 18,
+				"target_id": 21,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 18,
+				"target_id": 24,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 18,
+				"target_id": 26,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 18,
+				"target_id": 27,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 18,
+				"target_id": 28,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 18,
+				"target_id": 29,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 18,
+				"target_id": 30,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 18,
+				"target_id": 31,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 18,
+				"target_id": 32,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 18,
+				"target_id": 33,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 18,
+				"target_id": 34,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 18,
+				"target_id": 36,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 18,
+				"target_id": 37,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 18,
+				"target_id": 38,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 18,
+				"target_id": 41,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 18,
+				"target_id": 42,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 18,
+				"target_id": 43,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 18,
+				"target_id": 44,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 18,
+				"target_id": 45,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 18,
+				"target_id": 46,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 18,
+				"target_id": 47,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 18,
+				"target_id": 49,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 18,
+				"target_id": 50,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 18,
+				"target_id": 52,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 18,
+				"target_id": 53,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 18,
+				"target_id": 54,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 18,
+				"target_id": 55,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 18,
+				"target_id": 57,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 18,
+				"target_id": 60,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 18,
+				"target_id": 61,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 18,
+				"target_id": 62,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 18,
+				"target_id": 63,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 18,
+				"target_id": 64,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 18,
+				"target_id": 65,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 18,
+				"target_id": 68,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 18,
+				"target_id": 69,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 18,
+				"target_id": 72,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 18,
+				"target_id": 75,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 18,
+				"target_id": 77,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 18,
+				"target_id": 78,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 18,
+				"target_id": 79,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 18,
+				"target_id": 80,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 18,
+				"target_id": 81,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 18,
+				"target_id": 83,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 18,
+				"target_id": 84,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 18,
+				"target_id": 89,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 19,
+				"target_id": 20,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 19,
+				"target_id": 21,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 19,
+				"target_id": 23,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 19,
+				"target_id": 24,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 19,
+				"target_id": 26,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 19,
+				"target_id": 27,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 19,
+				"target_id": 28,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 19,
+				"target_id": 29,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 19,
+				"target_id": 30,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 19,
+				"target_id": 31,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 19,
+				"target_id": 32,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 19,
+				"target_id": 33,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 19,
+				"target_id": 34,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 19,
+				"target_id": 35,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 19,
+				"target_id": 36,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 19,
+				"target_id": 37,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 19,
+				"target_id": 38,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 19,
+				"target_id": 41,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 19,
+				"target_id": 42,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 19,
+				"target_id": 43,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 19,
+				"target_id": 44,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 19,
+				"target_id": 45,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 19,
+				"target_id": 46,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 19,
+				"target_id": 47,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 19,
+				"target_id": 49,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 19,
+				"target_id": 50,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 19,
+				"target_id": 52,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 19,
+				"target_id": 53,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 19,
+				"target_id": 54,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 19,
+				"target_id": 55,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 19,
+				"target_id": 57,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 19,
+				"target_id": 59,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 19,
+				"target_id": 60,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 19,
+				"target_id": 61,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 19,
+				"target_id": 62,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 19,
+				"target_id": 63,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 19,
+				"target_id": 64,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 19,
+				"target_id": 65,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 19,
+				"target_id": 68,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 19,
+				"target_id": 69,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 19,
+				"target_id": 72,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 19,
+				"target_id": 75,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 19,
+				"target_id": 77,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 19,
+				"target_id": 78,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 19,
+				"target_id": 79,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 19,
+				"target_id": 80,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 19,
+				"target_id": 81,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 19,
+				"target_id": 83,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 19,
+				"target_id": 84,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 19,
+				"target_id": 89,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 20,
+				"target_id": 21,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 20,
+				"target_id": 24,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 20,
+				"target_id": 26,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 20,
+				"target_id": 27,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 20,
+				"target_id": 28,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 20,
+				"target_id": 29,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 20,
+				"target_id": 30,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 20,
+				"target_id": 31,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 20,
+				"target_id": 32,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 20,
+				"target_id": 33,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 20,
+				"target_id": 34,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 20,
+				"target_id": 35,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 20,
+				"target_id": 36,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 20,
+				"target_id": 37,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 20,
+				"target_id": 38,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 20,
+				"target_id": 41,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 20,
+				"target_id": 42,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 20,
+				"target_id": 43,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 20,
+				"target_id": 44,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 20,
+				"target_id": 45,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 20,
+				"target_id": 46,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 20,
+				"target_id": 47,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 20,
+				"target_id": 49,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 20,
+				"target_id": 50,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 20,
+				"target_id": 52,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 20,
+				"target_id": 53,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 20,
+				"target_id": 54,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 20,
+				"target_id": 55,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 20,
+				"target_id": 57,
+				"strength": 13.0000
+			},
+			{
+				"source_id": 20,
+				"target_id": 60,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 20,
+				"target_id": 61,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 20,
+				"target_id": 62,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 20,
+				"target_id": 63,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 20,
+				"target_id": 64,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 20,
+				"target_id": 65,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 20,
+				"target_id": 68,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 20,
+				"target_id": 69,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 20,
+				"target_id": 72,
+				"strength": 3.0000
+			},
+			{
+				"source_id": 20,
+				"target_id": 75,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 20,
+				"target_id": 77,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 20,
+				"target_id": 78,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 20,
+				"target_id": 79,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 20,
+				"target_id": 80,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 20,
+				"target_id": 81,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 20,
+				"target_id": 83,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 20,
+				"target_id": 84,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 20,
+				"target_id": 89,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 21,
+				"target_id": 23,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 21,
+				"target_id": 24,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 21,
+				"target_id": 26,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 21,
+				"target_id": 27,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 21,
+				"target_id": 28,
+				"strength": 3.0000
+			},
+			{
+				"source_id": 21,
+				"target_id": 29,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 21,
+				"target_id": 30,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 21,
+				"target_id": 31,
+				"strength": 9.0000
+			},
+			{
+				"source_id": 21,
+				"target_id": 32,
+				"strength": 4.0000
+			},
+			{
+				"source_id": 21,
+				"target_id": 33,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 21,
+				"target_id": 34,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 21,
+				"target_id": 35,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 21,
+				"target_id": 36,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 21,
+				"target_id": 37,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 21,
+				"target_id": 38,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 21,
+				"target_id": 41,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 21,
+				"target_id": 42,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 21,
+				"target_id": 43,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 21,
+				"target_id": 44,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 21,
+				"target_id": 45,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 21,
+				"target_id": 46,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 21,
+				"target_id": 47,
+				"strength": 3.0000
+			},
+			{
+				"source_id": 21,
+				"target_id": 49,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 21,
+				"target_id": 50,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 21,
+				"target_id": 52,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 21,
+				"target_id": 53,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 21,
+				"target_id": 54,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 21,
+				"target_id": 55,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 21,
+				"target_id": 56,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 21,
+				"target_id": 57,
+				"strength": 26.0000
+			},
+			{
+				"source_id": 21,
+				"target_id": 59,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 21,
+				"target_id": 60,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 21,
+				"target_id": 61,
+				"strength": 3.0000
+			},
+			{
+				"source_id": 21,
+				"target_id": 62,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 21,
+				"target_id": 63,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 21,
+				"target_id": 64,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 21,
+				"target_id": 65,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 21,
+				"target_id": 66,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 21,
+				"target_id": 68,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 21,
+				"target_id": 69,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 21,
+				"target_id": 72,
+				"strength": 3.0000
+			},
+			{
+				"source_id": 21,
+				"target_id": 75,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 21,
+				"target_id": 77,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 21,
+				"target_id": 78,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 21,
+				"target_id": 79,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 21,
+				"target_id": 80,
+				"strength": 3.0000
+			},
+			{
+				"source_id": 21,
+				"target_id": 81,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 21,
+				"target_id": 83,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 21,
+				"target_id": 84,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 21,
+				"target_id": 85,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 21,
+				"target_id": 88,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 21,
+				"target_id": 89,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 22,
+				"target_id": 42,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 22,
+				"target_id": 57,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 23,
+				"target_id": 27,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 23,
+				"target_id": 29,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 23,
+				"target_id": 31,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 23,
+				"target_id": 32,
+				"strength": 3.0000
+			},
+			{
+				"source_id": 23,
+				"target_id": 34,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 23,
+				"target_id": 35,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 23,
+				"target_id": 42,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 23,
+				"target_id": 44,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 23,
+				"target_id": 47,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 23,
+				"target_id": 52,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 23,
+				"target_id": 55,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 23,
+				"target_id": 56,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 23,
+				"target_id": 57,
+				"strength": 4.0000
+			},
+			{
+				"source_id": 23,
+				"target_id": 59,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 23,
+				"target_id": 61,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 23,
+				"target_id": 62,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 23,
+				"target_id": 72,
+				"strength": 3.0000
+			},
+			{
+				"source_id": 23,
+				"target_id": 79,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 23,
+				"target_id": 80,
+				"strength": 3.0000
+			},
+			{
+				"source_id": 23,
+				"target_id": 81,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 23,
+				"target_id": 85,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 24,
+				"target_id": 26,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 24,
+				"target_id": 27,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 24,
+				"target_id": 28,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 24,
+				"target_id": 29,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 24,
+				"target_id": 30,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 24,
+				"target_id": 31,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 24,
+				"target_id": 32,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 24,
+				"target_id": 33,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 24,
+				"target_id": 34,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 24,
+				"target_id": 36,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 24,
+				"target_id": 37,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 24,
+				"target_id": 38,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 24,
+				"target_id": 41,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 24,
+				"target_id": 42,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 24,
+				"target_id": 43,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 24,
+				"target_id": 44,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 24,
+				"target_id": 45,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 24,
+				"target_id": 46,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 24,
+				"target_id": 47,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 24,
+				"target_id": 49,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 24,
+				"target_id": 50,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 24,
+				"target_id": 52,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 24,
+				"target_id": 53,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 24,
+				"target_id": 54,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 24,
+				"target_id": 55,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 24,
+				"target_id": 57,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 24,
+				"target_id": 60,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 24,
+				"target_id": 61,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 24,
+				"target_id": 62,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 24,
+				"target_id": 63,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 24,
+				"target_id": 64,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 24,
+				"target_id": 65,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 24,
+				"target_id": 68,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 24,
+				"target_id": 69,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 24,
+				"target_id": 72,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 24,
+				"target_id": 75,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 24,
+				"target_id": 77,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 24,
+				"target_id": 78,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 24,
+				"target_id": 79,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 24,
+				"target_id": 80,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 24,
+				"target_id": 81,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 24,
+				"target_id": 83,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 24,
+				"target_id": 84,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 24,
+				"target_id": 89,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 25,
+				"target_id": 57,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 26,
+				"target_id": 27,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 26,
+				"target_id": 28,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 26,
+				"target_id": 29,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 26,
+				"target_id": 30,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 26,
+				"target_id": 31,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 26,
+				"target_id": 32,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 26,
+				"target_id": 33,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 26,
+				"target_id": 34,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 26,
+				"target_id": 36,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 26,
+				"target_id": 37,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 26,
+				"target_id": 38,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 26,
+				"target_id": 41,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 26,
+				"target_id": 42,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 26,
+				"target_id": 43,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 26,
+				"target_id": 44,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 26,
+				"target_id": 45,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 26,
+				"target_id": 46,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 26,
+				"target_id": 47,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 26,
+				"target_id": 49,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 26,
+				"target_id": 50,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 26,
+				"target_id": 52,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 26,
+				"target_id": 53,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 26,
+				"target_id": 54,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 26,
+				"target_id": 55,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 26,
+				"target_id": 57,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 26,
+				"target_id": 60,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 26,
+				"target_id": 61,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 26,
+				"target_id": 62,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 26,
+				"target_id": 63,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 26,
+				"target_id": 64,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 26,
+				"target_id": 65,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 26,
+				"target_id": 68,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 26,
+				"target_id": 69,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 26,
+				"target_id": 72,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 26,
+				"target_id": 75,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 26,
+				"target_id": 77,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 26,
+				"target_id": 78,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 26,
+				"target_id": 79,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 26,
+				"target_id": 80,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 26,
+				"target_id": 81,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 26,
+				"target_id": 83,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 26,
+				"target_id": 84,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 26,
+				"target_id": 89,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 27,
+				"target_id": 28,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 27,
+				"target_id": 29,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 27,
+				"target_id": 30,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 27,
+				"target_id": 31,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 27,
+				"target_id": 32,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 27,
+				"target_id": 33,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 27,
+				"target_id": 34,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 27,
+				"target_id": 36,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 27,
+				"target_id": 37,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 27,
+				"target_id": 38,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 27,
+				"target_id": 41,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 27,
+				"target_id": 42,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 27,
+				"target_id": 43,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 27,
+				"target_id": 44,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 27,
+				"target_id": 45,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 27,
+				"target_id": 46,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 27,
+				"target_id": 47,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 27,
+				"target_id": 49,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 27,
+				"target_id": 50,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 27,
+				"target_id": 52,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 27,
+				"target_id": 53,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 27,
+				"target_id": 54,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 27,
+				"target_id": 55,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 27,
+				"target_id": 56,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 27,
+				"target_id": 57,
+				"strength": 7.0000
+			},
+			{
+				"source_id": 27,
+				"target_id": 60,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 27,
+				"target_id": 61,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 27,
+				"target_id": 62,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 27,
+				"target_id": 63,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 27,
+				"target_id": 64,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 27,
+				"target_id": 65,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 27,
+				"target_id": 67,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 27,
+				"target_id": 68,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 27,
+				"target_id": 69,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 27,
+				"target_id": 72,
+				"strength": 4.0000
+			},
+			{
+				"source_id": 27,
+				"target_id": 75,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 27,
+				"target_id": 77,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 27,
+				"target_id": 78,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 27,
+				"target_id": 79,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 27,
+				"target_id": 80,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 27,
+				"target_id": 81,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 27,
+				"target_id": 83,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 27,
+				"target_id": 84,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 27,
+				"target_id": 85,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 27,
+				"target_id": 89,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 28,
+				"target_id": 29,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 28,
+				"target_id": 30,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 28,
+				"target_id": 31,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 28,
+				"target_id": 32,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 28,
+				"target_id": 33,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 28,
+				"target_id": 34,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 28,
+				"target_id": 36,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 28,
+				"target_id": 37,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 28,
+				"target_id": 38,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 28,
+				"target_id": 41,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 28,
+				"target_id": 42,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 28,
+				"target_id": 43,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 28,
+				"target_id": 44,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 28,
+				"target_id": 45,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 28,
+				"target_id": 46,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 28,
+				"target_id": 47,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 28,
+				"target_id": 49,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 28,
+				"target_id": 50,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 28,
+				"target_id": 52,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 28,
+				"target_id": 53,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 28,
+				"target_id": 54,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 28,
+				"target_id": 55,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 28,
+				"target_id": 57,
+				"strength": 6.0000
+			},
+			{
+				"source_id": 28,
+				"target_id": 60,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 28,
+				"target_id": 61,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 28,
+				"target_id": 62,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 28,
+				"target_id": 63,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 28,
+				"target_id": 64,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 28,
+				"target_id": 65,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 28,
+				"target_id": 66,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 28,
+				"target_id": 68,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 28,
+				"target_id": 69,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 28,
+				"target_id": 72,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 28,
+				"target_id": 75,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 28,
+				"target_id": 77,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 28,
+				"target_id": 78,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 28,
+				"target_id": 79,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 28,
+				"target_id": 80,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 28,
+				"target_id": 81,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 28,
+				"target_id": 83,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 28,
+				"target_id": 84,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 28,
+				"target_id": 87,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 28,
+				"target_id": 88,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 28,
+				"target_id": 89,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 29,
+				"target_id": 30,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 29,
+				"target_id": 31,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 29,
+				"target_id": 32,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 29,
+				"target_id": 33,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 29,
+				"target_id": 34,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 29,
+				"target_id": 35,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 29,
+				"target_id": 36,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 29,
+				"target_id": 37,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 29,
+				"target_id": 38,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 29,
+				"target_id": 41,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 29,
+				"target_id": 42,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 29,
+				"target_id": 43,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 29,
+				"target_id": 44,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 29,
+				"target_id": 45,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 29,
+				"target_id": 46,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 29,
+				"target_id": 47,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 29,
+				"target_id": 49,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 29,
+				"target_id": 50,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 29,
+				"target_id": 52,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 29,
+				"target_id": 53,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 29,
+				"target_id": 54,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 29,
+				"target_id": 55,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 29,
+				"target_id": 57,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 29,
+				"target_id": 59,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 29,
+				"target_id": 60,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 29,
+				"target_id": 61,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 29,
+				"target_id": 62,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 29,
+				"target_id": 63,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 29,
+				"target_id": 64,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 29,
+				"target_id": 65,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 29,
+				"target_id": 68,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 29,
+				"target_id": 69,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 29,
+				"target_id": 72,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 29,
+				"target_id": 75,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 29,
+				"target_id": 77,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 29,
+				"target_id": 78,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 29,
+				"target_id": 79,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 29,
+				"target_id": 80,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 29,
+				"target_id": 81,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 29,
+				"target_id": 83,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 29,
+				"target_id": 84,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 29,
+				"target_id": 89,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 30,
+				"target_id": 31,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 30,
+				"target_id": 32,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 30,
+				"target_id": 33,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 30,
+				"target_id": 34,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 30,
+				"target_id": 36,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 30,
+				"target_id": 37,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 30,
+				"target_id": 38,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 30,
+				"target_id": 41,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 30,
+				"target_id": 42,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 30,
+				"target_id": 43,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 30,
+				"target_id": 44,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 30,
+				"target_id": 45,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 30,
+				"target_id": 46,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 30,
+				"target_id": 47,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 30,
+				"target_id": 49,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 30,
+				"target_id": 50,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 30,
+				"target_id": 52,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 30,
+				"target_id": 53,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 30,
+				"target_id": 54,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 30,
+				"target_id": 55,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 30,
+				"target_id": 57,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 30,
+				"target_id": 60,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 30,
+				"target_id": 61,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 30,
+				"target_id": 62,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 30,
+				"target_id": 63,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 30,
+				"target_id": 64,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 30,
+				"target_id": 65,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 30,
+				"target_id": 68,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 30,
+				"target_id": 69,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 30,
+				"target_id": 72,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 30,
+				"target_id": 75,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 30,
+				"target_id": 77,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 30,
+				"target_id": 78,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 30,
+				"target_id": 79,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 30,
+				"target_id": 80,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 30,
+				"target_id": 81,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 30,
+				"target_id": 83,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 30,
+				"target_id": 84,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 30,
+				"target_id": 89,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 31,
+				"target_id": 32,
+				"strength": 25.0000
+			},
+			{
+				"source_id": 31,
+				"target_id": 33,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 31,
+				"target_id": 34,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 31,
+				"target_id": 35,
+				"strength": 15.0000
+			},
+			{
+				"source_id": 31,
+				"target_id": 36,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 31,
+				"target_id": 37,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 31,
+				"target_id": 38,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 31,
+				"target_id": 40,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 31,
+				"target_id": 41,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 31,
+				"target_id": 42,
+				"strength": 4.0000
+			},
+			{
+				"source_id": 31,
+				"target_id": 43,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 31,
+				"target_id": 44,
+				"strength": 3.0000
+			},
+			{
+				"source_id": 31,
+				"target_id": 45,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 31,
+				"target_id": 46,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 31,
+				"target_id": 47,
+				"strength": 4.0000
+			},
+			{
+				"source_id": 31,
+				"target_id": 49,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 31,
+				"target_id": 50,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 31,
+				"target_id": 52,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 31,
+				"target_id": 53,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 31,
+				"target_id": 54,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 31,
+				"target_id": 55,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 31,
+				"target_id": 56,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 31,
+				"target_id": 57,
+				"strength": 132.0000
+			},
+			{
+				"source_id": 31,
+				"target_id": 59,
+				"strength": 5.0000
+			},
+			{
+				"source_id": 31,
+				"target_id": 60,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 31,
+				"target_id": 61,
+				"strength": 4.0000
+			},
+			{
+				"source_id": 31,
+				"target_id": 62,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 31,
+				"target_id": 63,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 31,
+				"target_id": 64,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 31,
+				"target_id": 65,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 31,
+				"target_id": 67,
+				"strength": 11.0000
+			},
+			{
+				"source_id": 31,
+				"target_id": 68,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 31,
+				"target_id": 69,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 31,
+				"target_id": 70,
+				"strength": 8.0000
+			},
+			{
+				"source_id": 31,
+				"target_id": 71,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 31,
+				"target_id": 72,
+				"strength": 6.0000
+			},
+			{
+				"source_id": 31,
+				"target_id": 74,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 31,
+				"target_id": 75,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 31,
+				"target_id": 77,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 31,
+				"target_id": 78,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 31,
+				"target_id": 79,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 31,
+				"target_id": 80,
+				"strength": 5.0000
+			},
+			{
+				"source_id": 31,
+				"target_id": 81,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 31,
+				"target_id": 83,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 31,
+				"target_id": 84,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 31,
+				"target_id": 85,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 31,
+				"target_id": 87,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 31,
+				"target_id": 89,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 32,
+				"target_id": 33,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 32,
+				"target_id": 34,
+				"strength": 3.0000
+			},
+			{
+				"source_id": 32,
+				"target_id": 35,
+				"strength": 12.0000
+			},
+			{
+				"source_id": 32,
+				"target_id": 36,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 32,
+				"target_id": 37,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 32,
+				"target_id": 38,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 32,
+				"target_id": 40,
+				"strength": 3.0000
+			},
+			{
+				"source_id": 32,
+				"target_id": 41,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 32,
+				"target_id": 42,
+				"strength": 5.0000
+			},
+			{
+				"source_id": 32,
+				"target_id": 43,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 32,
+				"target_id": 44,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 32,
+				"target_id": 45,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 32,
+				"target_id": 46,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 32,
+				"target_id": 47,
+				"strength": 7.0000
+			},
+			{
+				"source_id": 32,
+				"target_id": 49,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 32,
+				"target_id": 50,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 32,
+				"target_id": 52,
+				"strength": 3.0000
+			},
+			{
+				"source_id": 32,
+				"target_id": 53,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 32,
+				"target_id": 54,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 32,
+				"target_id": 55,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 32,
+				"target_id": 56,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 32,
+				"target_id": 57,
+				"strength": 62.0000
+			},
+			{
+				"source_id": 32,
+				"target_id": 59,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 32,
+				"target_id": 60,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 32,
+				"target_id": 61,
+				"strength": 3.0000
+			},
+			{
+				"source_id": 32,
+				"target_id": 62,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 32,
+				"target_id": 63,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 32,
+				"target_id": 64,
+				"strength": 4.0000
+			},
+			{
+				"source_id": 32,
+				"target_id": 65,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 32,
+				"target_id": 68,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 32,
+				"target_id": 69,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 32,
+				"target_id": 70,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 32,
+				"target_id": 71,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 32,
+				"target_id": 72,
+				"strength": 9.0000
+			},
+			{
+				"source_id": 32,
+				"target_id": 73,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 32,
+				"target_id": 75,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 32,
+				"target_id": 77,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 32,
+				"target_id": 78,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 32,
+				"target_id": 79,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 32,
+				"target_id": 80,
+				"strength": 6.0000
+			},
+			{
+				"source_id": 32,
+				"target_id": 81,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 32,
+				"target_id": 83,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 32,
+				"target_id": 84,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 32,
+				"target_id": 85,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 32,
+				"target_id": 89,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 33,
+				"target_id": 34,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 33,
+				"target_id": 36,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 33,
+				"target_id": 37,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 33,
+				"target_id": 38,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 33,
+				"target_id": 41,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 33,
+				"target_id": 42,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 33,
+				"target_id": 43,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 33,
+				"target_id": 44,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 33,
+				"target_id": 45,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 33,
+				"target_id": 46,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 33,
+				"target_id": 47,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 33,
+				"target_id": 49,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 33,
+				"target_id": 50,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 33,
+				"target_id": 52,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 33,
+				"target_id": 53,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 33,
+				"target_id": 54,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 33,
+				"target_id": 55,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 33,
+				"target_id": 57,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 33,
+				"target_id": 60,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 33,
+				"target_id": 61,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 33,
+				"target_id": 62,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 33,
+				"target_id": 63,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 33,
+				"target_id": 64,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 33,
+				"target_id": 65,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 33,
+				"target_id": 68,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 33,
+				"target_id": 69,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 33,
+				"target_id": 72,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 33,
+				"target_id": 75,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 33,
+				"target_id": 77,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 33,
+				"target_id": 78,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 33,
+				"target_id": 79,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 33,
+				"target_id": 80,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 33,
+				"target_id": 81,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 33,
+				"target_id": 83,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 33,
+				"target_id": 84,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 33,
+				"target_id": 89,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 34,
+				"target_id": 35,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 34,
+				"target_id": 36,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 34,
+				"target_id": 37,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 34,
+				"target_id": 38,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 34,
+				"target_id": 41,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 34,
+				"target_id": 42,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 34,
+				"target_id": 43,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 34,
+				"target_id": 44,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 34,
+				"target_id": 45,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 34,
+				"target_id": 46,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 34,
+				"target_id": 47,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 34,
+				"target_id": 49,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 34,
+				"target_id": 50,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 34,
+				"target_id": 52,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 34,
+				"target_id": 53,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 34,
+				"target_id": 54,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 34,
+				"target_id": 55,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 34,
+				"target_id": 57,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 34,
+				"target_id": 59,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 34,
+				"target_id": 60,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 34,
+				"target_id": 61,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 34,
+				"target_id": 62,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 34,
+				"target_id": 63,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 34,
+				"target_id": 64,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 34,
+				"target_id": 65,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 34,
+				"target_id": 68,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 34,
+				"target_id": 69,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 34,
+				"target_id": 72,
+				"strength": 3.0000
+			},
+			{
+				"source_id": 34,
+				"target_id": 75,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 34,
+				"target_id": 77,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 34,
+				"target_id": 78,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 34,
+				"target_id": 79,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 34,
+				"target_id": 80,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 34,
+				"target_id": 81,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 34,
+				"target_id": 83,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 34,
+				"target_id": 84,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 34,
+				"target_id": 89,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 35,
+				"target_id": 40,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 35,
+				"target_id": 42,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 35,
+				"target_id": 44,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 35,
+				"target_id": 47,
+				"strength": 4.0000
+			},
+			{
+				"source_id": 35,
+				"target_id": 55,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 35,
+				"target_id": 57,
+				"strength": 33.0000
+			},
+			{
+				"source_id": 35,
+				"target_id": 59,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 35,
+				"target_id": 61,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 35,
+				"target_id": 64,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 35,
+				"target_id": 72,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 35,
+				"target_id": 74,
+				"strength": 5.0000
+			},
+			{
+				"source_id": 35,
+				"target_id": 80,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 35,
+				"target_id": 86,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 36,
+				"target_id": 37,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 36,
+				"target_id": 38,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 36,
+				"target_id": 41,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 36,
+				"target_id": 42,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 36,
+				"target_id": 43,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 36,
+				"target_id": 44,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 36,
+				"target_id": 45,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 36,
+				"target_id": 46,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 36,
+				"target_id": 47,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 36,
+				"target_id": 49,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 36,
+				"target_id": 50,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 36,
+				"target_id": 52,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 36,
+				"target_id": 53,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 36,
+				"target_id": 54,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 36,
+				"target_id": 55,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 36,
+				"target_id": 57,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 36,
+				"target_id": 60,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 36,
+				"target_id": 61,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 36,
+				"target_id": 62,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 36,
+				"target_id": 63,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 36,
+				"target_id": 64,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 36,
+				"target_id": 65,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 36,
+				"target_id": 68,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 36,
+				"target_id": 69,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 36,
+				"target_id": 72,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 36,
+				"target_id": 75,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 36,
+				"target_id": 77,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 36,
+				"target_id": 78,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 36,
+				"target_id": 79,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 36,
+				"target_id": 80,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 36,
+				"target_id": 81,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 36,
+				"target_id": 83,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 36,
+				"target_id": 84,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 36,
+				"target_id": 89,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 37,
+				"target_id": 38,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 37,
+				"target_id": 41,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 37,
+				"target_id": 42,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 37,
+				"target_id": 43,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 37,
+				"target_id": 44,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 37,
+				"target_id": 45,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 37,
+				"target_id": 46,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 37,
+				"target_id": 47,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 37,
+				"target_id": 49,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 37,
+				"target_id": 50,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 37,
+				"target_id": 52,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 37,
+				"target_id": 53,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 37,
+				"target_id": 54,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 37,
+				"target_id": 55,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 37,
+				"target_id": 57,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 37,
+				"target_id": 60,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 37,
+				"target_id": 61,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 37,
+				"target_id": 62,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 37,
+				"target_id": 63,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 37,
+				"target_id": 64,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 37,
+				"target_id": 65,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 37,
+				"target_id": 68,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 37,
+				"target_id": 69,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 37,
+				"target_id": 72,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 37,
+				"target_id": 75,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 37,
+				"target_id": 77,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 37,
+				"target_id": 78,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 37,
+				"target_id": 79,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 37,
+				"target_id": 80,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 37,
+				"target_id": 81,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 37,
+				"target_id": 83,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 37,
+				"target_id": 84,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 37,
+				"target_id": 89,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 38,
+				"target_id": 41,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 38,
+				"target_id": 42,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 38,
+				"target_id": 43,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 38,
+				"target_id": 44,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 38,
+				"target_id": 45,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 38,
+				"target_id": 46,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 38,
+				"target_id": 47,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 38,
+				"target_id": 49,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 38,
+				"target_id": 50,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 38,
+				"target_id": 52,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 38,
+				"target_id": 53,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 38,
+				"target_id": 54,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 38,
+				"target_id": 55,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 38,
+				"target_id": 57,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 38,
+				"target_id": 60,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 38,
+				"target_id": 61,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 38,
+				"target_id": 62,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 38,
+				"target_id": 63,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 38,
+				"target_id": 64,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 38,
+				"target_id": 65,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 38,
+				"target_id": 68,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 38,
+				"target_id": 69,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 38,
+				"target_id": 72,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 38,
+				"target_id": 75,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 38,
+				"target_id": 77,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 38,
+				"target_id": 78,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 38,
+				"target_id": 79,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 38,
+				"target_id": 80,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 38,
+				"target_id": 81,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 38,
+				"target_id": 83,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 38,
+				"target_id": 84,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 38,
+				"target_id": 89,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 39,
+				"target_id": 57,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 40,
+				"target_id": 42,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 40,
+				"target_id": 47,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 40,
+				"target_id": 57,
+				"strength": 3.0000
+			},
+			{
+				"source_id": 40,
+				"target_id": 64,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 40,
+				"target_id": 72,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 40,
+				"target_id": 73,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 41,
+				"target_id": 42,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 41,
+				"target_id": 43,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 41,
+				"target_id": 44,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 41,
+				"target_id": 45,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 41,
+				"target_id": 46,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 41,
+				"target_id": 47,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 41,
+				"target_id": 49,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 41,
+				"target_id": 50,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 41,
+				"target_id": 52,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 41,
+				"target_id": 53,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 41,
+				"target_id": 54,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 41,
+				"target_id": 55,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 41,
+				"target_id": 57,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 41,
+				"target_id": 60,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 41,
+				"target_id": 61,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 41,
+				"target_id": 62,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 41,
+				"target_id": 63,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 41,
+				"target_id": 64,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 41,
+				"target_id": 65,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 41,
+				"target_id": 68,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 41,
+				"target_id": 69,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 41,
+				"target_id": 72,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 41,
+				"target_id": 75,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 41,
+				"target_id": 77,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 41,
+				"target_id": 78,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 41,
+				"target_id": 79,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 41,
+				"target_id": 80,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 41,
+				"target_id": 81,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 41,
+				"target_id": 83,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 41,
+				"target_id": 84,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 41,
+				"target_id": 89,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 42,
+				"target_id": 43,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 42,
+				"target_id": 44,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 42,
+				"target_id": 45,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 42,
+				"target_id": 46,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 42,
+				"target_id": 47,
+				"strength": 3.0000
+			},
+			{
+				"source_id": 42,
+				"target_id": 49,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 42,
+				"target_id": 50,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 42,
+				"target_id": 52,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 42,
+				"target_id": 53,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 42,
+				"target_id": 54,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 42,
+				"target_id": 55,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 42,
+				"target_id": 56,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 42,
+				"target_id": 57,
+				"strength": 9.0000
+			},
+			{
+				"source_id": 42,
+				"target_id": 60,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 42,
+				"target_id": 61,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 42,
+				"target_id": 62,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 42,
+				"target_id": 63,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 42,
+				"target_id": 64,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 42,
+				"target_id": 65,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 42,
+				"target_id": 68,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 42,
+				"target_id": 69,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 42,
+				"target_id": 72,
+				"strength": 3.0000
+			},
+			{
+				"source_id": 42,
+				"target_id": 75,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 42,
+				"target_id": 77,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 42,
+				"target_id": 78,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 42,
+				"target_id": 79,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 42,
+				"target_id": 80,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 42,
+				"target_id": 81,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 42,
+				"target_id": 83,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 42,
+				"target_id": 84,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 42,
+				"target_id": 85,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 42,
+				"target_id": 89,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 43,
+				"target_id": 44,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 43,
+				"target_id": 45,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 43,
+				"target_id": 46,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 43,
+				"target_id": 47,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 43,
+				"target_id": 49,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 43,
+				"target_id": 50,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 43,
+				"target_id": 52,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 43,
+				"target_id": 53,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 43,
+				"target_id": 54,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 43,
+				"target_id": 55,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 43,
+				"target_id": 57,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 43,
+				"target_id": 60,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 43,
+				"target_id": 61,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 43,
+				"target_id": 62,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 43,
+				"target_id": 63,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 43,
+				"target_id": 64,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 43,
+				"target_id": 65,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 43,
+				"target_id": 68,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 43,
+				"target_id": 69,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 43,
+				"target_id": 72,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 43,
+				"target_id": 75,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 43,
+				"target_id": 77,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 43,
+				"target_id": 78,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 43,
+				"target_id": 79,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 43,
+				"target_id": 80,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 43,
+				"target_id": 81,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 43,
+				"target_id": 83,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 43,
+				"target_id": 84,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 43,
+				"target_id": 89,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 44,
+				"target_id": 45,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 44,
+				"target_id": 46,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 44,
+				"target_id": 47,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 44,
+				"target_id": 49,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 44,
+				"target_id": 50,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 44,
+				"target_id": 52,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 44,
+				"target_id": 53,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 44,
+				"target_id": 54,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 44,
+				"target_id": 55,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 44,
+				"target_id": 57,
+				"strength": 6.0000
+			},
+			{
+				"source_id": 44,
+				"target_id": 59,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 44,
+				"target_id": 60,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 44,
+				"target_id": 61,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 44,
+				"target_id": 62,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 44,
+				"target_id": 63,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 44,
+				"target_id": 64,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 44,
+				"target_id": 65,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 44,
+				"target_id": 68,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 44,
+				"target_id": 69,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 44,
+				"target_id": 72,
+				"strength": 6.0000
+			},
+			{
+				"source_id": 44,
+				"target_id": 75,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 44,
+				"target_id": 77,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 44,
+				"target_id": 78,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 44,
+				"target_id": 79,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 44,
+				"target_id": 80,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 44,
+				"target_id": 81,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 44,
+				"target_id": 83,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 44,
+				"target_id": 84,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 44,
+				"target_id": 89,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 45,
+				"target_id": 46,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 45,
+				"target_id": 47,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 45,
+				"target_id": 49,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 45,
+				"target_id": 50,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 45,
+				"target_id": 52,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 45,
+				"target_id": 53,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 45,
+				"target_id": 54,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 45,
+				"target_id": 55,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 45,
+				"target_id": 57,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 45,
+				"target_id": 60,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 45,
+				"target_id": 61,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 45,
+				"target_id": 62,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 45,
+				"target_id": 63,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 45,
+				"target_id": 64,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 45,
+				"target_id": 65,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 45,
+				"target_id": 68,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 45,
+				"target_id": 69,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 45,
+				"target_id": 72,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 45,
+				"target_id": 75,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 45,
+				"target_id": 77,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 45,
+				"target_id": 78,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 45,
+				"target_id": 79,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 45,
+				"target_id": 80,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 45,
+				"target_id": 81,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 45,
+				"target_id": 83,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 45,
+				"target_id": 84,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 45,
+				"target_id": 89,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 46,
+				"target_id": 47,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 46,
+				"target_id": 49,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 46,
+				"target_id": 50,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 46,
+				"target_id": 52,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 46,
+				"target_id": 53,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 46,
+				"target_id": 54,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 46,
+				"target_id": 55,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 46,
+				"target_id": 57,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 46,
+				"target_id": 60,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 46,
+				"target_id": 61,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 46,
+				"target_id": 62,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 46,
+				"target_id": 63,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 46,
+				"target_id": 64,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 46,
+				"target_id": 65,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 46,
+				"target_id": 68,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 46,
+				"target_id": 69,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 46,
+				"target_id": 72,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 46,
+				"target_id": 75,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 46,
+				"target_id": 77,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 46,
+				"target_id": 78,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 46,
+				"target_id": 79,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 46,
+				"target_id": 80,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 46,
+				"target_id": 81,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 46,
+				"target_id": 83,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 46,
+				"target_id": 84,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 46,
+				"target_id": 89,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 47,
+				"target_id": 49,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 47,
+				"target_id": 50,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 47,
+				"target_id": 52,
+				"strength": 3.0000
+			},
+			{
+				"source_id": 47,
+				"target_id": 53,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 47,
+				"target_id": 54,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 47,
+				"target_id": 55,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 47,
+				"target_id": 56,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 47,
+				"target_id": 57,
+				"strength": 17.0000
+			},
+			{
+				"source_id": 47,
+				"target_id": 59,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 47,
+				"target_id": 60,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 47,
+				"target_id": 61,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 47,
+				"target_id": 62,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 47,
+				"target_id": 63,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 47,
+				"target_id": 64,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 47,
+				"target_id": 65,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 47,
+				"target_id": 68,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 47,
+				"target_id": 69,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 47,
+				"target_id": 72,
+				"strength": 5.0000
+			},
+			{
+				"source_id": 47,
+				"target_id": 75,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 47,
+				"target_id": 77,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 47,
+				"target_id": 78,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 47,
+				"target_id": 79,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 47,
+				"target_id": 80,
+				"strength": 4.0000
+			},
+			{
+				"source_id": 47,
+				"target_id": 81,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 47,
+				"target_id": 83,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 47,
+				"target_id": 84,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 47,
+				"target_id": 85,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 47,
+				"target_id": 89,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 48,
+				"target_id": 57,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 48,
+				"target_id": 72,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 49,
+				"target_id": 50,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 49,
+				"target_id": 52,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 49,
+				"target_id": 53,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 49,
+				"target_id": 54,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 49,
+				"target_id": 55,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 49,
+				"target_id": 57,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 49,
+				"target_id": 60,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 49,
+				"target_id": 61,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 49,
+				"target_id": 62,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 49,
+				"target_id": 63,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 49,
+				"target_id": 64,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 49,
+				"target_id": 65,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 49,
+				"target_id": 68,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 49,
+				"target_id": 69,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 49,
+				"target_id": 72,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 49,
+				"target_id": 75,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 49,
+				"target_id": 77,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 49,
+				"target_id": 78,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 49,
+				"target_id": 79,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 49,
+				"target_id": 80,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 49,
+				"target_id": 81,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 49,
+				"target_id": 83,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 49,
+				"target_id": 84,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 49,
+				"target_id": 89,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 50,
+				"target_id": 52,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 50,
+				"target_id": 53,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 50,
+				"target_id": 54,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 50,
+				"target_id": 55,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 50,
+				"target_id": 57,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 50,
+				"target_id": 60,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 50,
+				"target_id": 61,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 50,
+				"target_id": 62,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 50,
+				"target_id": 63,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 50,
+				"target_id": 64,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 50,
+				"target_id": 65,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 50,
+				"target_id": 68,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 50,
+				"target_id": 69,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 50,
+				"target_id": 72,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 50,
+				"target_id": 75,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 50,
+				"target_id": 77,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 50,
+				"target_id": 78,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 50,
+				"target_id": 79,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 50,
+				"target_id": 80,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 50,
+				"target_id": 81,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 50,
+				"target_id": 83,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 50,
+				"target_id": 84,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 50,
+				"target_id": 89,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 51,
+				"target_id": 57,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 51,
+				"target_id": 81,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 52,
+				"target_id": 53,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 52,
+				"target_id": 54,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 52,
+				"target_id": 55,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 52,
+				"target_id": 56,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 52,
+				"target_id": 57,
+				"strength": 3.0000
+			},
+			{
+				"source_id": 52,
+				"target_id": 60,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 52,
+				"target_id": 61,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 52,
+				"target_id": 62,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 52,
+				"target_id": 63,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 52,
+				"target_id": 64,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 52,
+				"target_id": 65,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 52,
+				"target_id": 68,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 52,
+				"target_id": 69,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 52,
+				"target_id": 72,
+				"strength": 3.0000
+			},
+			{
+				"source_id": 52,
+				"target_id": 75,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 52,
+				"target_id": 77,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 52,
+				"target_id": 78,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 52,
+				"target_id": 79,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 52,
+				"target_id": 80,
+				"strength": 3.0000
+			},
+			{
+				"source_id": 52,
+				"target_id": 81,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 52,
+				"target_id": 83,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 52,
+				"target_id": 84,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 52,
+				"target_id": 85,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 52,
+				"target_id": 89,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 53,
+				"target_id": 54,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 53,
+				"target_id": 55,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 53,
+				"target_id": 57,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 53,
+				"target_id": 60,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 53,
+				"target_id": 61,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 53,
+				"target_id": 62,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 53,
+				"target_id": 63,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 53,
+				"target_id": 64,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 53,
+				"target_id": 65,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 53,
+				"target_id": 68,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 53,
+				"target_id": 69,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 53,
+				"target_id": 72,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 53,
+				"target_id": 75,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 53,
+				"target_id": 77,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 53,
+				"target_id": 78,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 53,
+				"target_id": 79,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 53,
+				"target_id": 80,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 53,
+				"target_id": 81,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 53,
+				"target_id": 83,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 53,
+				"target_id": 84,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 53,
+				"target_id": 89,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 54,
+				"target_id": 55,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 54,
+				"target_id": 57,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 54,
+				"target_id": 60,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 54,
+				"target_id": 61,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 54,
+				"target_id": 62,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 54,
+				"target_id": 63,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 54,
+				"target_id": 64,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 54,
+				"target_id": 65,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 54,
+				"target_id": 68,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 54,
+				"target_id": 69,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 54,
+				"target_id": 72,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 54,
+				"target_id": 75,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 54,
+				"target_id": 77,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 54,
+				"target_id": 78,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 54,
+				"target_id": 79,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 54,
+				"target_id": 80,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 54,
+				"target_id": 81,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 54,
+				"target_id": 83,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 54,
+				"target_id": 84,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 54,
+				"target_id": 89,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 55,
+				"target_id": 57,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 55,
+				"target_id": 59,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 55,
+				"target_id": 60,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 55,
+				"target_id": 61,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 55,
+				"target_id": 62,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 55,
+				"target_id": 63,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 55,
+				"target_id": 64,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 55,
+				"target_id": 65,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 55,
+				"target_id": 68,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 55,
+				"target_id": 69,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 55,
+				"target_id": 72,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 55,
+				"target_id": 75,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 55,
+				"target_id": 77,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 55,
+				"target_id": 78,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 55,
+				"target_id": 79,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 55,
+				"target_id": 80,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 55,
+				"target_id": 81,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 55,
+				"target_id": 83,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 55,
+				"target_id": 84,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 55,
+				"target_id": 89,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 56,
+				"target_id": 57,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 56,
+				"target_id": 62,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 56,
+				"target_id": 72,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 56,
+				"target_id": 79,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 56,
+				"target_id": 80,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 56,
+				"target_id": 81,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 56,
+				"target_id": 85,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 57,
+				"target_id": 58,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 57,
+				"target_id": 59,
+				"strength": 7.0000
+			},
+			{
+				"source_id": 57,
+				"target_id": 60,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 57,
+				"target_id": 61,
+				"strength": 6.0000
+			},
+			{
+				"source_id": 57,
+				"target_id": 62,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 57,
+				"target_id": 63,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 57,
+				"target_id": 64,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 57,
+				"target_id": 65,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 57,
+				"target_id": 66,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 57,
+				"target_id": 67,
+				"strength": 15.0000
+			},
+			{
+				"source_id": 57,
+				"target_id": 68,
+				"strength": 8.0000
+			},
+			{
+				"source_id": 57,
+				"target_id": 69,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 57,
+				"target_id": 70,
+				"strength": 8.0000
+			},
+			{
+				"source_id": 57,
+				"target_id": 72,
+				"strength": 34.0000
+			},
+			{
+				"source_id": 57,
+				"target_id": 73,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 57,
+				"target_id": 74,
+				"strength": 5.0000
+			},
+			{
+				"source_id": 57,
+				"target_id": 75,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 57,
+				"target_id": 76,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 57,
+				"target_id": 77,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 57,
+				"target_id": 78,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 57,
+				"target_id": 79,
+				"strength": 5.0000
+			},
+			{
+				"source_id": 57,
+				"target_id": 80,
+				"strength": 6.0000
+			},
+			{
+				"source_id": 57,
+				"target_id": 81,
+				"strength": 4.0000
+			},
+			{
+				"source_id": 57,
+				"target_id": 82,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 57,
+				"target_id": 83,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 57,
+				"target_id": 84,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 57,
+				"target_id": 85,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 57,
+				"target_id": 86,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 57,
+				"target_id": 87,
+				"strength": 6.0000
+			},
+			{
+				"source_id": 57,
+				"target_id": 88,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 57,
+				"target_id": 89,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 59,
+				"target_id": 61,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 59,
+				"target_id": 72,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 59,
+				"target_id": 80,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 60,
+				"target_id": 61,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 60,
+				"target_id": 62,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 60,
+				"target_id": 63,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 60,
+				"target_id": 64,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 60,
+				"target_id": 65,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 60,
+				"target_id": 68,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 60,
+				"target_id": 69,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 60,
+				"target_id": 72,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 60,
+				"target_id": 75,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 60,
+				"target_id": 77,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 60,
+				"target_id": 78,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 60,
+				"target_id": 79,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 60,
+				"target_id": 80,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 60,
+				"target_id": 81,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 60,
+				"target_id": 83,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 60,
+				"target_id": 84,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 60,
+				"target_id": 89,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 61,
+				"target_id": 62,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 61,
+				"target_id": 63,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 61,
+				"target_id": 64,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 61,
+				"target_id": 65,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 61,
+				"target_id": 66,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 61,
+				"target_id": 68,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 61,
+				"target_id": 69,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 61,
+				"target_id": 72,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 61,
+				"target_id": 75,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 61,
+				"target_id": 77,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 61,
+				"target_id": 78,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 61,
+				"target_id": 79,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 61,
+				"target_id": 80,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 61,
+				"target_id": 81,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 61,
+				"target_id": 83,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 61,
+				"target_id": 84,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 61,
+				"target_id": 88,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 61,
+				"target_id": 89,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 62,
+				"target_id": 63,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 62,
+				"target_id": 64,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 62,
+				"target_id": 65,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 62,
+				"target_id": 68,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 62,
+				"target_id": 69,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 62,
+				"target_id": 72,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 62,
+				"target_id": 75,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 62,
+				"target_id": 77,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 62,
+				"target_id": 78,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 62,
+				"target_id": 79,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 62,
+				"target_id": 80,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 62,
+				"target_id": 81,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 62,
+				"target_id": 83,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 62,
+				"target_id": 84,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 62,
+				"target_id": 85,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 62,
+				"target_id": 89,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 63,
+				"target_id": 64,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 63,
+				"target_id": 65,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 63,
+				"target_id": 68,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 63,
+				"target_id": 69,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 63,
+				"target_id": 72,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 63,
+				"target_id": 75,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 63,
+				"target_id": 77,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 63,
+				"target_id": 78,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 63,
+				"target_id": 79,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 63,
+				"target_id": 80,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 63,
+				"target_id": 81,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 63,
+				"target_id": 83,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 63,
+				"target_id": 84,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 63,
+				"target_id": 89,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 64,
+				"target_id": 65,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 64,
+				"target_id": 68,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 64,
+				"target_id": 69,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 64,
+				"target_id": 72,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 64,
+				"target_id": 75,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 64,
+				"target_id": 77,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 64,
+				"target_id": 78,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 64,
+				"target_id": 79,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 64,
+				"target_id": 80,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 64,
+				"target_id": 81,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 64,
+				"target_id": 83,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 64,
+				"target_id": 84,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 64,
+				"target_id": 89,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 65,
+				"target_id": 68,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 65,
+				"target_id": 69,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 65,
+				"target_id": 72,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 65,
+				"target_id": 75,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 65,
+				"target_id": 77,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 65,
+				"target_id": 78,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 65,
+				"target_id": 79,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 65,
+				"target_id": 80,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 65,
+				"target_id": 81,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 65,
+				"target_id": 83,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 65,
+				"target_id": 84,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 65,
+				"target_id": 89,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 66,
+				"target_id": 88,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 67,
+				"target_id": 70,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 67,
+				"target_id": 72,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 68,
+				"target_id": 69,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 68,
+				"target_id": 72,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 68,
+				"target_id": 75,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 68,
+				"target_id": 77,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 68,
+				"target_id": 78,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 68,
+				"target_id": 79,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 68,
+				"target_id": 80,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 68,
+				"target_id": 81,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 68,
+				"target_id": 83,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 68,
+				"target_id": 84,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 68,
+				"target_id": 89,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 69,
+				"target_id": 72,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 69,
+				"target_id": 75,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 69,
+				"target_id": 77,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 69,
+				"target_id": 78,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 69,
+				"target_id": 79,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 69,
+				"target_id": 80,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 69,
+				"target_id": 81,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 69,
+				"target_id": 83,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 69,
+				"target_id": 84,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 69,
+				"target_id": 89,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 72,
+				"target_id": 75,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 72,
+				"target_id": 77,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 72,
+				"target_id": 78,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 72,
+				"target_id": 79,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 72,
+				"target_id": 80,
+				"strength": 6.0000
+			},
+			{
+				"source_id": 72,
+				"target_id": 81,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 72,
+				"target_id": 83,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 72,
+				"target_id": 84,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 72,
+				"target_id": 85,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 72,
+				"target_id": 87,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 72,
+				"target_id": 89,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 75,
+				"target_id": 77,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 75,
+				"target_id": 78,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 75,
+				"target_id": 79,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 75,
+				"target_id": 80,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 75,
+				"target_id": 81,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 75,
+				"target_id": 83,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 75,
+				"target_id": 84,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 75,
+				"target_id": 89,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 77,
+				"target_id": 78,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 77,
+				"target_id": 79,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 77,
+				"target_id": 80,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 77,
+				"target_id": 81,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 77,
+				"target_id": 83,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 77,
+				"target_id": 84,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 77,
+				"target_id": 89,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 78,
+				"target_id": 79,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 78,
+				"target_id": 80,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 78,
+				"target_id": 81,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 78,
+				"target_id": 83,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 78,
+				"target_id": 84,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 78,
+				"target_id": 89,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 79,
+				"target_id": 80,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 79,
+				"target_id": 81,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 79,
+				"target_id": 83,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 79,
+				"target_id": 84,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 79,
+				"target_id": 85,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 79,
+				"target_id": 87,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 79,
+				"target_id": 89,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 80,
+				"target_id": 81,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 80,
+				"target_id": 83,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 80,
+				"target_id": 84,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 80,
+				"target_id": 85,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 80,
+				"target_id": 89,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 81,
+				"target_id": 83,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 81,
+				"target_id": 84,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 81,
+				"target_id": 85,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 81,
+				"target_id": 89,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 83,
+				"target_id": 84,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 83,
+				"target_id": 89,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 84,
+				"target_id": 89,
+				"strength": 1.0000
+			}
+		]
+	}
+}

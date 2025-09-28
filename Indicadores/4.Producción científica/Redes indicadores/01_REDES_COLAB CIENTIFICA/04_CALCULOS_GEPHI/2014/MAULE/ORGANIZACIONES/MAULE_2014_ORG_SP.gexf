@@ -1,0 +1,3125 @@
+<?xml version='1.0' encoding='utf-8'?>
+<gexf xmlns="http://www.gexf.net/1.2draft" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.gexf.net/1.2draft http://www.gexf.net/1.2draft/gexf.xsd" version="1.2">
+  <meta lastmodifieddate="2025-03-05">
+    <creator>NetworkX 3.4.2</creator>
+  </meta>
+  <graph defaultedgetype="undirected" mode="static" name="">
+    <attributes mode="static" class="node">
+      <attribute id="0" title="Links" type="double" />
+      <attribute id="1" title="Total link strength" type="double" />
+      <attribute id="2" title="Documents" type="double" />
+      <attribute id="3" title="Citations" type="double" />
+      <attribute id="4" title="Norm. citations" type="double" />
+      <attribute id="5" title="Avg. pub. year" type="double" />
+      <attribute id="6" title="Avg. citations" type="double" />
+      <attribute id="7" title="Avg. norm. citations" type="double" />
+    </attributes>
+    <nodes>
+      <node id="1" label="abb (switzerland)">
+        <attvalues>
+          <attvalue for="0" value="2.0" />
+          <attvalue for="1" value="2.0" />
+          <attvalue for="2" value="1.0" />
+          <attvalue for="3" value="96.0" />
+          <attvalue for="4" value="3.5015" />
+          <attvalue for="5" value="2014.0" />
+          <attvalue for="6" value="96.0" />
+          <attvalue for="7" value="3.5015" />
+        </attvalues>
+      </node>
+      <node id="2" label="academy of mathematics and systems science">
+        <attvalues>
+          <attvalue for="0" value="2.0" />
+          <attvalue for="1" value="2.0" />
+          <attvalue for="2" value="1.0" />
+          <attvalue for="3" value="4.0" />
+          <attvalue for="4" value="0.1459" />
+          <attvalue for="5" value="2014.0" />
+          <attvalue for="6" value="4.0" />
+          <attvalue for="7" value="0.1459" />
+        </attvalues>
+      </node>
+      <node id="3" label="agricultural research service">
+        <attvalues>
+          <attvalue for="0" value="5.0" />
+          <attvalue for="1" value="5.0" />
+          <attvalue for="2" value="1.0" />
+          <attvalue for="3" value="25.0" />
+          <attvalue for="4" value="0.9119" />
+          <attvalue for="5" value="2014.0" />
+          <attvalue for="6" value="25.0" />
+          <attvalue for="7" value="0.9119" />
+        </attvalues>
+      </node>
+      <node id="4" label="agriculture and horticulture development board">
+        <attvalues>
+          <attvalue for="0" value="6.0" />
+          <attvalue for="1" value="6.0" />
+          <attvalue for="2" value="1.0" />
+          <attvalue for="3" value="7.0" />
+          <attvalue for="4" value="0.2553" />
+          <attvalue for="5" value="2014.0" />
+          <attvalue for="6" value="7.0" />
+          <attvalue for="7" value="0.2553" />
+        </attvalues>
+      </node>
+      <node id="5" label="alberta health">
+        <attvalues>
+          <attvalue for="0" value="6.0" />
+          <attvalue for="1" value="6.0" />
+          <attvalue for="2" value="1.0" />
+          <attvalue for="3" value="94.0" />
+          <attvalue for="4" value="3.4286" />
+          <attvalue for="5" value="2014.0" />
+          <attvalue for="6" value="94.0" />
+          <attvalue for="7" value="3.4286" />
+        </attvalues>
+      </node>
+      <node id="6" label="alberta health services">
+        <attvalues>
+          <attvalue for="0" value="6.0" />
+          <attvalue for="1" value="6.0" />
+          <attvalue for="2" value="1.0" />
+          <attvalue for="3" value="94.0" />
+          <attvalue for="4" value="3.4286" />
+          <attvalue for="5" value="2014.0" />
+          <attvalue for="6" value="94.0" />
+          <attvalue for="7" value="3.4286" />
+        </attvalues>
+      </node>
+      <node id="7" label="american university">
+        <attvalues>
+          <attvalue for="0" value="4.0" />
+          <attvalue for="1" value="4.0" />
+          <attvalue for="2" value="1.0" />
+          <attvalue for="3" value="50.0" />
+          <attvalue for="4" value="1.8237" />
+          <attvalue for="5" value="2014.0" />
+          <attvalue for="6" value="50.0" />
+          <attvalue for="7" value="1.8237" />
+        </attvalues>
+      </node>
+      <node id="8" label="assistance publique – hôpitaux de paris">
+        <attvalues>
+          <attvalue for="0" value="10.0" />
+          <attvalue for="1" value="10.0" />
+          <attvalue for="2" value="1.0" />
+          <attvalue for="3" value="21.0" />
+          <attvalue for="4" value="0.766" />
+          <attvalue for="5" value="2014.0" />
+          <attvalue for="6" value="21.0" />
+          <attvalue for="7" value="0.766" />
+        </attvalues>
+      </node>
+      <node id="9" label="benaki phytopathological institute">
+        <attvalues>
+          <attvalue for="0" value="5.0" />
+          <attvalue for="1" value="5.0" />
+          <attvalue for="2" value="1.0" />
+          <attvalue for="3" value="7.0" />
+          <attvalue for="4" value="0.2553" />
+          <attvalue for="5" value="2014.0" />
+          <attvalue for="6" value="7.0" />
+          <attvalue for="7" value="0.2553" />
+        </attvalues>
+      </node>
+      <node id="10" label="bern university of applied sciences">
+        <attvalues>
+          <attvalue for="0" value="1.0" />
+          <attvalue for="1" value="1.0" />
+          <attvalue for="2" value="1.0" />
+          <attvalue for="3" value="15.0" />
+          <attvalue for="4" value="0.5471" />
+          <attvalue for="5" value="2014.0" />
+          <attvalue for="6" value="15.0" />
+          <attvalue for="7" value="0.5471" />
+        </attvalues>
+      </node>
+      <node id="11" label="brandeis university">
+        <attvalues>
+          <attvalue for="0" value="2.0" />
+          <attvalue for="1" value="2.0" />
+          <attvalue for="2" value="1.0" />
+          <attvalue for="3" value="9.0" />
+          <attvalue for="4" value="0.3283" />
+          <attvalue for="5" value="2014.0" />
+          <attvalue for="6" value="9.0" />
+          <attvalue for="7" value="0.3283" />
+        </attvalues>
+      </node>
+      <node id="12" label="brigham young university">
+        <attvalues>
+          <attvalue for="0" value="5.0" />
+          <attvalue for="1" value="5.0" />
+          <attvalue for="2" value="1.0" />
+          <attvalue for="3" value="12.0" />
+          <attvalue for="4" value="0.4377" />
+          <attvalue for="5" value="2014.0" />
+          <attvalue for="6" value="12.0" />
+          <attvalue for="7" value="0.4377" />
+        </attvalues>
+      </node>
+      <node id="13" label="brunel university of london">
+        <attvalues>
+          <attvalue for="0" value="6.0" />
+          <attvalue for="1" value="6.0" />
+          <attvalue for="2" value="1.0" />
+          <attvalue for="3" value="36.0" />
+          <attvalue for="4" value="1.3131" />
+          <attvalue for="5" value="2014.0" />
+          <attvalue for="6" value="36.0" />
+          <attvalue for="7" value="1.3131" />
+        </attvalues>
+      </node>
+      <node id="14" label="carleton university">
+        <attvalues>
+          <attvalue for="0" value="1.0" />
+          <attvalue for="1" value="2.0" />
+          <attvalue for="2" value="2.0" />
+          <attvalue for="3" value="52.0" />
+          <attvalue for="4" value="1.8967" />
+          <attvalue for="5" value="2014.0" />
+          <attvalue for="6" value="26.0" />
+          <attvalue for="7" value="0.9483" />
+        </attvalues>
+      </node>
+      <node id="16" label="center for innovative public health research">
+        <attvalues>
+          <attvalue for="0" value="2.0" />
+          <attvalue for="1" value="2.0" />
+          <attvalue for="2" value="1.0" />
+          <attvalue for="3" value="16.0" />
+          <attvalue for="4" value="0.5836" />
+          <attvalue for="5" value="2014.0" />
+          <attvalue for="6" value="16.0" />
+          <attvalue for="7" value="0.5836" />
+        </attvalues>
+      </node>
+      <node id="17" label="centre de recherche des cordeliers">
+        <attvalues>
+          <attvalue for="0" value="10.0" />
+          <attvalue for="1" value="10.0" />
+          <attvalue for="2" value="1.0" />
+          <attvalue for="3" value="21.0" />
+          <attvalue for="4" value="0.766" />
+          <attvalue for="5" value="2014.0" />
+          <attvalue for="6" value="21.0" />
+          <attvalue for="7" value="0.766" />
+        </attvalues>
+      </node>
+      <node id="18" label="centre national de la recherche scientifique">
+        <attvalues>
+          <attvalue for="0" value="3.0" />
+          <attvalue for="1" value="3.0" />
+          <attvalue for="2" value="1.0" />
+          <attvalue for="3" value="16.0" />
+          <attvalue for="4" value="0.5836" />
+          <attvalue for="5" value="2014.0" />
+          <attvalue for="6" value="16.0" />
+          <attvalue for="7" value="0.5836" />
+        </attvalues>
+      </node>
+      <node id="19" label="centro científico tecnológico mar del plata">
+        <attvalues>
+          <attvalue for="0" value="9.0" />
+          <attvalue for="1" value="9.0" />
+          <attvalue for="2" value="1.0" />
+          <attvalue for="3" value="54.0" />
+          <attvalue for="4" value="1.9696" />
+          <attvalue for="5" value="2014.0" />
+          <attvalue for="6" value="54.0" />
+          <attvalue for="7" value="1.9696" />
+        </attvalues>
+      </node>
+      <node id="20" label="centro de estudios cientificos">
+        <attvalues>
+          <attvalue for="0" value="1.0" />
+          <attvalue for="1" value="1.0" />
+          <attvalue for="2" value="1.0" />
+          <attvalue for="3" value="22.0" />
+          <attvalue for="4" value="0.8024" />
+          <attvalue for="5" value="2014.0" />
+          <attvalue for="6" value="22.0" />
+          <attvalue for="7" value="0.8024" />
+        </attvalues>
+      </node>
+      <node id="21" label="centro de investigación biomédica en red diabetes y enfermedades metabólicas asociadas">
+        <attvalues>
+          <attvalue for="0" value="5.0" />
+          <attvalue for="1" value="5.0" />
+          <attvalue for="2" value="1.0" />
+          <attvalue for="3" value="88.0" />
+          <attvalue for="4" value="3.2097" />
+          <attvalue for="5" value="2014.0" />
+          <attvalue for="6" value="88.0" />
+          <attvalue for="7" value="3.2097" />
+        </attvalues>
+      </node>
+      <node id="22" label="centrum wiskunde &amp; informatica">
+        <attvalues>
+          <attvalue for="0" value="7.0" />
+          <attvalue for="1" value="7.0" />
+          <attvalue for="2" value="1.0" />
+          <attvalue for="3" value="43.0" />
+          <attvalue for="4" value="1.5684" />
+          <attvalue for="5" value="2014.0" />
+          <attvalue for="6" value="43.0" />
+          <attvalue for="7" value="1.5684" />
+        </attvalues>
+      </node>
+      <node id="23" label="chapingo autonomous university">
+        <attvalues>
+          <attvalue for="0" value="1.0" />
+          <attvalue for="1" value="1.0" />
+          <attvalue for="2" value="1.0" />
+          <attvalue for="3" value="0.0" />
+          <attvalue for="4" value="0.0" />
+          <attvalue for="5" value="2014.0" />
+          <attvalue for="6" value="0.0" />
+          <attvalue for="7" value="0.0" />
+        </attvalues>
+      </node>
+      <node id="24" label="comision chilena de energia nuclear">
+        <attvalues>
+          <attvalue for="0" value="9.0" />
+          <attvalue for="1" value="9.0" />
+          <attvalue for="2" value="1.0" />
+          <attvalue for="3" value="54.0" />
+          <attvalue for="4" value="1.9696" />
+          <attvalue for="5" value="2014.0" />
+          <attvalue for="6" value="54.0" />
+          <attvalue for="7" value="1.9696" />
+        </attvalues>
+      </node>
+      <node id="25" label="commissariat à l'énergie atomique et aux énergies alternatives">
+        <attvalues>
+          <attvalue for="0" value="3.0" />
+          <attvalue for="1" value="6.0" />
+          <attvalue for="2" value="2.0" />
+          <attvalue for="3" value="2.0" />
+          <attvalue for="4" value="0.0729" />
+          <attvalue for="5" value="2014.0" />
+          <attvalue for="6" value="1.0" />
+          <attvalue for="7" value="0.0365" />
+        </attvalues>
+      </node>
+      <node id="26" label="commonwealth scientific and industrial research organisation">
+        <attvalues>
+          <attvalue for="0" value="4.0" />
+          <attvalue for="1" value="4.0" />
+          <attvalue for="2" value="1.0" />
+          <attvalue for="3" value="15.0" />
+          <attvalue for="4" value="0.5471" />
+          <attvalue for="5" value="2014.0" />
+          <attvalue for="6" value="15.0" />
+          <attvalue for="7" value="0.5471" />
+        </attvalues>
+      </node>
+      <node id="27" label="consejo nacional de investigaciones científicas y técnicas">
+        <attvalues>
+          <attvalue for="0" value="14.0" />
+          <attvalue for="1" value="15.0" />
+          <attvalue for="2" value="3.0" />
+          <attvalue for="3" value="142.0" />
+          <attvalue for="4" value="5.1793" />
+          <attvalue for="5" value="2014.0" />
+          <attvalue for="6" value="47.3333" />
+          <attvalue for="7" value="1.7264" />
+        </attvalues>
+      </node>
+      <node id="28" label="czech academy of sciences">
+        <attvalues>
+          <attvalue for="0" value="5.0" />
+          <attvalue for="1" value="5.0" />
+          <attvalue for="2" value="1.0" />
+          <attvalue for="3" value="7.0" />
+          <attvalue for="4" value="0.2553" />
+          <attvalue for="5" value="2014.0" />
+          <attvalue for="6" value="7.0" />
+          <attvalue for="7" value="0.2553" />
+        </attvalues>
+      </node>
+      <node id="29" label="drexel university">
+        <attvalues>
+          <attvalue for="0" value="5.0" />
+          <attvalue for="1" value="5.0" />
+          <attvalue for="2" value="1.0" />
+          <attvalue for="3" value="19.0" />
+          <attvalue for="4" value="0.693" />
+          <attvalue for="5" value="2014.0" />
+          <attvalue for="6" value="19.0" />
+          <attvalue for="7" value="0.693" />
+        </attvalues>
+      </node>
+      <node id="30" label="durham university">
+        <attvalues>
+          <attvalue for="0" value="5.0" />
+          <attvalue for="1" value="5.0" />
+          <attvalue for="2" value="1.0" />
+          <attvalue for="3" value="12.0" />
+          <attvalue for="4" value="0.4377" />
+          <attvalue for="5" value="2014.0" />
+          <attvalue for="6" value="12.0" />
+          <attvalue for="7" value="0.4377" />
+        </attvalues>
+      </node>
+      <node id="31" label="délégation paris 7">
+        <attvalues>
+          <attvalue for="0" value="10.0" />
+          <attvalue for="1" value="10.0" />
+          <attvalue for="2" value="1.0" />
+          <attvalue for="3" value="21.0" />
+          <attvalue for="4" value="0.766" />
+          <attvalue for="5" value="2014.0" />
+          <attvalue for="6" value="21.0" />
+          <attvalue for="7" value="0.766" />
+        </attvalues>
+      </node>
+      <node id="32" label="east malling research (united kingdom)">
+        <attvalues>
+          <attvalue for="0" value="6.0" />
+          <attvalue for="1" value="6.0" />
+          <attvalue for="2" value="1.0" />
+          <attvalue for="3" value="7.0" />
+          <attvalue for="4" value="0.2553" />
+          <attvalue for="5" value="2014.0" />
+          <attvalue for="6" value="7.0" />
+          <attvalue for="7" value="0.2553" />
+        </attvalues>
+      </node>
+      <node id="33" label="european organization for nuclear research">
+        <attvalues>
+          <attvalue for="0" value="2.0" />
+          <attvalue for="1" value="2.0" />
+          <attvalue for="2" value="1.0" />
+          <attvalue for="3" value="0.0" />
+          <attvalue for="4" value="0.0" />
+          <attvalue for="5" value="2014.0" />
+          <attvalue for="6" value="0.0" />
+          <attvalue for="7" value="0.0" />
+        </attvalues>
+      </node>
+      <node id="34" label="facultad latinoamericana de ciencias sociales">
+        <attvalues>
+          <attvalue for="0" value="3.0" />
+          <attvalue for="1" value="3.0" />
+          <attvalue for="2" value="1.0" />
+          <attvalue for="3" value="107.0" />
+          <attvalue for="4" value="3.9027" />
+          <attvalue for="5" value="2014.0" />
+          <attvalue for="6" value="107.0" />
+          <attvalue for="7" value="3.9027" />
+        </attvalues>
+      </node>
+      <node id="35" label="florida agricultural and mechanical university">
+        <attvalues>
+          <attvalue for="0" value="4.0" />
+          <attvalue for="1" value="4.0" />
+          <attvalue for="2" value="1.0" />
+          <attvalue for="3" value="50.0" />
+          <attvalue for="4" value="1.8237" />
+          <attvalue for="5" value="2014.0" />
+          <attvalue for="6" value="50.0" />
+          <attvalue for="7" value="1.8237" />
+        </attvalues>
+      </node>
+      <node id="36" label="florida international university">
+        <attvalues>
+          <attvalue for="0" value="8.0" />
+          <attvalue for="1" value="10.0" />
+          <attvalue for="2" value="2.0" />
+          <attvalue for="3" value="94.0" />
+          <attvalue for="4" value="3.4286" />
+          <attvalue for="5" value="2014.0" />
+          <attvalue for="6" value="47.0" />
+          <attvalue for="7" value="1.7143" />
+        </attvalues>
+      </node>
+      <node id="37" label="forth institute of electronic structure and laser">
+        <attvalues>
+          <attvalue for="0" value="7.0" />
+          <attvalue for="1" value="7.0" />
+          <attvalue for="2" value="1.0" />
+          <attvalue for="3" value="43.0" />
+          <attvalue for="4" value="1.5684" />
+          <attvalue for="5" value="2014.0" />
+          <attvalue for="6" value="43.0" />
+          <attvalue for="7" value="1.5684" />
+        </attvalues>
+      </node>
+      <node id="38" label="fraunhofer chile research foundation">
+        <attvalues>
+          <attvalue for="0" value="4.0" />
+          <attvalue for="1" value="4.0" />
+          <attvalue for="2" value="1.0" />
+          <attvalue for="3" value="6.0" />
+          <attvalue for="4" value="0.2188" />
+          <attvalue for="5" value="2014.0" />
+          <attvalue for="6" value="6.0" />
+          <attvalue for="7" value="0.2188" />
+        </attvalues>
+      </node>
+      <node id="39" label="fraunhofer institute for molecular biology and applied ecology">
+        <attvalues>
+          <attvalue for="0" value="4.0" />
+          <attvalue for="1" value="4.0" />
+          <attvalue for="2" value="1.0" />
+          <attvalue for="3" value="6.0" />
+          <attvalue for="4" value="0.2188" />
+          <attvalue for="5" value="2014.0" />
+          <attvalue for="6" value="6.0" />
+          <attvalue for="7" value="0.2188" />
+        </attvalues>
+      </node>
+      <node id="40" label="fundação oswaldo cruz">
+        <attvalues>
+          <attvalue for="0" value="4.0" />
+          <attvalue for="1" value="4.0" />
+          <attvalue for="2" value="1.0" />
+          <attvalue for="3" value="7.0" />
+          <attvalue for="4" value="0.2553" />
+          <attvalue for="5" value="2014.0" />
+          <attvalue for="6" value="7.0" />
+          <attvalue for="7" value="0.2553" />
+        </attvalues>
+      </node>
+      <node id="41" label="heidelberg university">
+        <attvalues>
+          <attvalue for="0" value="3.0" />
+          <attvalue for="1" value="3.0" />
+          <attvalue for="2" value="1.0" />
+          <attvalue for="3" value="5.0" />
+          <attvalue for="4" value="0.1824" />
+          <attvalue for="5" value="2014.0" />
+          <attvalue for="6" value="5.0" />
+          <attvalue for="7" value="0.1824" />
+        </attvalues>
+      </node>
+      <node id="42" label="hospital clínico san carlos">
+        <attvalues>
+          <attvalue for="0" value="3.0" />
+          <attvalue for="1" value="3.0" />
+          <attvalue for="2" value="1.0" />
+          <attvalue for="3" value="4.0" />
+          <attvalue for="4" value="0.1459" />
+          <attvalue for="5" value="2014.0" />
+          <attvalue for="6" value="4.0" />
+          <attvalue for="7" value="0.1459" />
+        </attvalues>
+      </node>
+      <node id="43" label="hospital regional de talca">
+        <attvalues>
+          <attvalue for="0" value="3.0" />
+          <attvalue for="1" value="3.0" />
+          <attvalue for="2" value="1.0" />
+          <attvalue for="3" value="4.0" />
+          <attvalue for="4" value="0.1459" />
+          <attvalue for="5" value="2014.0" />
+          <attvalue for="6" value="4.0" />
+          <attvalue for="7" value="0.1459" />
+        </attvalues>
+      </node>
+      <node id="44" label="humboldt-universität zu berlin">
+        <attvalues>
+          <attvalue for="0" value="3.0" />
+          <attvalue for="1" value="3.0" />
+          <attvalue for="2" value="1.0" />
+          <attvalue for="3" value="107.0" />
+          <attvalue for="4" value="3.9027" />
+          <attvalue for="5" value="2014.0" />
+          <attvalue for="6" value="107.0" />
+          <attvalue for="7" value="3.9027" />
+        </attvalues>
+      </node>
+      <node id="45" label="hôpital rothschild">
+        <attvalues>
+          <attvalue for="0" value="10.0" />
+          <attvalue for="1" value="10.0" />
+          <attvalue for="2" value="1.0" />
+          <attvalue for="3" value="21.0" />
+          <attvalue for="4" value="0.766" />
+          <attvalue for="5" value="2014.0" />
+          <attvalue for="6" value="21.0" />
+          <attvalue for="7" value="0.766" />
+        </attvalues>
+      </node>
+      <node id="46" label="imagerie et cerveau">
+        <attvalues>
+          <attvalue for="0" value="4.0" />
+          <attvalue for="1" value="4.0" />
+          <attvalue for="2" value="1.0" />
+          <attvalue for="3" value="24.0" />
+          <attvalue for="4" value="0.8754" />
+          <attvalue for="5" value="2014.0" />
+          <attvalue for="6" value="24.0" />
+          <attvalue for="7" value="0.8754" />
+        </attvalues>
+      </node>
+      <node id="47" label="inserm">
+        <attvalues>
+          <attvalue for="0" value="5.0" />
+          <attvalue for="1" value="10.0" />
+          <attvalue for="2" value="3.0" />
+          <attvalue for="3" value="26.0" />
+          <attvalue for="4" value="0.9483" />
+          <attvalue for="5" value="2014.0" />
+          <attvalue for="6" value="8.6667" />
+          <attvalue for="7" value="0.3161" />
+        </attvalues>
+      </node>
+      <node id="48" label="institut d'imagerie biomédicale">
+        <attvalues>
+          <attvalue for="0" value="4.0" />
+          <attvalue for="1" value="4.0" />
+          <attvalue for="2" value="1.0" />
+          <attvalue for="3" value="24.0" />
+          <attvalue for="4" value="0.8754" />
+          <attvalue for="5" value="2014.0" />
+          <attvalue for="6" value="24.0" />
+          <attvalue for="7" value="0.8754" />
+        </attvalues>
+      </node>
+      <node id="49" label="institut des sciences chimiques de rennes">
+        <attvalues>
+          <attvalue for="0" value="3.0" />
+          <attvalue for="1" value="6.0" />
+          <attvalue for="2" value="2.0" />
+          <attvalue for="3" value="20.0" />
+          <attvalue for="4" value="0.7295" />
+          <attvalue for="5" value="2014.0" />
+          <attvalue for="6" value="10.0" />
+          <attvalue for="7" value="0.3647" />
+        </attvalues>
+      </node>
+      <node id="50" label="institut européen des membranes">
+        <attvalues>
+          <attvalue for="0" value="3.0" />
+          <attvalue for="1" value="3.0" />
+          <attvalue for="2" value="1.0" />
+          <attvalue for="3" value="55.0" />
+          <attvalue for="4" value="2.0061" />
+          <attvalue for="5" value="2014.0" />
+          <attvalue for="6" value="55.0" />
+          <attvalue for="7" value="2.0061" />
+        </attvalues>
+      </node>
+      <node id="51" label="institute for research in biomedicine">
+        <attvalues>
+          <attvalue for="0" value="5.0" />
+          <attvalue for="1" value="5.0" />
+          <attvalue for="2" value="1.0" />
+          <attvalue for="3" value="88.0" />
+          <attvalue for="4" value="3.2097" />
+          <attvalue for="5" value="2014.0" />
+          <attvalue for="6" value="88.0" />
+          <attvalue for="7" value="3.2097" />
+        </attvalues>
+      </node>
+      <node id="52" label="institute of health economics">
+        <attvalues>
+          <attvalue for="0" value="4.0" />
+          <attvalue for="1" value="4.0" />
+          <attvalue for="2" value="1.0" />
+          <attvalue for="3" value="0.0" />
+          <attvalue for="4" value="0.0" />
+          <attvalue for="5" value="2014.0" />
+          <attvalue for="6" value="0.0" />
+          <attvalue for="7" value="0.0" />
+        </attvalues>
+      </node>
+      <node id="53" label="institute of mathematics">
+        <attvalues>
+          <attvalue for="0" value="2.0" />
+          <attvalue for="1" value="2.0" />
+          <attvalue for="2" value="1.0" />
+          <attvalue for="3" value="6.0" />
+          <attvalue for="4" value="0.2188" />
+          <attvalue for="5" value="2014.0" />
+          <attvalue for="6" value="6.0" />
+          <attvalue for="7" value="0.2188" />
+        </attvalues>
+      </node>
+      <node id="54" label="institute of social and preventive medicine">
+        <attvalues>
+          <attvalue for="0" value="6.0" />
+          <attvalue for="1" value="6.0" />
+          <attvalue for="2" value="1.0" />
+          <attvalue for="3" value="94.0" />
+          <attvalue for="4" value="3.4286" />
+          <attvalue for="5" value="2014.0" />
+          <attvalue for="6" value="94.0" />
+          <attvalue for="7" value="3.4286" />
+        </attvalues>
+      </node>
+      <node id="55" label="instituto de fisiología vegetal">
+        <attvalues>
+          <attvalue for="0" value="3.0" />
+          <attvalue for="1" value="3.0" />
+          <attvalue for="2" value="1.0" />
+          <attvalue for="3" value="40.0" />
+          <attvalue for="4" value="1.459" />
+          <attvalue for="5" value="2014.0" />
+          <attvalue for="6" value="40.0" />
+          <attvalue for="7" value="1.459" />
+        </attvalues>
+      </node>
+      <node id="56" label="instituto de investigaciones agropecuarias">
+        <attvalues>
+          <attvalue for="0" value="2.0" />
+          <attvalue for="1" value="2.0" />
+          <attvalue for="2" value="1.0" />
+          <attvalue for="3" value="50.0" />
+          <attvalue for="4" value="1.8237" />
+          <attvalue for="5" value="2014.0" />
+          <attvalue for="6" value="50.0" />
+          <attvalue for="7" value="1.8237" />
+        </attvalues>
+      </node>
+      <node id="57" label="instituto de investigación biosanitaria de granada">
+        <attvalues>
+          <attvalue for="0" value="3.0" />
+          <attvalue for="1" value="5.0" />
+          <attvalue for="2" value="2.0" />
+          <attvalue for="3" value="47.0" />
+          <attvalue for="4" value="1.7143" />
+          <attvalue for="5" value="2014.0" />
+          <attvalue for="6" value="23.5" />
+          <attvalue for="7" value="0.8571" />
+        </attvalues>
+      </node>
+      <node id="58" label="instituto de química del noroeste argentino">
+        <attvalues>
+          <attvalue for="0" value="3.0" />
+          <attvalue for="1" value="3.0" />
+          <attvalue for="2" value="1.0" />
+          <attvalue for="3" value="48.0" />
+          <attvalue for="4" value="1.7508" />
+          <attvalue for="5" value="2014.0" />
+          <attvalue for="6" value="48.0" />
+          <attvalue for="7" value="1.7508" />
+        </attvalues>
+      </node>
+      <node id="59" label="instituto de salud carlos iii">
+        <attvalues>
+          <attvalue for="0" value="5.0" />
+          <attvalue for="1" value="5.0" />
+          <attvalue for="2" value="1.0" />
+          <attvalue for="3" value="88.0" />
+          <attvalue for="4" value="3.2097" />
+          <attvalue for="5" value="2014.0" />
+          <attvalue for="6" value="88.0" />
+          <attvalue for="7" value="3.2097" />
+        </attvalues>
+      </node>
+      <node id="60" label="instituto milenio de biologia integrativa">
+        <attvalues>
+          <attvalue for="0" value="4.0" />
+          <attvalue for="1" value="4.0" />
+          <attvalue for="2" value="1.0" />
+          <attvalue for="3" value="6.0" />
+          <attvalue for="4" value="0.2188" />
+          <attvalue for="5" value="2014.0" />
+          <attvalue for="6" value="6.0" />
+          <attvalue for="7" value="0.2188" />
+        </attvalues>
+      </node>
+      <node id="61" label="instituto nacional de investigación y tecnología agraria y alimentaria">
+        <attvalues>
+          <attvalue for="0" value="3.0" />
+          <attvalue for="1" value="3.0" />
+          <attvalue for="2" value="1.0" />
+          <attvalue for="3" value="20.0" />
+          <attvalue for="4" value="0.7295" />
+          <attvalue for="5" value="2014.0" />
+          <attvalue for="6" value="20.0" />
+          <attvalue for="7" value="0.7295" />
+        </attvalues>
+      </node>
+      <node id="62" label="instituto nacional de investigação agrária e veterinária">
+        <attvalues>
+          <attvalue for="0" value="6.0" />
+          <attvalue for="1" value="6.0" />
+          <attvalue for="2" value="1.0" />
+          <attvalue for="3" value="7.0" />
+          <attvalue for="4" value="0.2553" />
+          <attvalue for="5" value="2014.0" />
+          <attvalue for="6" value="7.0" />
+          <attvalue for="7" value="0.2553" />
+        </attvalues>
+      </node>
+      <node id="63" label="james hutton institute">
+        <attvalues>
+          <attvalue for="0" value="6.0" />
+          <attvalue for="1" value="6.0" />
+          <attvalue for="2" value="1.0" />
+          <attvalue for="3" value="7.0" />
+          <attvalue for="4" value="0.2553" />
+          <attvalue for="5" value="2014.0" />
+          <attvalue for="6" value="7.0" />
+          <attvalue for="7" value="0.2553" />
+        </attvalues>
+      </node>
+      <node id="64" label="junta de andalucía">
+        <attvalues>
+          <attvalue for="0" value="3.0" />
+          <attvalue for="1" value="3.0" />
+          <attvalue for="2" value="1.0" />
+          <attvalue for="3" value="26.0" />
+          <attvalue for="4" value="0.9483" />
+          <attvalue for="5" value="2014.0" />
+          <attvalue for="6" value="26.0" />
+          <attvalue for="7" value="0.9483" />
+        </attvalues>
+      </node>
+      <node id="65" label="keele university">
+        <attvalues>
+          <attvalue for="0" value="6.0" />
+          <attvalue for="1" value="6.0" />
+          <attvalue for="2" value="1.0" />
+          <attvalue for="3" value="36.0" />
+          <attvalue for="4" value="1.3131" />
+          <attvalue for="5" value="2014.0" />
+          <attvalue for="6" value="36.0" />
+          <attvalue for="7" value="1.3131" />
+        </attvalues>
+      </node>
+      <node id="66" label="kenya agricultural research institute">
+        <attvalues>
+          <attvalue for="0" value="3.0" />
+          <attvalue for="1" value="3.0" />
+          <attvalue for="2" value="1.0" />
+          <attvalue for="3" value="84.0" />
+          <attvalue for="4" value="3.0638" />
+          <attvalue for="5" value="2014.0" />
+          <attvalue for="6" value="84.0" />
+          <attvalue for="7" value="3.0638" />
+        </attvalues>
+      </node>
+      <node id="67" label="klinikum rechts der isar">
+        <attvalues>
+          <attvalue for="0" value="3.0" />
+          <attvalue for="1" value="3.0" />
+          <attvalue for="2" value="1.0" />
+          <attvalue for="3" value="5.0" />
+          <attvalue for="4" value="0.1824" />
+          <attvalue for="5" value="2014.0" />
+          <attvalue for="6" value="5.0" />
+          <attvalue for="7" value="0.1824" />
+        </attvalues>
+      </node>
+      <node id="68" label="kyungpook national university">
+        <attvalues>
+          <attvalue for="0" value="1.0" />
+          <attvalue for="1" value="1.0" />
+          <attvalue for="2" value="1.0" />
+          <attvalue for="3" value="3.0" />
+          <attvalue for="4" value="0.1094" />
+          <attvalue for="5" value="2014.0" />
+          <attvalue for="6" value="3.0" />
+          <attvalue for="7" value="0.1094" />
+        </attvalues>
+      </node>
+      <node id="69" label="laboratoire de biologie du développement">
+        <attvalues>
+          <attvalue for="0" value="10.0" />
+          <attvalue for="1" value="10.0" />
+          <attvalue for="2" value="1.0" />
+          <attvalue for="3" value="21.0" />
+          <attvalue for="4" value="0.766" />
+          <attvalue for="5" value="2014.0" />
+          <attvalue for="6" value="21.0" />
+          <attvalue for="7" value="0.766" />
+        </attvalues>
+      </node>
+      <node id="70" label="lero">
+        <attvalues>
+          <attvalue for="0" value="6.0" />
+          <attvalue for="1" value="6.0" />
+          <attvalue for="2" value="1.0" />
+          <attvalue for="3" value="36.0" />
+          <attvalue for="4" value="1.3131" />
+          <attvalue for="5" value="2014.0" />
+          <attvalue for="6" value="36.0" />
+          <attvalue for="7" value="1.3131" />
+        </attvalues>
+      </node>
+      <node id="71" label="lomonosov moscow state university">
+        <attvalues>
+          <attvalue for="0" value="2.0" />
+          <attvalue for="1" value="2.0" />
+          <attvalue for="2" value="1.0" />
+          <attvalue for="3" value="19.0" />
+          <attvalue for="4" value="0.693" />
+          <attvalue for="5" value="2014.0" />
+          <attvalue for="6" value="19.0" />
+          <attvalue for="7" value="0.693" />
+        </attvalues>
+      </node>
+      <node id="72" label="marathon oil (united states)">
+        <attvalues>
+          <attvalue for="0" value="4.0" />
+          <attvalue for="1" value="4.0" />
+          <attvalue for="2" value="1.0" />
+          <attvalue for="3" value="10.0" />
+          <attvalue for="4" value="0.3647" />
+          <attvalue for="5" value="2014.0" />
+          <attvalue for="6" value="10.0" />
+          <attvalue for="7" value="0.3647" />
+        </attvalues>
+      </node>
+      <node id="73" label="marche polytechnic university">
+        <attvalues>
+          <attvalue for="0" value="2.0" />
+          <attvalue for="1" value="2.0" />
+          <attvalue for="2" value="1.0" />
+          <attvalue for="3" value="72.0" />
+          <attvalue for="4" value="2.6261" />
+          <attvalue for="5" value="2014.0" />
+          <attvalue for="6" value="72.0" />
+          <attvalue for="7" value="2.6261" />
+        </attvalues>
+      </node>
+      <node id="74" label="matej bel university">
+        <attvalues>
+          <attvalue for="0" value="2.0" />
+          <attvalue for="1" value="2.0" />
+          <attvalue for="2" value="1.0" />
+          <attvalue for="3" value="6.0" />
+          <attvalue for="4" value="0.2188" />
+          <attvalue for="5" value="2014.0" />
+          <attvalue for="6" value="6.0" />
+          <attvalue for="7" value="0.2188" />
+        </attvalues>
+      </node>
+      <node id="75" label="michigan state university">
+        <attvalues>
+          <attvalue for="0" value="6.0" />
+          <attvalue for="1" value="8.0" />
+          <attvalue for="2" value="3.0" />
+          <attvalue for="3" value="46.0" />
+          <attvalue for="4" value="1.6778" />
+          <attvalue for="5" value="2014.0" />
+          <attvalue for="6" value="15.3333" />
+          <attvalue for="7" value="0.5593" />
+        </attvalues>
+      </node>
+      <node id="76" label="mimos (malaysia)">
+        <attvalues>
+          <attvalue for="0" value="1.0" />
+          <attvalue for="1" value="1.0" />
+          <attvalue for="2" value="1.0" />
+          <attvalue for="3" value="3.0" />
+          <attvalue for="4" value="0.1094" />
+          <attvalue for="5" value="2014.0" />
+          <attvalue for="6" value="3.0" />
+          <attvalue for="7" value="0.1094" />
+        </attvalues>
+      </node>
+      <node id="77" label="national institutes of health">
+        <attvalues>
+          <attvalue for="0" value="10.0" />
+          <attvalue for="1" value="10.0" />
+          <attvalue for="2" value="1.0" />
+          <attvalue for="3" value="21.0" />
+          <attvalue for="4" value="0.766" />
+          <attvalue for="5" value="2014.0" />
+          <attvalue for="6" value="21.0" />
+          <attvalue for="7" value="0.766" />
+        </attvalues>
+      </node>
+      <node id="78" label="national research institute of rural engineering">
+        <attvalues>
+          <attvalue for="0" value="4.0" />
+          <attvalue for="1" value="6.0" />
+          <attvalue for="2" value="3.0" />
+          <attvalue for="3" value="23.0" />
+          <attvalue for="4" value="0.8389" />
+          <attvalue for="5" value="2014.0" />
+          <attvalue for="6" value="7.6667" />
+          <attvalue for="7" value="0.2796" />
+        </attvalues>
+      </node>
+      <node id="79" label="national taiwan university">
+        <attvalues>
+          <attvalue for="0" value="1.0" />
+          <attvalue for="1" value="1.0" />
+          <attvalue for="2" value="1.0" />
+          <attvalue for="3" value="29.0" />
+          <attvalue for="4" value="1.0578" />
+          <attvalue for="5" value="2014.0" />
+          <attvalue for="6" value="29.0" />
+          <attvalue for="7" value="1.0578" />
+        </attvalues>
+      </node>
+      <node id="80" label="national university of distance education">
+        <attvalues>
+          <attvalue for="0" value="2.0" />
+          <attvalue for="1" value="2.0" />
+          <attvalue for="2" value="1.0" />
+          <attvalue for="3" value="9.0" />
+          <attvalue for="4" value="0.3283" />
+          <attvalue for="5" value="2014.0" />
+          <attvalue for="6" value="9.0" />
+          <attvalue for="7" value="0.3283" />
+        </attvalues>
+      </node>
+      <node id="81" label="national university of rosario">
+        <attvalues>
+          <attvalue for="0" value="3.0" />
+          <attvalue for="1" value="3.0" />
+          <attvalue for="2" value="1.0" />
+          <attvalue for="3" value="4.0" />
+          <attvalue for="4" value="0.1459" />
+          <attvalue for="5" value="2014.0" />
+          <attvalue for="6" value="4.0" />
+          <attvalue for="7" value="0.1459" />
+        </attvalues>
+      </node>
+      <node id="82" label="national university of río negro">
+        <attvalues>
+          <attvalue for="0" value="5.0" />
+          <attvalue for="1" value="5.0" />
+          <attvalue for="2" value="1.0" />
+          <attvalue for="3" value="25.0" />
+          <attvalue for="4" value="0.9119" />
+          <attvalue for="5" value="2014.0" />
+          <attvalue for="6" value="25.0" />
+          <attvalue for="7" value="0.9119" />
+        </attvalues>
+      </node>
+      <node id="83" label="national university of san juan">
+        <attvalues>
+          <attvalue for="0" value="4.0" />
+          <attvalue for="1" value="4.0" />
+          <attvalue for="2" value="1.0" />
+          <attvalue for="3" value="10.0" />
+          <attvalue for="4" value="0.3647" />
+          <attvalue for="5" value="2014.0" />
+          <attvalue for="6" value="10.0" />
+          <attvalue for="7" value="0.3647" />
+        </attvalues>
+      </node>
+      <node id="84" label="national university of tucumán">
+        <attvalues>
+          <attvalue for="0" value="3.0" />
+          <attvalue for="1" value="3.0" />
+          <attvalue for="2" value="1.0" />
+          <attvalue for="3" value="48.0" />
+          <attvalue for="4" value="1.7508" />
+          <attvalue for="5" value="2014.0" />
+          <attvalue for="6" value="48.0" />
+          <attvalue for="7" value="1.7508" />
+        </attvalues>
+      </node>
+      <node id="85" label="natureserve">
+        <attvalues>
+          <attvalue for="0" value="4.0" />
+          <attvalue for="1" value="4.0" />
+          <attvalue for="2" value="1.0" />
+          <attvalue for="3" value="7.0" />
+          <attvalue for="4" value="0.2553" />
+          <attvalue for="5" value="2014.0" />
+          <attvalue for="6" value="7.0" />
+          <attvalue for="7" value="0.2553" />
+        </attvalues>
+      </node>
+      <node id="86" label="new mexico state university">
+        <attvalues>
+          <attvalue for="0" value="3.0" />
+          <attvalue for="1" value="3.0" />
+          <attvalue for="2" value="1.0" />
+          <attvalue for="3" value="84.0" />
+          <attvalue for="4" value="3.0638" />
+          <attvalue for="5" value="2014.0" />
+          <attvalue for="6" value="84.0" />
+          <attvalue for="7" value="3.0638" />
+        </attvalues>
+      </node>
+      <node id="87" label="north carolina state university">
+        <attvalues>
+          <attvalue for="0" value="2.0" />
+          <attvalue for="1" value="2.0" />
+          <attvalue for="2" value="1.0" />
+          <attvalue for="3" value="12.0" />
+          <attvalue for="4" value="0.4377" />
+          <attvalue for="5" value="2014.0" />
+          <attvalue for="6" value="12.0" />
+          <attvalue for="7" value="0.4377" />
+        </attvalues>
+      </node>
+      <node id="88" label="ollscoil na gaillimhe – university of galway">
+        <attvalues>
+          <attvalue for="0" value="2.0" />
+          <attvalue for="1" value="2.0" />
+          <attvalue for="2" value="1.0" />
+          <attvalue for="3" value="9.0" />
+          <attvalue for="4" value="0.3283" />
+          <attvalue for="5" value="2014.0" />
+          <attvalue for="6" value="9.0" />
+          <attvalue for="7" value="0.3283" />
+        </attvalues>
+      </node>
+      <node id="89" label="ontotext (bulgaria)">
+        <attvalues>
+          <attvalue for="0" value="7.0" />
+          <attvalue for="1" value="7.0" />
+          <attvalue for="2" value="1.0" />
+          <attvalue for="3" value="43.0" />
+          <attvalue for="4" value="1.5684" />
+          <attvalue for="5" value="2014.0" />
+          <attvalue for="6" value="43.0" />
+          <attvalue for="7" value="1.5684" />
+        </attvalues>
+      </node>
+      <node id="90" label="openlink software (united kingdom)">
+        <attvalues>
+          <attvalue for="0" value="7.0" />
+          <attvalue for="1" value="7.0" />
+          <attvalue for="2" value="1.0" />
+          <attvalue for="3" value="43.0" />
+          <attvalue for="4" value="1.5684" />
+          <attvalue for="5" value="2014.0" />
+          <attvalue for="6" value="43.0" />
+          <attvalue for="7" value="1.5684" />
+        </attvalues>
+      </node>
+      <node id="91" label="oregon state university">
+        <attvalues>
+          <attvalue for="0" value="7.0" />
+          <attvalue for="1" value="8.0" />
+          <attvalue for="2" value="2.0" />
+          <attvalue for="3" value="32.0" />
+          <attvalue for="4" value="1.1672" />
+          <attvalue for="5" value="2014.0" />
+          <attvalue for="6" value="16.0" />
+          <attvalue for="7" value="0.5836" />
+        </attvalues>
+      </node>
+      <node id="92" label="pear therapeutics (united states)">
+        <attvalues>
+          <attvalue for="0" value="5.0" />
+          <attvalue for="1" value="5.0" />
+          <attvalue for="2" value="1.0" />
+          <attvalue for="3" value="25.0" />
+          <attvalue for="4" value="0.9119" />
+          <attvalue for="5" value="2014.0" />
+          <attvalue for="6" value="25.0" />
+          <attvalue for="7" value="0.9119" />
+        </attvalues>
+      </node>
+      <node id="93" label="pennsylvania state university">
+        <attvalues>
+          <attvalue for="0" value="5.0" />
+          <attvalue for="1" value="6.0" />
+          <attvalue for="2" value="2.0" />
+          <attvalue for="3" value="32.0" />
+          <attvalue for="4" value="1.1672" />
+          <attvalue for="5" value="2014.0" />
+          <attvalue for="6" value="16.0" />
+          <attvalue for="7" value="0.5836" />
+        </attvalues>
+      </node>
+      <node id="94" label="plant industry">
+        <attvalues>
+          <attvalue for="0" value="4.0" />
+          <attvalue for="1" value="4.0" />
+          <attvalue for="2" value="1.0" />
+          <attvalue for="3" value="15.0" />
+          <attvalue for="4" value="0.5471" />
+          <attvalue for="5" value="2014.0" />
+          <attvalue for="6" value="15.0" />
+          <attvalue for="7" value="0.5471" />
+        </attvalues>
+      </node>
+      <node id="95" label="plantes et système de cultures horticoles">
+        <attvalues>
+          <attvalue for="0" value="3.0" />
+          <attvalue for="1" value="3.0" />
+          <attvalue for="2" value="1.0" />
+          <attvalue for="3" value="7.0" />
+          <attvalue for="4" value="0.2553" />
+          <attvalue for="5" value="2014.0" />
+          <attvalue for="6" value="7.0" />
+          <attvalue for="7" value="0.2553" />
+        </attvalues>
+      </node>
+      <node id="96" label="pontifical university of saint thomas aquinas">
+        <attvalues>
+          <attvalue for="0" value="1.0" />
+          <attvalue for="1" value="1.0" />
+          <attvalue for="2" value="1.0" />
+          <attvalue for="3" value="2.0" />
+          <attvalue for="4" value="0.0729" />
+          <attvalue for="5" value="2014.0" />
+          <attvalue for="6" value="2.0" />
+          <attvalue for="7" value="0.0729" />
+        </attvalues>
+      </node>
+      <node id="97" label="pontificia universidad catolica de chile">
+        <attvalues>
+          <attvalue for="0" value="15.0" />
+          <attvalue for="1" value="19.0" />
+          <attvalue for="2" value="3.0" />
+          <attvalue for="3" value="75.0" />
+          <attvalue for="4" value="2.7356" />
+          <attvalue for="5" value="2014.0" />
+          <attvalue for="6" value="25.0" />
+          <attvalue for="7" value="0.9119" />
+        </attvalues>
+      </node>
+      <node id="98" label="pontifícia universidade católica de campinas">
+        <attvalues>
+          <attvalue for="0" value="3.0" />
+          <attvalue for="1" value="3.0" />
+          <attvalue for="2" value="1.0" />
+          <attvalue for="3" value="14.0" />
+          <attvalue for="4" value="0.5106" />
+          <attvalue for="5" value="2014.0" />
+          <attvalue for="6" value="14.0" />
+          <attvalue for="7" value="0.5106" />
+        </attvalues>
+      </node>
+      <node id="99" label="princeton plasma physics laboratory">
+        <attvalues>
+          <attvalue for="0" value="9.0" />
+          <attvalue for="1" value="9.0" />
+          <attvalue for="2" value="1.0" />
+          <attvalue for="3" value="54.0" />
+          <attvalue for="4" value="1.9696" />
+          <attvalue for="5" value="2014.0" />
+          <attvalue for="6" value="54.0" />
+          <attvalue for="7" value="1.9696" />
+        </attvalues>
+      </node>
+      <node id="100" label="princeton university">
+        <attvalues>
+          <attvalue for="0" value="9.0" />
+          <attvalue for="1" value="9.0" />
+          <attvalue for="2" value="1.0" />
+          <attvalue for="3" value="54.0" />
+          <attvalue for="4" value="1.9696" />
+          <attvalue for="5" value="2014.0" />
+          <attvalue for="6" value="54.0" />
+          <attvalue for="7" value="1.9696" />
+        </attvalues>
+      </node>
+      <node id="101" label="quality research">
+        <attvalues>
+          <attvalue for="0" value="3.0" />
+          <attvalue for="1" value="3.0" />
+          <attvalue for="2" value="1.0" />
+          <attvalue for="3" value="18.0" />
+          <attvalue for="4" value="0.6565" />
+          <attvalue for="5" value="2014.0" />
+          <attvalue for="6" value="18.0" />
+          <attvalue for="7" value="0.6565" />
+        </attvalues>
+      </node>
+      <node id="102" label="rogers (united states)">
+        <attvalues>
+          <attvalue for="0" value="5.0" />
+          <attvalue for="1" value="7.0" />
+          <attvalue for="2" value="2.0" />
+          <attvalue for="3" value="18.0" />
+          <attvalue for="4" value="0.6565" />
+          <attvalue for="5" value="2014.0" />
+          <attvalue for="6" value="9.0" />
+          <attvalue for="7" value="0.3283" />
+        </attvalues>
+      </node>
+      <node id="103" label="rwth aachen university">
+        <attvalues>
+          <attvalue for="0" value="4.0" />
+          <attvalue for="1" value="4.0" />
+          <attvalue for="2" value="1.0" />
+          <attvalue for="3" value="6.0" />
+          <attvalue for="4" value="0.2188" />
+          <attvalue for="5" value="2014.0" />
+          <attvalue for="6" value="6.0" />
+          <attvalue for="7" value="0.2188" />
+        </attvalues>
+      </node>
+      <node id="104" label="sam houston state university">
+        <attvalues>
+          <attvalue for="0" value="3.0" />
+          <attvalue for="1" value="3.0" />
+          <attvalue for="2" value="1.0" />
+          <attvalue for="3" value="45.0" />
+          <attvalue for="4" value="1.6413" />
+          <attvalue for="5" value="2014.0" />
+          <attvalue for="6" value="45.0" />
+          <attvalue for="7" value="1.6413" />
+        </attvalues>
+      </node>
+      <node id="105" label="scuola superiore sant'anna">
+        <attvalues>
+          <attvalue for="0" value="1.0" />
+          <attvalue for="1" value="1.0" />
+          <attvalue for="2" value="1.0" />
+          <attvalue for="3" value="4.0" />
+          <attvalue for="4" value="0.1459" />
+          <attvalue for="5" value="2014.0" />
+          <attvalue for="6" value="4.0" />
+          <attvalue for="7" value="0.1459" />
+        </attvalues>
+      </node>
+      <node id="106" label="sorbonne université">
+        <attvalues>
+          <attvalue for="0" value="12.0" />
+          <attvalue for="1" value="13.0" />
+          <attvalue for="2" value="2.0" />
+          <attvalue for="3" value="37.0" />
+          <attvalue for="4" value="1.3495" />
+          <attvalue for="5" value="2014.0" />
+          <attvalue for="6" value="18.5" />
+          <attvalue for="7" value="0.6748" />
+        </attvalues>
+      </node>
+      <node id="107" label="srh klinikum karlsbad-langensteinbach">
+        <attvalues>
+          <attvalue for="0" value="3.0" />
+          <attvalue for="1" value="3.0" />
+          <attvalue for="2" value="1.0" />
+          <attvalue for="3" value="5.0" />
+          <attvalue for="4" value="0.1824" />
+          <attvalue for="5" value="2014.0" />
+          <attvalue for="6" value="5.0" />
+          <attvalue for="7" value="0.1824" />
+        </attvalues>
+      </node>
+      <node id="108" label="sungkyunkwan university">
+        <attvalues>
+          <attvalue for="0" value="2.0" />
+          <attvalue for="1" value="2.0" />
+          <attvalue for="2" value="1.0" />
+          <attvalue for="3" value="0.0" />
+          <attvalue for="4" value="0.0" />
+          <attvalue for="5" value="2014.0" />
+          <attvalue for="6" value="0.0" />
+          <attvalue for="7" value="0.0" />
+        </attvalues>
+      </node>
+      <node id="109" label="syngenta (switzerland)">
+        <attvalues>
+          <attvalue for="0" value="3.0" />
+          <attvalue for="1" value="3.0" />
+          <attvalue for="2" value="1.0" />
+          <attvalue for="3" value="5.0" />
+          <attvalue for="4" value="0.1824" />
+          <attvalue for="5" value="2014.0" />
+          <attvalue for="6" value="5.0" />
+          <attvalue for="7" value="0.1824" />
+        </attvalues>
+      </node>
+      <node id="110" label="technical university of munich">
+        <attvalues>
+          <attvalue for="0" value="7.0" />
+          <attvalue for="1" value="7.0" />
+          <attvalue for="2" value="1.0" />
+          <attvalue for="3" value="43.0" />
+          <attvalue for="4" value="1.5684" />
+          <attvalue for="5" value="2014.0" />
+          <attvalue for="6" value="43.0" />
+          <attvalue for="7" value="1.5684" />
+        </attvalues>
+      </node>
+      <node id="111" label="tecnológico de monterrey">
+        <attvalues>
+          <attvalue for="0" value="2.0" />
+          <attvalue for="1" value="2.0" />
+          <attvalue for="2" value="1.0" />
+          <attvalue for="3" value="68.0" />
+          <attvalue for="4" value="2.4802" />
+          <attvalue for="5" value="2014.0" />
+          <attvalue for="6" value="68.0" />
+          <attvalue for="7" value="2.4802" />
+        </attvalues>
+      </node>
+      <node id="112" label="texas a&amp;m university at qatar">
+        <attvalues>
+          <attvalue for="0" value="2.0" />
+          <attvalue for="1" value="2.0" />
+          <attvalue for="2" value="1.0" />
+          <attvalue for="3" value="7.0" />
+          <attvalue for="4" value="0.2553" />
+          <attvalue for="5" value="2014.0" />
+          <attvalue for="6" value="7.0" />
+          <attvalue for="7" value="0.2553" />
+        </attvalues>
+      </node>
+      <node id="113" label="the university of adelaide">
+        <attvalues>
+          <attvalue for="0" value="1.0" />
+          <attvalue for="1" value="1.0" />
+          <attvalue for="2" value="1.0" />
+          <attvalue for="3" value="55.0" />
+          <attvalue for="4" value="2.0061" />
+          <attvalue for="5" value="2014.0" />
+          <attvalue for="6" value="55.0" />
+          <attvalue for="7" value="2.0061" />
+        </attvalues>
+      </node>
+      <node id="114" label="the university of melbourne">
+        <attvalues>
+          <attvalue for="0" value="1.0" />
+          <attvalue for="1" value="1.0" />
+          <attvalue for="2" value="1.0" />
+          <attvalue for="3" value="15.0" />
+          <attvalue for="4" value="0.5471" />
+          <attvalue for="5" value="2014.0" />
+          <attvalue for="6" value="15.0" />
+          <attvalue for="7" value="0.5471" />
+        </attvalues>
+      </node>
+      <node id="115" label="toronto metropolitan university">
+        <attvalues>
+          <attvalue for="0" value="3.0" />
+          <attvalue for="1" value="5.0" />
+          <attvalue for="2" value="3.0" />
+          <attvalue for="3" value="142.0" />
+          <attvalue for="4" value="5.1793" />
+          <attvalue for="5" value="2014.0" />
+          <attvalue for="6" value="47.3333" />
+          <attvalue for="7" value="1.7264" />
+        </attvalues>
+      </node>
+      <node id="116" label="tu dresden">
+        <attvalues>
+          <attvalue for="0" value="1.0" />
+          <attvalue for="1" value="2.0" />
+          <attvalue for="2" value="2.0" />
+          <attvalue for="3" value="19.0" />
+          <attvalue for="4" value="0.693" />
+          <attvalue for="5" value="2014.0" />
+          <attvalue for="6" value="9.5" />
+          <attvalue for="7" value="0.3465" />
+        </attvalues>
+      </node>
+      <node id="117" label="tunis university">
+        <attvalues>
+          <attvalue for="0" value="3.0" />
+          <attvalue for="1" value="3.0" />
+          <attvalue for="2" value="1.0" />
+          <attvalue for="3" value="2.0" />
+          <attvalue for="4" value="0.0729" />
+          <attvalue for="5" value="2014.0" />
+          <attvalue for="6" value="2.0" />
+          <attvalue for="7" value="0.0729" />
+        </attvalues>
+      </node>
+      <node id="118" label="uclouvain">
+        <attvalues>
+          <attvalue for="0" value="2.0" />
+          <attvalue for="1" value="2.0" />
+          <attvalue for="2" value="1.0" />
+          <attvalue for="3" value="0.0" />
+          <attvalue for="4" value="0.0" />
+          <attvalue for="5" value="2014.0" />
+          <attvalue for="6" value="0.0" />
+          <attvalue for="7" value="0.0" />
+        </attvalues>
+      </node>
+      <node id="119" label="united states department of agriculture">
+        <attvalues>
+          <attvalue for="0" value="3.0" />
+          <attvalue for="1" value="3.0" />
+          <attvalue for="2" value="1.0" />
+          <attvalue for="3" value="7.0" />
+          <attvalue for="4" value="0.2553" />
+          <attvalue for="5" value="2014.0" />
+          <attvalue for="6" value="7.0" />
+          <attvalue for="7" value="0.2553" />
+        </attvalues>
+      </node>
+      <node id="120" label="universidad alberto hurtado">
+        <attvalues>
+          <attvalue for="0" value="3.0" />
+          <attvalue for="1" value="3.0" />
+          <attvalue for="2" value="1.0" />
+          <attvalue for="3" value="107.0" />
+          <attvalue for="4" value="3.9027" />
+          <attvalue for="5" value="2014.0" />
+          <attvalue for="6" value="107.0" />
+          <attvalue for="7" value="3.9027" />
+        </attvalues>
+      </node>
+      <node id="121" label="universidad andres bello">
+        <attvalues>
+          <attvalue for="0" value="15.0" />
+          <attvalue for="1" value="19.0" />
+          <attvalue for="2" value="3.0" />
+          <attvalue for="3" value="75.0" />
+          <attvalue for="4" value="2.7356" />
+          <attvalue for="5" value="2014.0" />
+          <attvalue for="6" value="25.0" />
+          <attvalue for="7" value="0.9119" />
+        </attvalues>
+      </node>
+      <node id="122" label="universidad arturo prat">
+        <attvalues>
+          <attvalue for="0" value="3.0" />
+          <attvalue for="1" value="3.0" />
+          <attvalue for="2" value="1.0" />
+          <attvalue for="3" value="55.0" />
+          <attvalue for="4" value="2.0061" />
+          <attvalue for="5" value="2014.0" />
+          <attvalue for="6" value="55.0" />
+          <attvalue for="7" value="2.0061" />
+        </attvalues>
+      </node>
+      <node id="123" label="universidad autonoma de chile">
+        <attvalues>
+          <attvalue for="0" value="16.0" />
+          <attvalue for="1" value="24.0" />
+          <attvalue for="2" value="12.0" />
+          <attvalue for="3" value="371.0" />
+          <attvalue for="4" value="13.5319" />
+          <attvalue for="5" value="2014.0" />
+          <attvalue for="6" value="30.9167" />
+          <attvalue for="7" value="1.1277" />
+        </attvalues>
+      </node>
+      <node id="124" label="universidad autónoma de madrid">
+        <attvalues>
+          <attvalue for="0" value="1.0" />
+          <attvalue for="1" value="1.0" />
+          <attvalue for="2" value="1.0" />
+          <attvalue for="3" value="5.0" />
+          <attvalue for="4" value="0.1824" />
+          <attvalue for="5" value="2014.0" />
+          <attvalue for="6" value="5.0" />
+          <attvalue for="7" value="0.1824" />
+        </attvalues>
+      </node>
+      <node id="125" label="universidad bernardo o'higgins">
+        <attvalues>
+          <attvalue for="0" value="1.0" />
+          <attvalue for="1" value="1.0" />
+          <attvalue for="2" value="1.0" />
+          <attvalue for="3" value="6.0" />
+          <attvalue for="4" value="0.2188" />
+          <attvalue for="5" value="2014.0" />
+          <attvalue for="6" value="6.0" />
+          <attvalue for="7" value="0.2188" />
+        </attvalues>
+      </node>
+      <node id="126" label="universidad catolica del maule">
+        <attvalues>
+          <attvalue for="0" value="46.0" />
+          <attvalue for="1" value="72.0" />
+          <attvalue for="2" value="28.0" />
+          <attvalue for="3" value="730.0" />
+          <attvalue for="4" value="26.6261" />
+          <attvalue for="5" value="2014.0" />
+          <attvalue for="6" value="26.0714" />
+          <attvalue for="7" value="0.9509" />
+        </attvalues>
+      </node>
+      <node id="127" label="universidad científica del sur">
+        <attvalues>
+          <attvalue for="0" value="4.0" />
+          <attvalue for="1" value="4.0" />
+          <attvalue for="2" value="1.0" />
+          <attvalue for="3" value="10.0" />
+          <attvalue for="4" value="0.3647" />
+          <attvalue for="5" value="2014.0" />
+          <attvalue for="6" value="10.0" />
+          <attvalue for="7" value="0.3647" />
+        </attvalues>
+      </node>
+      <node id="128" label="universidad de cantabria">
+        <attvalues>
+          <attvalue for="0" value="1.0" />
+          <attvalue for="1" value="1.0" />
+          <attvalue for="2" value="1.0" />
+          <attvalue for="3" value="12.0" />
+          <attvalue for="4" value="0.4377" />
+          <attvalue for="5" value="2014.0" />
+          <attvalue for="6" value="12.0" />
+          <attvalue for="7" value="0.4377" />
+        </attvalues>
+      </node>
+      <node id="129" label="universidad de chile">
+        <attvalues>
+          <attvalue for="0" value="25.0" />
+          <attvalue for="1" value="43.0" />
+          <attvalue for="2" value="13.0" />
+          <attvalue for="3" value="277.0" />
+          <attvalue for="4" value="10.1033" />
+          <attvalue for="5" value="2014.0" />
+          <attvalue for="6" value="21.3077" />
+          <attvalue for="7" value="0.7772" />
+        </attvalues>
+      </node>
+      <node id="130" label="universidad de concepcion">
+        <attvalues>
+          <attvalue for="0" value="5.0" />
+          <attvalue for="1" value="5.0" />
+          <attvalue for="2" value="1.0" />
+          <attvalue for="3" value="44.0" />
+          <attvalue for="4" value="1.6049" />
+          <attvalue for="5" value="2014.0" />
+          <attvalue for="6" value="44.0" />
+          <attvalue for="7" value="1.6049" />
+        </attvalues>
+      </node>
+      <node id="131" label="universidad de extremadura">
+        <attvalues>
+          <attvalue for="0" value="4.0" />
+          <attvalue for="1" value="8.0" />
+          <attvalue for="2" value="5.0" />
+          <attvalue for="3" value="122.0" />
+          <attvalue for="4" value="4.4498" />
+          <attvalue for="5" value="2014.0" />
+          <attvalue for="6" value="24.4" />
+          <attvalue for="7" value="0.89" />
+        </attvalues>
+      </node>
+      <node id="132" label="universidad de granada">
+        <attvalues>
+          <attvalue for="0" value="8.0" />
+          <attvalue for="1" value="10.0" />
+          <attvalue for="2" value="3.0" />
+          <attvalue for="3" value="59.0" />
+          <attvalue for="4" value="2.152" />
+          <attvalue for="5" value="2014.0" />
+          <attvalue for="6" value="19.6667" />
+          <attvalue for="7" value="0.7173" />
+        </attvalues>
+      </node>
+      <node id="133" label="universidad de ibagué">
+        <attvalues>
+          <attvalue for="0" value="5.0" />
+          <attvalue for="1" value="7.0" />
+          <attvalue for="2" value="2.0" />
+          <attvalue for="3" value="15.0" />
+          <attvalue for="4" value="0.5471" />
+          <attvalue for="5" value="2014.0" />
+          <attvalue for="6" value="7.5" />
+          <attvalue for="7" value="0.2736" />
+        </attvalues>
+      </node>
+      <node id="134" label="universidad de jaén">
+        <attvalues>
+          <attvalue for="0" value="1.0" />
+          <attvalue for="1" value="1.0" />
+          <attvalue for="2" value="1.0" />
+          <attvalue for="3" value="4.0" />
+          <attvalue for="4" value="0.1459" />
+          <attvalue for="5" value="2014.0" />
+          <attvalue for="6" value="4.0" />
+          <attvalue for="7" value="0.1459" />
+        </attvalues>
+      </node>
+      <node id="135" label="universidad de la rioja">
+        <attvalues>
+          <attvalue for="0" value="2.0" />
+          <attvalue for="1" value="4.0" />
+          <attvalue for="2" value="3.0" />
+          <attvalue for="3" value="137.0" />
+          <attvalue for="4" value="4.997" />
+          <attvalue for="5" value="2014.0" />
+          <attvalue for="6" value="45.6667" />
+          <attvalue for="7" value="1.6657" />
+        </attvalues>
+      </node>
+      <node id="136" label="universidad de santiago de chile">
+        <attvalues>
+          <attvalue for="0" value="8.0" />
+          <attvalue for="1" value="10.0" />
+          <attvalue for="2" value="4.0" />
+          <attvalue for="3" value="130.0" />
+          <attvalue for="4" value="4.7416" />
+          <attvalue for="5" value="2014.0" />
+          <attvalue for="6" value="32.5" />
+          <attvalue for="7" value="1.1854" />
+        </attvalues>
+      </node>
+      <node id="137" label="universidad de sevilla">
+        <attvalues>
+          <attvalue for="0" value="2.0" />
+          <attvalue for="1" value="2.0" />
+          <attvalue for="2" value="1.0" />
+          <attvalue for="3" value="1.0" />
+          <attvalue for="4" value="0.0365" />
+          <attvalue for="5" value="2014.0" />
+          <attvalue for="6" value="1.0" />
+          <attvalue for="7" value="0.0365" />
+        </attvalues>
+      </node>
+      <node id="138" label="universidad de talca">
+        <attvalues>
+          <attvalue for="0" value="141.0" />
+          <attvalue for="1" value="189.0" />
+          <attvalue for="2" value="89.0" />
+          <attvalue for="3" value="2018.0" />
+          <attvalue for="4" value="73.6049" />
+          <attvalue for="5" value="2014.0" />
+          <attvalue for="6" value="22.6742" />
+          <attvalue for="7" value="0.827" />
+        </attvalues>
+      </node>
+      <node id="139" label="universidad de zaragoza">
+        <attvalues>
+          <attvalue for="0" value="2.0" />
+          <attvalue for="1" value="2.0" />
+          <attvalue for="2" value="1.0" />
+          <attvalue for="3" value="6.0" />
+          <attvalue for="4" value="0.2188" />
+          <attvalue for="5" value="2014.0" />
+          <attvalue for="6" value="6.0" />
+          <attvalue for="7" value="0.2188" />
+        </attvalues>
+      </node>
+      <node id="140" label="universidad nacional autónoma de méxico">
+        <attvalues>
+          <attvalue for="0" value="9.0" />
+          <attvalue for="1" value="9.0" />
+          <attvalue for="2" value="1.0" />
+          <attvalue for="3" value="54.0" />
+          <attvalue for="4" value="1.9696" />
+          <attvalue for="5" value="2014.0" />
+          <attvalue for="6" value="54.0" />
+          <attvalue for="7" value="1.9696" />
+        </attvalues>
+      </node>
+      <node id="141" label="universidad nacional de la plata">
+        <attvalues>
+          <attvalue for="0" value="3.0" />
+          <attvalue for="1" value="3.0" />
+          <attvalue for="2" value="1.0" />
+          <attvalue for="3" value="40.0" />
+          <attvalue for="4" value="1.459" />
+          <attvalue for="5" value="2014.0" />
+          <attvalue for="6" value="40.0" />
+          <attvalue for="7" value="1.459" />
+        </attvalues>
+      </node>
+      <node id="142" label="universidad nacional del centro de la provincia de buenos aires">
+        <attvalues>
+          <attvalue for="0" value="9.0" />
+          <attvalue for="1" value="9.0" />
+          <attvalue for="2" value="1.0" />
+          <attvalue for="3" value="54.0" />
+          <attvalue for="4" value="1.9696" />
+          <attvalue for="5" value="2014.0" />
+          <attvalue for="6" value="54.0" />
+          <attvalue for="7" value="1.9696" />
+        </attvalues>
+      </node>
+      <node id="143" label="universidad privada san juan bautista">
+        <attvalues>
+          <attvalue for="0" value="3.0" />
+          <attvalue for="1" value="3.0" />
+          <attvalue for="2" value="1.0" />
+          <attvalue for="3" value="9.0" />
+          <attvalue for="4" value="0.3283" />
+          <attvalue for="5" value="2014.0" />
+          <attvalue for="6" value="9.0" />
+          <attvalue for="7" value="0.3283" />
+        </attvalues>
+      </node>
+      <node id="144" label="universidad publica de navarra">
+        <attvalues>
+          <attvalue for="0" value="2.0" />
+          <attvalue for="1" value="2.0" />
+          <attvalue for="2" value="1.0" />
+          <attvalue for="3" value="13.0" />
+          <attvalue for="4" value="0.4742" />
+          <attvalue for="5" value="2014.0" />
+          <attvalue for="6" value="13.0" />
+          <attvalue for="7" value="0.4742" />
+        </attvalues>
+      </node>
+      <node id="145" label="universidad san sebastian">
+        <attvalues>
+          <attvalue for="0" value="3.0" />
+          <attvalue for="1" value="3.0" />
+          <attvalue for="2" value="1.0" />
+          <attvalue for="3" value="45.0" />
+          <attvalue for="4" value="1.6413" />
+          <attvalue for="5" value="2014.0" />
+          <attvalue for="6" value="45.0" />
+          <attvalue for="7" value="1.6413" />
+        </attvalues>
+      </node>
+      <node id="146" label="universidad santo tomas">
+        <attvalues>
+          <attvalue for="0" value="6.0" />
+          <attvalue for="1" value="8.0" />
+          <attvalue for="2" value="3.0" />
+          <attvalue for="3" value="51.0" />
+          <attvalue for="4" value="1.8602" />
+          <attvalue for="5" value="2014.0" />
+          <attvalue for="6" value="17.0" />
+          <attvalue for="7" value="0.6201" />
+        </attvalues>
+      </node>
+      <node id="147" label="universidad tecnica federico santa maria">
+        <attvalues>
+          <attvalue for="0" value="6.0" />
+          <attvalue for="1" value="11.0" />
+          <attvalue for="2" value="6.0" />
+          <attvalue for="3" value="280.0" />
+          <attvalue for="4" value="10.2128" />
+          <attvalue for="5" value="2014.0" />
+          <attvalue for="6" value="46.6667" />
+          <attvalue for="7" value="1.7021" />
+        </attvalues>
+      </node>
+      <node id="148" label="universidade de são paulo">
+        <attvalues>
+          <attvalue for="0" value="3.0" />
+          <attvalue for="1" value="4.0" />
+          <attvalue for="2" value="2.0" />
+          <attvalue for="3" value="33.0" />
+          <attvalue for="4" value="1.2036" />
+          <attvalue for="5" value="2014.0" />
+          <attvalue for="6" value="16.5" />
+          <attvalue for="7" value="0.6018" />
+        </attvalues>
+      </node>
+      <node id="149" label="universidade do porto">
+        <attvalues>
+          <attvalue for="0" value="3.0" />
+          <attvalue for="1" value="3.0" />
+          <attvalue for="2" value="1.0" />
+          <attvalue for="3" value="2.0" />
+          <attvalue for="4" value="0.0729" />
+          <attvalue for="5" value="2014.0" />
+          <attvalue for="6" value="2.0" />
+          <attvalue for="7" value="0.0729" />
+        </attvalues>
+      </node>
+      <node id="150" label="universidade estadual de campinas (unicamp)">
+        <attvalues>
+          <attvalue for="0" value="10.0" />
+          <attvalue for="1" value="12.0" />
+          <attvalue for="2" value="4.0" />
+          <attvalue for="3" value="37.0" />
+          <attvalue for="4" value="1.3495" />
+          <attvalue for="5" value="2014.0" />
+          <attvalue for="6" value="9.25" />
+          <attvalue for="7" value="0.3374" />
+        </attvalues>
+      </node>
+      <node id="151" label="universidade estadual de maringá">
+        <attvalues>
+          <attvalue for="0" value="3.0" />
+          <attvalue for="1" value="3.0" />
+          <attvalue for="2" value="1.0" />
+          <attvalue for="3" value="5.0" />
+          <attvalue for="4" value="0.1824" />
+          <attvalue for="5" value="2014.0" />
+          <attvalue for="6" value="5.0" />
+          <attvalue for="7" value="0.1824" />
+        </attvalues>
+      </node>
+      <node id="152" label="universidade federal de goiás">
+        <attvalues>
+          <attvalue for="0" value="3.0" />
+          <attvalue for="1" value="3.0" />
+          <attvalue for="2" value="1.0" />
+          <attvalue for="3" value="5.0" />
+          <attvalue for="4" value="0.1824" />
+          <attvalue for="5" value="2014.0" />
+          <attvalue for="6" value="5.0" />
+          <attvalue for="7" value="0.1824" />
+        </attvalues>
+      </node>
+      <node id="153" label="universidade federal de mato grosso">
+        <attvalues>
+          <attvalue for="0" value="1.0" />
+          <attvalue for="1" value="1.0" />
+          <attvalue for="2" value="1.0" />
+          <attvalue for="3" value="47.0" />
+          <attvalue for="4" value="1.7143" />
+          <attvalue for="5" value="2014.0" />
+          <attvalue for="6" value="47.0" />
+          <attvalue for="7" value="1.7143" />
+        </attvalues>
+      </node>
+      <node id="154" label="universidade federal do amazonas">
+        <attvalues>
+          <attvalue for="0" value="4.0" />
+          <attvalue for="1" value="4.0" />
+          <attvalue for="2" value="1.0" />
+          <attvalue for="3" value="7.0" />
+          <attvalue for="4" value="0.2553" />
+          <attvalue for="5" value="2014.0" />
+          <attvalue for="6" value="7.0" />
+          <attvalue for="7" value="0.2553" />
+        </attvalues>
+      </node>
+      <node id="155" label="universidade federal do paraná">
+        <attvalues>
+          <attvalue for="0" value="1.0" />
+          <attvalue for="1" value="1.0" />
+          <attvalue for="2" value="1.0" />
+          <attvalue for="3" value="1.0" />
+          <attvalue for="4" value="0.0365" />
+          <attvalue for="5" value="2014.0" />
+          <attvalue for="6" value="1.0" />
+          <attvalue for="7" value="0.0365" />
+        </attvalues>
+      </node>
+      <node id="156" label="universitat de barcelona">
+        <attvalues>
+          <attvalue for="0" value="7.0" />
+          <attvalue for="1" value="8.0" />
+          <attvalue for="2" value="3.0" />
+          <attvalue for="3" value="197.0" />
+          <attvalue for="4" value="7.1854" />
+          <attvalue for="5" value="2014.0" />
+          <attvalue for="6" value="65.6667" />
+          <attvalue for="7" value="2.3951" />
+        </attvalues>
+      </node>
+      <node id="157" label="universitat de miguel hernández d'elx">
+        <attvalues>
+          <attvalue for="0" value="2.0" />
+          <attvalue for="1" value="2.0" />
+          <attvalue for="2" value="1.0" />
+          <attvalue for="3" value="9.0" />
+          <attvalue for="4" value="0.3283" />
+          <attvalue for="5" value="2014.0" />
+          <attvalue for="6" value="9.0" />
+          <attvalue for="7" value="0.3283" />
+        </attvalues>
+      </node>
+      <node id="158" label="universitat politècnica de catalunya">
+        <attvalues>
+          <attvalue for="0" value="7.0" />
+          <attvalue for="1" value="7.0" />
+          <attvalue for="2" value="1.0" />
+          <attvalue for="3" value="43.0" />
+          <attvalue for="4" value="1.5684" />
+          <attvalue for="5" value="2014.0" />
+          <attvalue for="6" value="43.0" />
+          <attvalue for="7" value="1.5684" />
+        </attvalues>
+      </node>
+      <node id="159" label="universitat politècnica de valència">
+        <attvalues>
+          <attvalue for="0" value="1.0" />
+          <attvalue for="1" value="5.0" />
+          <attvalue for="2" value="5.0" />
+          <attvalue for="3" value="66.0" />
+          <attvalue for="4" value="2.4073" />
+          <attvalue for="5" value="2014.0" />
+          <attvalue for="6" value="13.2" />
+          <attvalue for="7" value="0.4815" />
+        </attvalues>
+      </node>
+      <node id="160" label="university of adelaide">
+        <attvalues>
+          <attvalue for="0" value="6.0" />
+          <attvalue for="1" value="6.0" />
+          <attvalue for="2" value="1.0" />
+          <attvalue for="3" value="36.0" />
+          <attvalue for="4" value="1.3131" />
+          <attvalue for="5" value="2014.0" />
+          <attvalue for="6" value="36.0" />
+          <attvalue for="7" value="1.3131" />
+        </attvalues>
+      </node>
+      <node id="161" label="university of agriculture faisalabad">
+        <attvalues>
+          <attvalue for="0" value="2.0" />
+          <attvalue for="1" value="2.0" />
+          <attvalue for="2" value="1.0" />
+          <attvalue for="3" value="12.0" />
+          <attvalue for="4" value="0.4377" />
+          <attvalue for="5" value="2014.0" />
+          <attvalue for="6" value="12.0" />
+          <attvalue for="7" value="0.4377" />
+        </attvalues>
+      </node>
+      <node id="162" label="university of alberta">
+        <attvalues>
+          <attvalue for="0" value="9.0" />
+          <attvalue for="1" value="14.0" />
+          <attvalue for="2" value="4.0" />
+          <attvalue for="3" value="283.0" />
+          <attvalue for="4" value="10.3222" />
+          <attvalue for="5" value="2014.0" />
+          <attvalue for="6" value="70.75" />
+          <attvalue for="7" value="2.5805" />
+        </attvalues>
+      </node>
+      <node id="163" label="university of arizona">
+        <attvalues>
+          <attvalue for="0" value="3.0" />
+          <attvalue for="1" value="3.0" />
+          <attvalue for="2" value="2.0" />
+          <attvalue for="3" value="22.0" />
+          <attvalue for="4" value="0.8024" />
+          <attvalue for="5" value="2014.0" />
+          <attvalue for="6" value="11.0" />
+          <attvalue for="7" value="0.4012" />
+        </attvalues>
+      </node>
+      <node id="164" label="university of arkansas at fayetteville">
+        <attvalues>
+          <attvalue for="0" value="6.0" />
+          <attvalue for="1" value="6.0" />
+          <attvalue for="2" value="1.0" />
+          <attvalue for="3" value="7.0" />
+          <attvalue for="4" value="0.2553" />
+          <attvalue for="5" value="2014.0" />
+          <attvalue for="6" value="7.0" />
+          <attvalue for="7" value="0.2553" />
+        </attvalues>
+      </node>
+      <node id="165" label="university of atlántico">
+        <attvalues>
+          <attvalue for="0" value="5.0" />
+          <attvalue for="1" value="5.0" />
+          <attvalue for="2" value="1.0" />
+          <attvalue for="3" value="9.0" />
+          <attvalue for="4" value="0.3283" />
+          <attvalue for="5" value="2014.0" />
+          <attvalue for="6" value="9.0" />
+          <attvalue for="7" value="0.3283" />
+        </attvalues>
+      </node>
+      <node id="166" label="university of auckland">
+        <attvalues>
+          <attvalue for="0" value="3.0" />
+          <attvalue for="1" value="3.0" />
+          <attvalue for="2" value="1.0" />
+          <attvalue for="3" value="2.0" />
+          <attvalue for="4" value="0.0729" />
+          <attvalue for="5" value="2014.0" />
+          <attvalue for="6" value="2.0" />
+          <attvalue for="7" value="0.0729" />
+        </attvalues>
+      </node>
+      <node id="167" label="university of belgrade">
+        <attvalues>
+          <attvalue for="0" value="5.0" />
+          <attvalue for="1" value="5.0" />
+          <attvalue for="2" value="1.0" />
+          <attvalue for="3" value="7.0" />
+          <attvalue for="4" value="0.2553" />
+          <attvalue for="5" value="2014.0" />
+          <attvalue for="6" value="7.0" />
+          <attvalue for="7" value="0.2553" />
+        </attvalues>
+      </node>
+      <node id="168" label="university of bern">
+        <attvalues>
+          <attvalue for="0" value="8.0" />
+          <attvalue for="1" value="8.0" />
+          <attvalue for="2" value="2.0" />
+          <attvalue for="3" value="113.0" />
+          <attvalue for="4" value="4.1216" />
+          <attvalue for="5" value="2014.0" />
+          <attvalue for="6" value="56.5" />
+          <attvalue for="7" value="2.0608" />
+        </attvalues>
+      </node>
+      <node id="169" label="university of bologna">
+        <attvalues>
+          <attvalue for="0" value="4.0" />
+          <attvalue for="1" value="8.0" />
+          <attvalue for="2" value="5.0" />
+          <attvalue for="3" value="227.0" />
+          <attvalue for="4" value="8.2796" />
+          <attvalue for="5" value="2014.0" />
+          <attvalue for="6" value="45.4" />
+          <attvalue for="7" value="1.6559" />
+        </attvalues>
+      </node>
+      <node id="170" label="university of california">
+        <attvalues>
+          <attvalue for="0" value="10.0" />
+          <attvalue for="1" value="12.0" />
+          <attvalue for="2" value="3.0" />
+          <attvalue for="3" value="84.0" />
+          <attvalue for="4" value="3.0638" />
+          <attvalue for="5" value="2014.0" />
+          <attvalue for="6" value="28.0" />
+          <attvalue for="7" value="1.0213" />
+        </attvalues>
+      </node>
+      <node id="171" label="university of cambridge">
+        <attvalues>
+          <attvalue for="0" value="1.0" />
+          <attvalue for="1" value="1.0" />
+          <attvalue for="2" value="1.0" />
+          <attvalue for="3" value="6.0" />
+          <attvalue for="4" value="0.2188" />
+          <attvalue for="5" value="2014.0" />
+          <attvalue for="6" value="6.0" />
+          <attvalue for="7" value="0.2188" />
+        </attvalues>
+      </node>
+      <node id="172" label="university of castilla-la mancha">
+        <attvalues>
+          <attvalue for="0" value="2.0" />
+          <attvalue for="1" value="3.0" />
+          <attvalue for="2" value="2.0" />
+          <attvalue for="3" value="52.0" />
+          <attvalue for="4" value="1.8967" />
+          <attvalue for="5" value="2014.0" />
+          <attvalue for="6" value="26.0" />
+          <attvalue for="7" value="0.9483" />
+        </attvalues>
+      </node>
+      <node id="173" label="university of cincinnati">
+        <attvalues>
+          <attvalue for="0" value="1.0" />
+          <attvalue for="1" value="1.0" />
+          <attvalue for="2" value="1.0" />
+          <attvalue for="3" value="13.0" />
+          <attvalue for="4" value="0.4742" />
+          <attvalue for="5" value="2014.0" />
+          <attvalue for="6" value="13.0" />
+          <attvalue for="7" value="0.4742" />
+        </attvalues>
+      </node>
+      <node id="174" label="university of cologne">
+        <attvalues>
+          <attvalue for="0" value="2.0" />
+          <attvalue for="1" value="2.0" />
+          <attvalue for="2" value="1.0" />
+          <attvalue for="3" value="8.0" />
+          <attvalue for="4" value="0.2918" />
+          <attvalue for="5" value="2014.0" />
+          <attvalue for="6" value="8.0" />
+          <attvalue for="7" value="0.2918" />
+        </attvalues>
+      </node>
+      <node id="175" label="university of connecticut">
+        <attvalues>
+          <attvalue for="0" value="5.0" />
+          <attvalue for="1" value="7.0" />
+          <attvalue for="2" value="3.0" />
+          <attvalue for="3" value="122.0" />
+          <attvalue for="4" value="4.4498" />
+          <attvalue for="5" value="2014.0" />
+          <attvalue for="6" value="40.6667" />
+          <attvalue for="7" value="1.4833" />
+        </attvalues>
+      </node>
+      <node id="176" label="university of glasgow">
+        <attvalues>
+          <attvalue for="0" value="3.0" />
+          <attvalue for="1" value="3.0" />
+          <attvalue for="2" value="1.0" />
+          <attvalue for="3" value="20.0" />
+          <attvalue for="4" value="0.7295" />
+          <attvalue for="5" value="2014.0" />
+          <attvalue for="6" value="20.0" />
+          <attvalue for="7" value="0.7295" />
+        </attvalues>
+      </node>
+      <node id="177" label="university of guayaquil">
+        <attvalues>
+          <attvalue for="0" value="2.0" />
+          <attvalue for="1" value="2.0" />
+          <attvalue for="2" value="1.0" />
+          <attvalue for="3" value="7.0" />
+          <attvalue for="4" value="0.2553" />
+          <attvalue for="5" value="2014.0" />
+          <attvalue for="6" value="7.0" />
+          <attvalue for="7" value="0.2553" />
+        </attvalues>
+      </node>
+      <node id="178" label="university of göttingen">
+        <attvalues>
+          <attvalue for="0" value="1.0" />
+          <attvalue for="1" value="1.0" />
+          <attvalue for="2" value="1.0" />
+          <attvalue for="3" value="9.0" />
+          <attvalue for="4" value="0.3283" />
+          <attvalue for="5" value="2014.0" />
+          <attvalue for="6" value="9.0" />
+          <attvalue for="7" value="0.3283" />
+        </attvalues>
+      </node>
+      <node id="179" label="university of lausanne">
+        <attvalues>
+          <attvalue for="0" value="6.0" />
+          <attvalue for="1" value="6.0" />
+          <attvalue for="2" value="2.0" />
+          <attvalue for="3" value="106.0" />
+          <attvalue for="4" value="3.8663" />
+          <attvalue for="5" value="2014.0" />
+          <attvalue for="6" value="53.0" />
+          <attvalue for="7" value="1.9331" />
+        </attvalues>
+      </node>
+      <node id="180" label="university of leeds">
+        <attvalues>
+          <attvalue for="0" value="10.0" />
+          <attvalue for="1" value="10.0" />
+          <attvalue for="2" value="1.0" />
+          <attvalue for="3" value="21.0" />
+          <attvalue for="4" value="0.766" />
+          <attvalue for="5" value="2014.0" />
+          <attvalue for="6" value="21.0" />
+          <attvalue for="7" value="0.766" />
+        </attvalues>
+      </node>
+      <node id="181" label="university of limerick">
+        <attvalues>
+          <attvalue for="0" value="6.0" />
+          <attvalue for="1" value="6.0" />
+          <attvalue for="2" value="1.0" />
+          <attvalue for="3" value="36.0" />
+          <attvalue for="4" value="1.3131" />
+          <attvalue for="5" value="2014.0" />
+          <attvalue for="6" value="36.0" />
+          <attvalue for="7" value="1.3131" />
+        </attvalues>
+      </node>
+      <node id="182" label="university of liège">
+        <attvalues>
+          <attvalue for="0" value="2.0" />
+          <attvalue for="1" value="2.0" />
+          <attvalue for="2" value="1.0" />
+          <attvalue for="3" value="0.0" />
+          <attvalue for="4" value="0.0" />
+          <attvalue for="5" value="2014.0" />
+          <attvalue for="6" value="0.0" />
+          <attvalue for="7" value="0.0" />
+        </attvalues>
+      </node>
+      <node id="183" label="university of malaya">
+        <attvalues>
+          <attvalue for="0" value="2.0" />
+          <attvalue for="1" value="4.0" />
+          <attvalue for="2" value="2.0" />
+          <attvalue for="3" value="61.0" />
+          <attvalue for="4" value="2.2249" />
+          <attvalue for="5" value="2014.0" />
+          <attvalue for="6" value="30.5" />
+          <attvalue for="7" value="1.1125" />
+        </attvalues>
+      </node>
+      <node id="184" label="university of melbourne">
+        <attvalues>
+          <attvalue for="0" value="2.0" />
+          <attvalue for="1" value="2.0" />
+          <attvalue for="2" value="1.0" />
+          <attvalue for="3" value="19.0" />
+          <attvalue for="4" value="0.693" />
+          <attvalue for="5" value="2014.0" />
+          <attvalue for="6" value="19.0" />
+          <attvalue for="7" value="0.693" />
+        </attvalues>
+      </node>
+      <node id="185" label="university of miami">
+        <attvalues>
+          <attvalue for="0" value="4.0" />
+          <attvalue for="1" value="5.0" />
+          <attvalue for="2" value="2.0" />
+          <attvalue for="3" value="81.0" />
+          <attvalue for="4" value="2.9544" />
+          <attvalue for="5" value="2014.0" />
+          <attvalue for="6" value="40.5" />
+          <attvalue for="7" value="1.4772" />
+        </attvalues>
+      </node>
+      <node id="186" label="university of michigan–ann arbor">
+        <attvalues>
+          <attvalue for="0" value="5.0" />
+          <attvalue for="1" value="5.0" />
+          <attvalue for="2" value="1.0" />
+          <attvalue for="3" value="19.0" />
+          <attvalue for="4" value="0.693" />
+          <attvalue for="5" value="2014.0" />
+          <attvalue for="6" value="19.0" />
+          <attvalue for="7" value="0.693" />
+        </attvalues>
+      </node>
+      <node id="187" label="university of minnesota">
+        <attvalues>
+          <attvalue for="0" value="2.0" />
+          <attvalue for="1" value="2.0" />
+          <attvalue for="2" value="1.0" />
+          <attvalue for="3" value="21.0" />
+          <attvalue for="4" value="0.766" />
+          <attvalue for="5" value="2014.0" />
+          <attvalue for="6" value="21.0" />
+          <attvalue for="7" value="0.766" />
+        </attvalues>
+      </node>
+      <node id="188" label="university of nebraska–lincoln">
+        <attvalues>
+          <attvalue for="0" value="5.0" />
+          <attvalue for="1" value="5.0" />
+          <attvalue for="2" value="1.0" />
+          <attvalue for="3" value="44.0" />
+          <attvalue for="4" value="1.6049" />
+          <attvalue for="5" value="2014.0" />
+          <attvalue for="6" value="44.0" />
+          <attvalue for="7" value="1.6049" />
+        </attvalues>
+      </node>
+      <node id="189" label="university of new hampshire">
+        <attvalues>
+          <attvalue for="0" value="2.0" />
+          <attvalue for="1" value="2.0" />
+          <attvalue for="2" value="1.0" />
+          <attvalue for="3" value="16.0" />
+          <attvalue for="4" value="0.5836" />
+          <attvalue for="5" value="2014.0" />
+          <attvalue for="6" value="16.0" />
+          <attvalue for="7" value="0.5836" />
+        </attvalues>
+      </node>
+      <node id="190" label="university of nis">
+        <attvalues>
+          <attvalue for="0" value="5.0" />
+          <attvalue for="1" value="5.0" />
+          <attvalue for="2" value="1.0" />
+          <attvalue for="3" value="7.0" />
+          <attvalue for="4" value="0.2553" />
+          <attvalue for="5" value="2014.0" />
+          <attvalue for="6" value="7.0" />
+          <attvalue for="7" value="0.2553" />
+        </attvalues>
+      </node>
+      <node id="191" label="university of ottawa">
+        <attvalues>
+          <attvalue for="0" value="1.0" />
+          <attvalue for="1" value="1.0" />
+          <attvalue for="2" value="1.0" />
+          <attvalue for="3" value="9.0" />
+          <attvalue for="4" value="0.3283" />
+          <attvalue for="5" value="2014.0" />
+          <attvalue for="6" value="9.0" />
+          <attvalue for="7" value="0.3283" />
+        </attvalues>
+      </node>
+      <node id="192" label="university of oulu">
+        <attvalues>
+          <attvalue for="0" value="6.0" />
+          <attvalue for="1" value="6.0" />
+          <attvalue for="2" value="1.0" />
+          <attvalue for="3" value="36.0" />
+          <attvalue for="4" value="1.3131" />
+          <attvalue for="5" value="2014.0" />
+          <attvalue for="6" value="36.0" />
+          <attvalue for="7" value="1.3131" />
+        </attvalues>
+      </node>
+      <node id="193" label="university of pennsylvania">
+        <attvalues>
+          <attvalue for="0" value="10.0" />
+          <attvalue for="1" value="10.0" />
+          <attvalue for="2" value="1.0" />
+          <attvalue for="3" value="21.0" />
+          <attvalue for="4" value="0.766" />
+          <attvalue for="5" value="2014.0" />
+          <attvalue for="6" value="21.0" />
+          <attvalue for="7" value="0.766" />
+        </attvalues>
+      </node>
+      <node id="194" label="university of potsdam">
+        <attvalues>
+          <attvalue for="0" value="3.0" />
+          <attvalue for="1" value="3.0" />
+          <attvalue for="2" value="1.0" />
+          <attvalue for="3" value="20.0" />
+          <attvalue for="4" value="0.7295" />
+          <attvalue for="5" value="2014.0" />
+          <attvalue for="6" value="20.0" />
+          <attvalue for="7" value="0.7295" />
+        </attvalues>
+      </node>
+      <node id="195" label="university of technology malaysia">
+        <attvalues>
+          <attvalue for="0" value="2.0" />
+          <attvalue for="1" value="2.0" />
+          <attvalue for="2" value="1.0" />
+          <attvalue for="3" value="7.0" />
+          <attvalue for="4" value="0.2553" />
+          <attvalue for="5" value="2014.0" />
+          <attvalue for="6" value="7.0" />
+          <attvalue for="7" value="0.2553" />
+        </attvalues>
+      </node>
+      <node id="196" label="university of the basque country">
+        <attvalues>
+          <attvalue for="0" value="1.0" />
+          <attvalue for="1" value="1.0" />
+          <attvalue for="2" value="1.0" />
+          <attvalue for="3" value="7.0" />
+          <attvalue for="4" value="0.2553" />
+          <attvalue for="5" value="2014.0" />
+          <attvalue for="6" value="7.0" />
+          <attvalue for="7" value="0.2553" />
+        </attvalues>
+      </node>
+      <node id="197" label="university of tübingen">
+        <attvalues>
+          <attvalue for="0" value="2.0" />
+          <attvalue for="1" value="2.0" />
+          <attvalue for="2" value="1.0" />
+          <attvalue for="3" value="19.0" />
+          <attvalue for="4" value="0.693" />
+          <attvalue for="5" value="2014.0" />
+          <attvalue for="6" value="19.0" />
+          <attvalue for="7" value="0.693" />
+        </attvalues>
+      </node>
+      <node id="198" label="university of évora">
+        <attvalues>
+          <attvalue for="0" value="3.0" />
+          <attvalue for="1" value="3.0" />
+          <attvalue for="2" value="1.0" />
+          <attvalue for="3" value="2.0" />
+          <attvalue for="4" value="0.0729" />
+          <attvalue for="5" value="2014.0" />
+          <attvalue for="6" value="2.0" />
+          <attvalue for="7" value="0.0729" />
+        </attvalues>
+      </node>
+      <node id="199" label="universität innsbruck">
+        <attvalues>
+          <attvalue for="0" value="7.0" />
+          <attvalue for="1" value="7.0" />
+          <attvalue for="2" value="1.0" />
+          <attvalue for="3" value="43.0" />
+          <attvalue for="4" value="1.5684" />
+          <attvalue for="5" value="2014.0" />
+          <attvalue for="6" value="43.0" />
+          <attvalue for="7" value="1.5684" />
+        </attvalues>
+      </node>
+      <node id="200" label="université de montpellier">
+        <attvalues>
+          <attvalue for="0" value="3.0" />
+          <attvalue for="1" value="3.0" />
+          <attvalue for="2" value="1.0" />
+          <attvalue for="3" value="55.0" />
+          <attvalue for="4" value="2.0061" />
+          <attvalue for="5" value="2014.0" />
+          <attvalue for="6" value="55.0" />
+          <attvalue for="7" value="2.0061" />
+        </attvalues>
+      </node>
+      <node id="201" label="université de rennes">
+        <attvalues>
+          <attvalue for="0" value="3.0" />
+          <attvalue for="1" value="8.0" />
+          <attvalue for="2" value="3.0" />
+          <attvalue for="3" value="23.0" />
+          <attvalue for="4" value="0.8389" />
+          <attvalue for="5" value="2014.0" />
+          <attvalue for="6" value="7.6667" />
+          <attvalue for="7" value="0.2796" />
+        </attvalues>
+      </node>
+      <node id="202" label="université de tours">
+        <attvalues>
+          <attvalue for="0" value="5.0" />
+          <attvalue for="1" value="10.0" />
+          <attvalue for="2" value="3.0" />
+          <attvalue for="3" value="26.0" />
+          <attvalue for="4" value="0.9483" />
+          <attvalue for="5" value="2014.0" />
+          <attvalue for="6" value="8.6667" />
+          <attvalue for="7" value="0.3161" />
+        </attvalues>
+      </node>
+      <node id="203" label="université laval">
+        <attvalues>
+          <attvalue for="0" value="1.0" />
+          <attvalue for="1" value="2.0" />
+          <attvalue for="2" value="2.0" />
+          <attvalue for="3" value="7.0" />
+          <attvalue for="4" value="0.2553" />
+          <attvalue for="5" value="2014.0" />
+          <attvalue for="6" value="3.5" />
+          <attvalue for="7" value="0.1277" />
+        </attvalues>
+      </node>
+      <node id="204" label="université paris cité">
+        <attvalues>
+          <attvalue for="0" value="10.0" />
+          <attvalue for="1" value="10.0" />
+          <attvalue for="2" value="1.0" />
+          <attvalue for="3" value="21.0" />
+          <attvalue for="4" value="0.766" />
+          <attvalue for="5" value="2014.0" />
+          <attvalue for="6" value="21.0" />
+          <attvalue for="7" value="0.766" />
+        </attvalues>
+      </node>
+      <node id="205" label="valencia catholic university saint vincent martyr">
+        <attvalues>
+          <attvalue for="0" value="3.0" />
+          <attvalue for="1" value="3.0" />
+          <attvalue for="2" value="1.0" />
+          <attvalue for="3" value="9.0" />
+          <attvalue for="4" value="0.3283" />
+          <attvalue for="5" value="2014.0" />
+          <attvalue for="6" value="9.0" />
+          <attvalue for="7" value="0.3283" />
+        </attvalues>
+      </node>
+      <node id="206" label="valparaiso university">
+        <attvalues>
+          <attvalue for="0" value="2.0" />
+          <attvalue for="1" value="2.0" />
+          <attvalue for="2" value="1.0" />
+          <attvalue for="3" value="62.0" />
+          <attvalue for="4" value="2.2614" />
+          <attvalue for="5" value="2014.0" />
+          <attvalue for="6" value="62.0" />
+          <attvalue for="7" value="2.2614" />
+        </attvalues>
+      </node>
+      <node id="207" label="virginia tech">
+        <attvalues>
+          <attvalue for="0" value="6.0" />
+          <attvalue for="1" value="6.0" />
+          <attvalue for="2" value="2.0" />
+          <attvalue for="3" value="41.0" />
+          <attvalue for="4" value="1.4954" />
+          <attvalue for="5" value="2014.0" />
+          <attvalue for="6" value="20.5" />
+          <attvalue for="7" value="0.7477" />
+        </attvalues>
+      </node>
+      <node id="208" label="vrije universiteit amsterdam">
+        <attvalues>
+          <attvalue for="0" value="7.0" />
+          <attvalue for="1" value="7.0" />
+          <attvalue for="2" value="1.0" />
+          <attvalue for="3" value="43.0" />
+          <attvalue for="4" value="1.5684" />
+          <attvalue for="5" value="2014.0" />
+          <attvalue for="6" value="43.0" />
+          <attvalue for="7" value="1.5684" />
+        </attvalues>
+      </node>
+      <node id="209" label="waters (united states)">
+        <attvalues>
+          <attvalue for="0" value="2.0" />
+          <attvalue for="1" value="2.0" />
+          <attvalue for="2" value="1.0" />
+          <attvalue for="3" value="19.0" />
+          <attvalue for="4" value="0.693" />
+          <attvalue for="5" value="2014.0" />
+          <attvalue for="6" value="19.0" />
+          <attvalue for="7" value="0.693" />
+        </attvalues>
+      </node>
+      <node id="210" label="wolaita sodo university">
+        <attvalues>
+          <attvalue for="0" value="3.0" />
+          <attvalue for="1" value="3.0" />
+          <attvalue for="2" value="1.0" />
+          <attvalue for="3" value="84.0" />
+          <attvalue for="4" value="3.0638" />
+          <attvalue for="5" value="2014.0" />
+          <attvalue for="6" value="84.0" />
+          <attvalue for="7" value="3.0638" />
+        </attvalues>
+      </node>
+      <node id="211" label="york university">
+        <attvalues>
+          <attvalue for="0" value="5.0" />
+          <attvalue for="1" value="5.0" />
+          <attvalue for="2" value="1.0" />
+          <attvalue for="3" value="19.0" />
+          <attvalue for="4" value="0.693" />
+          <attvalue for="5" value="2014.0" />
+          <attvalue for="6" value="19.0" />
+          <attvalue for="7" value="0.693" />
+        </attvalues>
+      </node>
+      <node id="212" label="zabol university">
+        <attvalues>
+          <attvalue for="0" value="5.0" />
+          <attvalue for="1" value="5.0" />
+          <attvalue for="2" value="1.0" />
+          <attvalue for="3" value="7.0" />
+          <attvalue for="4" value="0.2553" />
+          <attvalue for="5" value="2014.0" />
+          <attvalue for="6" value="7.0" />
+          <attvalue for="7" value="0.2553" />
+        </attvalues>
+      </node>
+      <node id="213" label="école normale supérieure paris-saclay">
+        <attvalues>
+          <attvalue for="0" value="3.0" />
+          <attvalue for="1" value="3.0" />
+          <attvalue for="2" value="1.0" />
+          <attvalue for="3" value="16.0" />
+          <attvalue for="4" value="0.5836" />
+          <attvalue for="5" value="2014.0" />
+          <attvalue for="6" value="16.0" />
+          <attvalue for="7" value="0.5836" />
+        </attvalues>
+      </node>
+    </nodes>
+    <edges>
+      <edge source="1" target="138" id="0" weight="1.0" />
+      <edge source="1" target="147" id="1" weight="1.0" />
+      <edge source="2" target="138" id="2" weight="1.0" />
+      <edge source="2" target="169" id="3" weight="1.0" />
+      <edge source="3" target="82" id="4" weight="1.0" />
+      <edge source="3" target="91" id="5" weight="1.0" />
+      <edge source="3" target="92" id="6" weight="1.0" />
+      <edge source="3" target="93" id="7" weight="1.0" />
+      <edge source="3" target="138" id="8" weight="1.0" />
+      <edge source="4" target="32" id="9" weight="1.0" />
+      <edge source="4" target="62" id="10" weight="1.0" />
+      <edge source="4" target="63" id="11" weight="1.0" />
+      <edge source="4" target="75" id="12" weight="1.0" />
+      <edge source="4" target="138" id="13" weight="1.0" />
+      <edge source="4" target="164" id="14" weight="1.0" />
+      <edge source="5" target="6" id="15" weight="1.0" />
+      <edge source="5" target="36" id="16" weight="1.0" />
+      <edge source="5" target="54" id="17" weight="1.0" />
+      <edge source="5" target="126" id="18" weight="1.0" />
+      <edge source="5" target="162" id="19" weight="1.0" />
+      <edge source="5" target="168" id="20" weight="1.0" />
+      <edge source="6" target="36" id="21" weight="1.0" />
+      <edge source="6" target="54" id="22" weight="1.0" />
+      <edge source="6" target="126" id="23" weight="1.0" />
+      <edge source="6" target="162" id="24" weight="1.0" />
+      <edge source="6" target="168" id="25" weight="1.0" />
+      <edge source="7" target="35" id="26" weight="1.0" />
+      <edge source="7" target="138" id="27" weight="1.0" />
+      <edge source="7" target="175" id="28" weight="1.0" />
+      <edge source="7" target="185" id="29" weight="1.0" />
+      <edge source="8" target="17" id="30" weight="1.0" />
+      <edge source="8" target="31" id="31" weight="1.0" />
+      <edge source="8" target="45" id="32" weight="1.0" />
+      <edge source="8" target="69" id="33" weight="1.0" />
+      <edge source="8" target="77" id="34" weight="1.0" />
+      <edge source="8" target="106" id="35" weight="1.0" />
+      <edge source="8" target="138" id="36" weight="1.0" />
+      <edge source="8" target="180" id="37" weight="1.0" />
+      <edge source="8" target="193" id="38" weight="1.0" />
+      <edge source="8" target="204" id="39" weight="1.0" />
+      <edge source="9" target="28" id="40" weight="1.0" />
+      <edge source="9" target="138" id="41" weight="1.0" />
+      <edge source="9" target="167" id="42" weight="1.0" />
+      <edge source="9" target="190" id="43" weight="1.0" />
+      <edge source="9" target="212" id="44" weight="1.0" />
+      <edge source="10" target="138" id="45" weight="1.0" />
+      <edge source="11" target="126" id="46" weight="1.0" />
+      <edge source="11" target="138" id="47" weight="1.0" />
+      <edge source="12" target="30" id="48" weight="1.0" />
+      <edge source="12" target="97" id="49" weight="1.0" />
+      <edge source="12" target="121" id="50" weight="1.0" />
+      <edge source="12" target="132" id="51" weight="1.0" />
+      <edge source="12" target="138" id="52" weight="1.0" />
+      <edge source="13" target="65" id="53" weight="1.0" />
+      <edge source="13" target="70" id="54" weight="1.0" />
+      <edge source="13" target="138" id="55" weight="1.0" />
+      <edge source="13" target="160" id="56" weight="1.0" />
+      <edge source="13" target="181" id="57" weight="1.0" />
+      <edge source="13" target="192" id="58" weight="1.0" />
+      <edge source="14" target="138" id="59" weight="2.0" />
+      <edge source="16" target="163" id="60" weight="1.0" />
+      <edge source="16" target="189" id="61" weight="1.0" />
+      <edge source="17" target="31" id="62" weight="1.0" />
+      <edge source="17" target="45" id="63" weight="1.0" />
+      <edge source="17" target="69" id="64" weight="1.0" />
+      <edge source="17" target="77" id="65" weight="1.0" />
+      <edge source="17" target="106" id="66" weight="1.0" />
+      <edge source="17" target="138" id="67" weight="1.0" />
+      <edge source="17" target="180" id="68" weight="1.0" />
+      <edge source="17" target="193" id="69" weight="1.0" />
+      <edge source="17" target="204" id="70" weight="1.0" />
+      <edge source="18" target="106" id="71" weight="1.0" />
+      <edge source="18" target="138" id="72" weight="1.0" />
+      <edge source="18" target="213" id="73" weight="1.0" />
+      <edge source="19" target="24" id="74" weight="1.0" />
+      <edge source="19" target="27" id="75" weight="1.0" />
+      <edge source="19" target="97" id="76" weight="1.0" />
+      <edge source="19" target="99" id="77" weight="1.0" />
+      <edge source="19" target="100" id="78" weight="1.0" />
+      <edge source="19" target="121" id="79" weight="1.0" />
+      <edge source="19" target="129" id="80" weight="1.0" />
+      <edge source="19" target="140" id="81" weight="1.0" />
+      <edge source="19" target="142" id="82" weight="1.0" />
+      <edge source="20" target="207" id="83" weight="1.0" />
+      <edge source="21" target="51" id="84" weight="1.0" />
+      <edge source="21" target="59" id="85" weight="1.0" />
+      <edge source="21" target="123" id="86" weight="1.0" />
+      <edge source="21" target="156" id="87" weight="1.0" />
+      <edge source="21" target="179" id="88" weight="1.0" />
+      <edge source="22" target="37" id="89" weight="1.0" />
+      <edge source="22" target="89" id="90" weight="1.0" />
+      <edge source="22" target="90" id="91" weight="1.0" />
+      <edge source="22" target="110" id="92" weight="1.0" />
+      <edge source="22" target="158" id="93" weight="1.0" />
+      <edge source="22" target="199" id="94" weight="1.0" />
+      <edge source="22" target="208" id="95" weight="1.0" />
+      <edge source="23" target="126" id="96" weight="1.0" />
+      <edge source="24" target="27" id="97" weight="1.0" />
+      <edge source="24" target="97" id="98" weight="1.0" />
+      <edge source="24" target="99" id="99" weight="1.0" />
+      <edge source="24" target="100" id="100" weight="1.0" />
+      <edge source="24" target="121" id="101" weight="1.0" />
+      <edge source="24" target="129" id="102" weight="1.0" />
+      <edge source="24" target="140" id="103" weight="1.0" />
+      <edge source="24" target="142" id="104" weight="1.0" />
+      <edge source="25" target="47" id="105" weight="2.0" />
+      <edge source="25" target="126" id="106" weight="2.0" />
+      <edge source="25" target="202" id="107" weight="2.0" />
+      <edge source="26" target="94" id="108" weight="1.0" />
+      <edge source="26" target="126" id="109" weight="1.0" />
+      <edge source="26" target="129" id="110" weight="1.0" />
+      <edge source="26" target="138" id="111" weight="1.0" />
+      <edge source="27" target="55" id="112" weight="1.0" />
+      <edge source="27" target="58" id="113" weight="1.0" />
+      <edge source="27" target="84" id="114" weight="1.0" />
+      <edge source="27" target="97" id="115" weight="1.0" />
+      <edge source="27" target="99" id="116" weight="1.0" />
+      <edge source="27" target="100" id="117" weight="1.0" />
+      <edge source="27" target="121" id="118" weight="1.0" />
+      <edge source="27" target="129" id="119" weight="1.0" />
+      <edge source="27" target="138" id="120" weight="2.0" />
+      <edge source="27" target="140" id="121" weight="1.0" />
+      <edge source="27" target="141" id="122" weight="1.0" />
+      <edge source="27" target="142" id="123" weight="1.0" />
+      <edge source="28" target="138" id="124" weight="1.0" />
+      <edge source="28" target="167" id="125" weight="1.0" />
+      <edge source="28" target="190" id="126" weight="1.0" />
+      <edge source="28" target="212" id="127" weight="1.0" />
+      <edge source="29" target="138" id="128" weight="1.0" />
+      <edge source="29" target="170" id="129" weight="1.0" />
+      <edge source="29" target="186" id="130" weight="1.0" />
+      <edge source="29" target="207" id="131" weight="1.0" />
+      <edge source="29" target="211" id="132" weight="1.0" />
+      <edge source="30" target="97" id="133" weight="1.0" />
+      <edge source="30" target="121" id="134" weight="1.0" />
+      <edge source="30" target="132" id="135" weight="1.0" />
+      <edge source="30" target="138" id="136" weight="1.0" />
+      <edge source="31" target="45" id="137" weight="1.0" />
+      <edge source="31" target="69" id="138" weight="1.0" />
+      <edge source="31" target="77" id="139" weight="1.0" />
+      <edge source="31" target="106" id="140" weight="1.0" />
+      <edge source="31" target="138" id="141" weight="1.0" />
+      <edge source="31" target="180" id="142" weight="1.0" />
+      <edge source="31" target="193" id="143" weight="1.0" />
+      <edge source="31" target="204" id="144" weight="1.0" />
+      <edge source="32" target="62" id="145" weight="1.0" />
+      <edge source="32" target="63" id="146" weight="1.0" />
+      <edge source="32" target="75" id="147" weight="1.0" />
+      <edge source="32" target="138" id="148" weight="1.0" />
+      <edge source="32" target="164" id="149" weight="1.0" />
+      <edge source="33" target="108" id="150" weight="1.0" />
+      <edge source="33" target="138" id="151" weight="1.0" />
+      <edge source="34" target="44" id="152" weight="1.0" />
+      <edge source="34" target="120" id="153" weight="1.0" />
+      <edge source="34" target="126" id="154" weight="1.0" />
+      <edge source="35" target="138" id="155" weight="1.0" />
+      <edge source="35" target="175" id="156" weight="1.0" />
+      <edge source="35" target="185" id="157" weight="1.0" />
+      <edge source="36" target="52" id="158" weight="1.0" />
+      <edge source="36" target="54" id="159" weight="1.0" />
+      <edge source="36" target="102" id="160" weight="1.0" />
+      <edge source="36" target="126" id="161" weight="2.0" />
+      <edge source="36" target="162" id="162" weight="2.0" />
+      <edge source="36" target="168" id="163" weight="1.0" />
+      <edge source="37" target="89" id="164" weight="1.0" />
+      <edge source="37" target="90" id="165" weight="1.0" />
+      <edge source="37" target="110" id="166" weight="1.0" />
+      <edge source="37" target="158" id="167" weight="1.0" />
+      <edge source="37" target="199" id="168" weight="1.0" />
+      <edge source="37" target="208" id="169" weight="1.0" />
+      <edge source="38" target="39" id="170" weight="1.0" />
+      <edge source="38" target="60" id="171" weight="1.0" />
+      <edge source="38" target="103" id="172" weight="1.0" />
+      <edge source="38" target="138" id="173" weight="1.0" />
+      <edge source="39" target="60" id="174" weight="1.0" />
+      <edge source="39" target="103" id="175" weight="1.0" />
+      <edge source="39" target="138" id="176" weight="1.0" />
+      <edge source="40" target="85" id="177" weight="1.0" />
+      <edge source="40" target="138" id="178" weight="1.0" />
+      <edge source="40" target="150" id="179" weight="1.0" />
+      <edge source="40" target="154" id="180" weight="1.0" />
+      <edge source="41" target="67" id="181" weight="1.0" />
+      <edge source="41" target="107" id="182" weight="1.0" />
+      <edge source="41" target="138" id="183" weight="1.0" />
+      <edge source="42" target="43" id="184" weight="1.0" />
+      <edge source="42" target="123" id="185" weight="1.0" />
+      <edge source="42" target="126" id="186" weight="1.0" />
+      <edge source="43" target="123" id="187" weight="1.0" />
+      <edge source="43" target="126" id="188" weight="1.0" />
+      <edge source="44" target="120" id="189" weight="1.0" />
+      <edge source="44" target="126" id="190" weight="1.0" />
+      <edge source="45" target="69" id="191" weight="1.0" />
+      <edge source="45" target="77" id="192" weight="1.0" />
+      <edge source="45" target="106" id="193" weight="1.0" />
+      <edge source="45" target="138" id="194" weight="1.0" />
+      <edge source="45" target="180" id="195" weight="1.0" />
+      <edge source="45" target="193" id="196" weight="1.0" />
+      <edge source="45" target="204" id="197" weight="1.0" />
+      <edge source="46" target="47" id="198" weight="1.0" />
+      <edge source="46" target="48" id="199" weight="1.0" />
+      <edge source="46" target="126" id="200" weight="1.0" />
+      <edge source="46" target="202" id="201" weight="1.0" />
+      <edge source="47" target="48" id="202" weight="1.0" />
+      <edge source="47" target="126" id="203" weight="3.0" />
+      <edge source="47" target="202" id="204" weight="3.0" />
+      <edge source="48" target="126" id="205" weight="1.0" />
+      <edge source="48" target="202" id="206" weight="1.0" />
+      <edge source="49" target="126" id="207" weight="2.0" />
+      <edge source="49" target="129" id="208" weight="2.0" />
+      <edge source="49" target="201" id="209" weight="2.0" />
+      <edge source="50" target="122" id="210" weight="1.0" />
+      <edge source="50" target="136" id="211" weight="1.0" />
+      <edge source="50" target="200" id="212" weight="1.0" />
+      <edge source="51" target="59" id="213" weight="1.0" />
+      <edge source="51" target="123" id="214" weight="1.0" />
+      <edge source="51" target="156" id="215" weight="1.0" />
+      <edge source="51" target="179" id="216" weight="1.0" />
+      <edge source="52" target="102" id="217" weight="1.0" />
+      <edge source="52" target="126" id="218" weight="1.0" />
+      <edge source="52" target="162" id="219" weight="1.0" />
+      <edge source="53" target="74" id="220" weight="1.0" />
+      <edge source="53" target="138" id="221" weight="1.0" />
+      <edge source="54" target="126" id="222" weight="1.0" />
+      <edge source="54" target="162" id="223" weight="1.0" />
+      <edge source="54" target="168" id="224" weight="1.0" />
+      <edge source="55" target="138" id="225" weight="1.0" />
+      <edge source="55" target="141" id="226" weight="1.0" />
+      <edge source="56" target="138" id="227" weight="1.0" />
+      <edge source="56" target="156" id="228" weight="1.0" />
+      <edge source="57" target="64" id="229" weight="1.0" />
+      <edge source="57" target="132" id="230" weight="2.0" />
+      <edge source="57" target="146" id="231" weight="2.0" />
+      <edge source="58" target="84" id="232" weight="1.0" />
+      <edge source="58" target="138" id="233" weight="1.0" />
+      <edge source="59" target="123" id="234" weight="1.0" />
+      <edge source="59" target="156" id="235" weight="1.0" />
+      <edge source="59" target="179" id="236" weight="1.0" />
+      <edge source="60" target="103" id="237" weight="1.0" />
+      <edge source="60" target="138" id="238" weight="1.0" />
+      <edge source="61" target="138" id="239" weight="1.0" />
+      <edge source="61" target="176" id="240" weight="1.0" />
+      <edge source="61" target="194" id="241" weight="1.0" />
+      <edge source="62" target="63" id="242" weight="1.0" />
+      <edge source="62" target="75" id="243" weight="1.0" />
+      <edge source="62" target="138" id="244" weight="1.0" />
+      <edge source="62" target="164" id="245" weight="1.0" />
+      <edge source="63" target="75" id="246" weight="1.0" />
+      <edge source="63" target="138" id="247" weight="1.0" />
+      <edge source="63" target="164" id="248" weight="1.0" />
+      <edge source="64" target="132" id="249" weight="1.0" />
+      <edge source="64" target="146" id="250" weight="1.0" />
+      <edge source="65" target="70" id="251" weight="1.0" />
+      <edge source="65" target="138" id="252" weight="1.0" />
+      <edge source="65" target="160" id="253" weight="1.0" />
+      <edge source="65" target="181" id="254" weight="1.0" />
+      <edge source="65" target="192" id="255" weight="1.0" />
+      <edge source="66" target="86" id="256" weight="1.0" />
+      <edge source="66" target="138" id="257" weight="1.0" />
+      <edge source="66" target="210" id="258" weight="1.0" />
+      <edge source="67" target="107" id="259" weight="1.0" />
+      <edge source="67" target="138" id="260" weight="1.0" />
+      <edge source="68" target="76" id="261" weight="1.0" />
+      <edge source="69" target="77" id="262" weight="1.0" />
+      <edge source="69" target="106" id="263" weight="1.0" />
+      <edge source="69" target="138" id="264" weight="1.0" />
+      <edge source="69" target="180" id="265" weight="1.0" />
+      <edge source="69" target="193" id="266" weight="1.0" />
+      <edge source="69" target="204" id="267" weight="1.0" />
+      <edge source="70" target="138" id="268" weight="1.0" />
+      <edge source="70" target="160" id="269" weight="1.0" />
+      <edge source="70" target="181" id="270" weight="1.0" />
+      <edge source="70" target="192" id="271" weight="1.0" />
+      <edge source="71" target="168" id="272" weight="1.0" />
+      <edge source="71" target="197" id="273" weight="1.0" />
+      <edge source="72" target="83" id="274" weight="1.0" />
+      <edge source="72" target="127" id="275" weight="1.0" />
+      <edge source="72" target="129" id="276" weight="1.0" />
+      <edge source="72" target="138" id="277" weight="1.0" />
+      <edge source="73" target="126" id="278" weight="1.0" />
+      <edge source="73" target="129" id="279" weight="1.0" />
+      <edge source="74" target="138" id="280" weight="1.0" />
+      <edge source="75" target="138" id="281" weight="3.0" />
+      <edge source="75" target="164" id="282" weight="1.0" />
+      <edge source="77" target="106" id="283" weight="1.0" />
+      <edge source="77" target="138" id="284" weight="1.0" />
+      <edge source="77" target="180" id="285" weight="1.0" />
+      <edge source="77" target="193" id="286" weight="1.0" />
+      <edge source="77" target="204" id="287" weight="1.0" />
+      <edge source="78" target="117" id="288" weight="1.0" />
+      <edge source="78" target="126" id="289" weight="3.0" />
+      <edge source="78" target="149" id="290" weight="1.0" />
+      <edge source="78" target="209" id="291" weight="1.0" />
+      <edge source="79" target="138" id="292" weight="1.0" />
+      <edge source="80" target="138" id="293" weight="1.0" />
+      <edge source="80" target="157" id="294" weight="1.0" />
+      <edge source="81" target="126" id="295" weight="1.0" />
+      <edge source="81" target="138" id="296" weight="1.0" />
+      <edge source="81" target="146" id="297" weight="1.0" />
+      <edge source="82" target="91" id="298" weight="1.0" />
+      <edge source="82" target="92" id="299" weight="1.0" />
+      <edge source="82" target="93" id="300" weight="1.0" />
+      <edge source="82" target="138" id="301" weight="1.0" />
+      <edge source="83" target="127" id="302" weight="1.0" />
+      <edge source="83" target="129" id="303" weight="1.0" />
+      <edge source="83" target="138" id="304" weight="1.0" />
+      <edge source="84" target="138" id="305" weight="1.0" />
+      <edge source="85" target="138" id="306" weight="1.0" />
+      <edge source="85" target="150" id="307" weight="1.0" />
+      <edge source="85" target="154" id="308" weight="1.0" />
+      <edge source="86" target="138" id="309" weight="1.0" />
+      <edge source="86" target="210" id="310" weight="1.0" />
+      <edge source="87" target="138" id="311" weight="1.0" />
+      <edge source="87" target="161" id="312" weight="1.0" />
+      <edge source="88" target="138" id="313" weight="1.0" />
+      <edge source="88" target="148" id="314" weight="1.0" />
+      <edge source="89" target="90" id="315" weight="1.0" />
+      <edge source="89" target="110" id="316" weight="1.0" />
+      <edge source="89" target="158" id="317" weight="1.0" />
+      <edge source="89" target="199" id="318" weight="1.0" />
+      <edge source="89" target="208" id="319" weight="1.0" />
+      <edge source="90" target="110" id="320" weight="1.0" />
+      <edge source="90" target="158" id="321" weight="1.0" />
+      <edge source="90" target="199" id="322" weight="1.0" />
+      <edge source="90" target="208" id="323" weight="1.0" />
+      <edge source="91" target="92" id="324" weight="1.0" />
+      <edge source="91" target="93" id="325" weight="1.0" />
+      <edge source="91" target="95" id="326" weight="1.0" />
+      <edge source="91" target="119" id="327" weight="1.0" />
+      <edge source="91" target="138" id="328" weight="2.0" />
+      <edge source="92" target="93" id="329" weight="1.0" />
+      <edge source="92" target="138" id="330" weight="1.0" />
+      <edge source="93" target="138" id="331" weight="2.0" />
+      <edge source="94" target="126" id="332" weight="1.0" />
+      <edge source="94" target="129" id="333" weight="1.0" />
+      <edge source="94" target="138" id="334" weight="1.0" />
+      <edge source="95" target="119" id="335" weight="1.0" />
+      <edge source="95" target="138" id="336" weight="1.0" />
+      <edge source="96" target="126" id="337" weight="1.0" />
+      <edge source="97" target="99" id="338" weight="1.0" />
+      <edge source="97" target="100" id="339" weight="1.0" />
+      <edge source="97" target="121" id="340" weight="3.0" />
+      <edge source="97" target="129" id="341" weight="2.0" />
+      <edge source="97" target="132" id="342" weight="1.0" />
+      <edge source="97" target="133" id="343" weight="1.0" />
+      <edge source="97" target="138" id="344" weight="2.0" />
+      <edge source="97" target="140" id="345" weight="1.0" />
+      <edge source="97" target="142" id="346" weight="1.0" />
+      <edge source="97" target="165" id="347" weight="1.0" />
+      <edge source="98" target="123" id="348" weight="1.0" />
+      <edge source="98" target="126" id="349" weight="1.0" />
+      <edge source="98" target="150" id="350" weight="1.0" />
+      <edge source="99" target="100" id="351" weight="1.0" />
+      <edge source="99" target="121" id="352" weight="1.0" />
+      <edge source="99" target="129" id="353" weight="1.0" />
+      <edge source="99" target="140" id="354" weight="1.0" />
+      <edge source="99" target="142" id="355" weight="1.0" />
+      <edge source="100" target="121" id="356" weight="1.0" />
+      <edge source="100" target="129" id="357" weight="1.0" />
+      <edge source="100" target="140" id="358" weight="1.0" />
+      <edge source="100" target="142" id="359" weight="1.0" />
+      <edge source="101" target="102" id="360" weight="1.0" />
+      <edge source="101" target="126" id="361" weight="1.0" />
+      <edge source="101" target="162" id="362" weight="1.0" />
+      <edge source="102" target="126" id="363" weight="2.0" />
+      <edge source="102" target="162" id="364" weight="2.0" />
+      <edge source="103" target="138" id="365" weight="1.0" />
+      <edge source="104" target="136" id="366" weight="1.0" />
+      <edge source="104" target="138" id="367" weight="1.0" />
+      <edge source="104" target="145" id="368" weight="1.0" />
+      <edge source="105" target="126" id="369" weight="1.0" />
+      <edge source="106" target="138" id="370" weight="2.0" />
+      <edge source="106" target="180" id="371" weight="1.0" />
+      <edge source="106" target="193" id="372" weight="1.0" />
+      <edge source="106" target="204" id="373" weight="1.0" />
+      <edge source="106" target="213" id="374" weight="1.0" />
+      <edge source="107" target="138" id="375" weight="1.0" />
+      <edge source="108" target="138" id="376" weight="1.0" />
+      <edge source="109" target="138" id="377" weight="1.0" />
+      <edge source="109" target="151" id="378" weight="1.0" />
+      <edge source="109" target="152" id="379" weight="1.0" />
+      <edge source="110" target="158" id="380" weight="1.0" />
+      <edge source="110" target="199" id="381" weight="1.0" />
+      <edge source="110" target="208" id="382" weight="1.0" />
+      <edge source="111" target="138" id="383" weight="1.0" />
+      <edge source="111" target="147" id="384" weight="1.0" />
+      <edge source="112" target="138" id="385" weight="1.0" />
+      <edge source="112" target="195" id="386" weight="1.0" />
+      <edge source="113" target="138" id="387" weight="1.0" />
+      <edge source="114" target="138" id="388" weight="1.0" />
+      <edge source="115" target="138" id="389" weight="3.0" />
+      <edge source="115" target="147" id="390" weight="1.0" />
+      <edge source="115" target="206" id="391" weight="1.0" />
+      <edge source="116" target="138" id="392" weight="2.0" />
+      <edge source="117" target="126" id="393" weight="1.0" />
+      <edge source="117" target="149" id="394" weight="1.0" />
+      <edge source="118" target="138" id="395" weight="1.0" />
+      <edge source="118" target="182" id="396" weight="1.0" />
+      <edge source="119" target="138" id="397" weight="1.0" />
+      <edge source="120" target="126" id="398" weight="1.0" />
+      <edge source="121" target="129" id="399" weight="2.0" />
+      <edge source="121" target="132" id="400" weight="1.0" />
+      <edge source="121" target="133" id="401" weight="1.0" />
+      <edge source="121" target="138" id="402" weight="2.0" />
+      <edge source="121" target="140" id="403" weight="1.0" />
+      <edge source="121" target="142" id="404" weight="1.0" />
+      <edge source="121" target="165" id="405" weight="1.0" />
+      <edge source="122" target="136" id="406" weight="1.0" />
+      <edge source="122" target="200" id="407" weight="1.0" />
+      <edge source="123" target="126" id="408" weight="2.0" />
+      <edge source="123" target="131" id="409" weight="5.0" />
+      <edge source="123" target="135" id="410" weight="3.0" />
+      <edge source="123" target="144" id="411" weight="1.0" />
+      <edge source="123" target="150" id="412" weight="1.0" />
+      <edge source="123" target="156" id="413" weight="1.0" />
+      <edge source="123" target="166" id="414" weight="1.0" />
+      <edge source="123" target="172" id="415" weight="2.0" />
+      <edge source="123" target="179" id="416" weight="1.0" />
+      <edge source="123" target="198" id="417" weight="1.0" />
+      <edge source="124" target="138" id="418" weight="1.0" />
+      <edge source="125" target="138" id="419" weight="1.0" />
+      <edge source="126" target="128" id="420" weight="1.0" />
+      <edge source="126" target="129" id="421" weight="6.0" />
+      <edge source="126" target="130" id="422" weight="1.0" />
+      <edge source="126" target="138" id="423" weight="5.0" />
+      <edge source="126" target="143" id="424" weight="1.0" />
+      <edge source="126" target="146" id="425" weight="1.0" />
+      <edge source="126" target="149" id="426" weight="1.0" />
+      <edge source="126" target="150" id="427" weight="2.0" />
+      <edge source="126" target="162" id="428" weight="4.0" />
+      <edge source="126" target="168" id="429" weight="1.0" />
+      <edge source="126" target="170" id="430" weight="1.0" />
+      <edge source="126" target="175" id="431" weight="1.0" />
+      <edge source="126" target="188" id="432" weight="1.0" />
+      <edge source="126" target="201" id="433" weight="3.0" />
+      <edge source="126" target="202" id="434" weight="3.0" />
+      <edge source="126" target="205" id="435" weight="1.0" />
+      <edge source="126" target="209" id="436" weight="1.0" />
+      <edge source="127" target="129" id="437" weight="1.0" />
+      <edge source="127" target="138" id="438" weight="1.0" />
+      <edge source="129" target="130" id="439" weight="1.0" />
+      <edge source="129" target="133" id="440" weight="2.0" />
+      <edge source="129" target="138" id="441" weight="8.0" />
+      <edge source="129" target="140" id="442" weight="1.0" />
+      <edge source="129" target="142" id="443" weight="1.0" />
+      <edge source="129" target="165" id="444" weight="1.0" />
+      <edge source="129" target="170" id="445" weight="1.0" />
+      <edge source="129" target="184" id="446" weight="1.0" />
+      <edge source="129" target="188" id="447" weight="1.0" />
+      <edge source="129" target="201" id="448" weight="3.0" />
+      <edge source="130" target="138" id="449" weight="1.0" />
+      <edge source="130" target="170" id="450" weight="1.0" />
+      <edge source="130" target="188" id="451" weight="1.0" />
+      <edge source="131" target="166" id="452" weight="1.0" />
+      <edge source="131" target="172" id="453" weight="1.0" />
+      <edge source="131" target="198" id="454" weight="1.0" />
+      <edge source="132" target="138" id="455" weight="1.0" />
+      <edge source="132" target="146" id="456" weight="2.0" />
+      <edge source="133" target="138" id="457" weight="2.0" />
+      <edge source="133" target="165" id="458" weight="1.0" />
+      <edge source="134" target="147" id="459" weight="1.0" />
+      <edge source="135" target="144" id="460" weight="1.0" />
+      <edge source="136" target="138" id="461" weight="3.0" />
+      <edge source="136" target="139" id="462" weight="1.0" />
+      <edge source="136" target="145" id="463" weight="1.0" />
+      <edge source="136" target="148" id="464" weight="1.0" />
+      <edge source="136" target="200" id="465" weight="1.0" />
+      <edge source="137" target="138" id="466" weight="1.0" />
+      <edge source="137" target="169" id="467" weight="1.0" />
+      <edge source="138" target="139" id="468" weight="1.0" />
+      <edge source="138" target="141" id="469" weight="1.0" />
+      <edge source="138" target="145" id="470" weight="1.0" />
+      <edge source="138" target="146" id="471" weight="1.0" />
+      <edge source="138" target="147" id="472" weight="5.0" />
+      <edge source="138" target="148" id="473" weight="2.0" />
+      <edge source="138" target="150" id="474" weight="2.0" />
+      <edge source="138" target="151" id="475" weight="1.0" />
+      <edge source="138" target="152" id="476" weight="1.0" />
+      <edge source="138" target="153" id="477" weight="1.0" />
+      <edge source="138" target="154" id="478" weight="1.0" />
+      <edge source="138" target="155" id="479" weight="1.0" />
+      <edge source="138" target="156" id="480" weight="2.0" />
+      <edge source="138" target="157" id="481" weight="1.0" />
+      <edge source="138" target="159" id="482" weight="5.0" />
+      <edge source="138" target="160" id="483" weight="1.0" />
+      <edge source="138" target="161" id="484" weight="1.0" />
+      <edge source="138" target="163" id="485" weight="1.0" />
+      <edge source="138" target="164" id="486" weight="1.0" />
+      <edge source="138" target="165" id="487" weight="1.0" />
+      <edge source="138" target="167" id="488" weight="1.0" />
+      <edge source="138" target="169" id="489" weight="5.0" />
+      <edge source="138" target="170" id="490" weight="3.0" />
+      <edge source="138" target="171" id="491" weight="1.0" />
+      <edge source="138" target="173" id="492" weight="1.0" />
+      <edge source="138" target="174" id="493" weight="1.0" />
+      <edge source="138" target="175" id="494" weight="3.0" />
+      <edge source="138" target="176" id="495" weight="1.0" />
+      <edge source="138" target="177" id="496" weight="1.0" />
+      <edge source="138" target="178" id="497" weight="1.0" />
+      <edge source="138" target="179" id="498" weight="1.0" />
+      <edge source="138" target="180" id="499" weight="1.0" />
+      <edge source="138" target="181" id="500" weight="1.0" />
+      <edge source="138" target="182" id="501" weight="1.0" />
+      <edge source="138" target="183" id="502" weight="2.0" />
+      <edge source="138" target="184" id="503" weight="1.0" />
+      <edge source="138" target="185" id="504" weight="2.0" />
+      <edge source="138" target="186" id="505" weight="1.0" />
+      <edge source="138" target="187" id="506" weight="1.0" />
+      <edge source="138" target="188" id="507" weight="1.0" />
+      <edge source="138" target="190" id="508" weight="1.0" />
+      <edge source="138" target="191" id="509" weight="1.0" />
+      <edge source="138" target="192" id="510" weight="1.0" />
+      <edge source="138" target="193" id="511" weight="1.0" />
+      <edge source="138" target="194" id="512" weight="1.0" />
+      <edge source="138" target="195" id="513" weight="1.0" />
+      <edge source="138" target="196" id="514" weight="1.0" />
+      <edge source="138" target="203" id="515" weight="2.0" />
+      <edge source="138" target="204" id="516" weight="1.0" />
+      <edge source="138" target="206" id="517" weight="1.0" />
+      <edge source="138" target="207" id="518" weight="1.0" />
+      <edge source="138" target="210" id="519" weight="1.0" />
+      <edge source="138" target="211" id="520" weight="1.0" />
+      <edge source="138" target="212" id="521" weight="1.0" />
+      <edge source="138" target="213" id="522" weight="1.0" />
+      <edge source="140" target="142" id="523" weight="1.0" />
+      <edge source="143" target="150" id="524" weight="1.0" />
+      <edge source="143" target="205" id="525" weight="1.0" />
+      <edge source="147" target="183" id="526" weight="2.0" />
+      <edge source="150" target="154" id="527" weight="1.0" />
+      <edge source="150" target="177" id="528" weight="1.0" />
+      <edge source="150" target="205" id="529" weight="1.0" />
+      <edge source="151" target="152" id="530" weight="1.0" />
+      <edge source="156" target="179" id="531" weight="1.0" />
+      <edge source="158" target="199" id="532" weight="1.0" />
+      <edge source="158" target="208" id="533" weight="1.0" />
+      <edge source="160" target="181" id="534" weight="1.0" />
+      <edge source="160" target="192" id="535" weight="1.0" />
+      <edge source="162" target="168" id="536" weight="1.0" />
+      <edge source="163" target="189" id="537" weight="1.0" />
+      <edge source="166" target="198" id="538" weight="1.0" />
+      <edge source="167" target="190" id="539" weight="1.0" />
+      <edge source="167" target="212" id="540" weight="1.0" />
+      <edge source="168" target="197" id="541" weight="1.0" />
+      <edge source="169" target="174" id="542" weight="1.0" />
+      <edge source="170" target="186" id="543" weight="1.0" />
+      <edge source="170" target="187" id="544" weight="1.0" />
+      <edge source="170" target="188" id="545" weight="1.0" />
+      <edge source="170" target="207" id="546" weight="1.0" />
+      <edge source="170" target="211" id="547" weight="1.0" />
+      <edge source="175" target="185" id="548" weight="1.0" />
+      <edge source="176" target="194" id="549" weight="1.0" />
+      <edge source="180" target="193" id="550" weight="1.0" />
+      <edge source="180" target="204" id="551" weight="1.0" />
+      <edge source="181" target="192" id="552" weight="1.0" />
+      <edge source="186" target="207" id="553" weight="1.0" />
+      <edge source="186" target="211" id="554" weight="1.0" />
+      <edge source="190" target="212" id="555" weight="1.0" />
+      <edge source="193" target="204" id="556" weight="1.0" />
+      <edge source="199" target="208" id="557" weight="1.0" />
+      <edge source="207" target="211" id="558" weight="1.0" />
+    </edges>
+  </graph>
+</gexf>

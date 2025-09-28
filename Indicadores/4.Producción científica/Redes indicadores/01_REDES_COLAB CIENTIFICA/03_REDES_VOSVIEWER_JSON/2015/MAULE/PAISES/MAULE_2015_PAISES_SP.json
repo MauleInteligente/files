@@ -1,0 +1,1691 @@
+﻿{
+	"network": {
+		"items": [
+			{
+				"id": 1,
+				"label": "alemania",
+				"x": -0.1789,
+				"y": -0.3865,
+				"cluster": 4,
+				"weights": {
+					"Links": 16.0000,
+					"Total link strength": 33.0000,
+					"Documents": 14.0000,
+					"Citations": 2251.0000,
+					"Norm. citations": 57.8442
+				},
+				"scores": {
+					"Avg. pub. year": 2015.0000,
+					"Avg. citations": 160.7857,
+					"Avg. norm. citations": 4.1317
+				}
+			},
+			{
+				"id": 2,
+				"label": "arabia saudita",
+				"x": -0.1407,
+				"y": -0.3169,
+				"cluster": 4,
+				"weights": {
+					"Links": 7.0000,
+					"Total link strength": 7.0000,
+					"Documents": 1.0000,
+					"Citations": 116.0000,
+					"Norm. citations": 2.9809
+				},
+				"scores": {
+					"Avg. pub. year": 2015.0000,
+					"Avg. citations": 116.0000,
+					"Avg. norm. citations": 2.9809
+				}
+			},
+			{
+				"id": 3,
+				"label": "argentina",
+				"x": -0.5314,
+				"y": 0.4737,
+				"cluster": 8,
+				"weights": {
+					"Links": 7.0000,
+					"Total link strength": 23.0000,
+					"Documents": 13.0000,
+					"Citations": 493.0000,
+					"Norm. citations": 12.6687
+				},
+				"scores": {
+					"Avg. pub. year": 2015.0000,
+					"Avg. citations": 37.9231,
+					"Avg. norm. citations": 0.9745
+				}
+			},
+			{
+				"id": 4,
+				"label": "australia",
+				"x": 0.1741,
+				"y": -0.2323,
+				"cluster": 3,
+				"weights": {
+					"Links": 7.0000,
+					"Total link strength": 19.0000,
+					"Documents": 10.0000,
+					"Citations": 323.0000,
+					"Norm. citations": 8.3002
+				},
+				"scores": {
+					"Avg. pub. year": 2015.0000,
+					"Avg. citations": 32.3000,
+					"Avg. norm. citations": 0.8300
+				}
+			},
+			{
+				"id": 5,
+				"label": "austria",
+				"x": -0.0767,
+				"y": -0.4030,
+				"cluster": 9,
+				"weights": {
+					"Links": 7.0000,
+					"Total link strength": 9.0000,
+					"Documents": 3.0000,
+					"Citations": 63.0000,
+					"Norm. citations": 1.6189
+				},
+				"scores": {
+					"Avg. pub. year": 2015.0000,
+					"Avg. citations": 21.0000,
+					"Avg. norm. citations": 0.5396
+				}
+			},
+			{
+				"id": 6,
+				"label": "barbados",
+				"x": -0.7393,
+				"y": 0.4977,
+				"cluster": 1,
+				"weights": {
+					"Links": 8.0000,
+					"Total link strength": 8.0000,
+					"Documents": 1.0000,
+					"Citations": 26.0000,
+					"Norm. citations": 0.6681
+				},
+				"scores": {
+					"Avg. pub. year": 2015.0000,
+					"Avg. citations": 26.0000,
+					"Avg. norm. citations": 0.6681
+				}
+			},
+			{
+				"id": 7,
+				"label": "brasil",
+				"x": -0.5097,
+				"y": 0.3049,
+				"cluster": 8,
+				"weights": {
+					"Links": 9.0000,
+					"Total link strength": 18.0000,
+					"Documents": 10.0000,
+					"Citations": 468.0000,
+					"Norm. citations": 12.0262
+				},
+				"scores": {
+					"Avg. pub. year": 2015.0000,
+					"Avg. citations": 46.8000,
+					"Avg. norm. citations": 1.2026
+				}
+			},
+			{
+				"id": 8,
+				"label": "bélgica",
+				"x": -0.2960,
+				"y": 0.0917,
+				"cluster": 6,
+				"weights": {
+					"Links": 3.0000,
+					"Total link strength": 3.0000,
+					"Documents": 1.0000,
+					"Citations": 335.0000,
+					"Norm. citations": 8.6085
+				},
+				"scores": {
+					"Avg. pub. year": 2015.0000,
+					"Avg. citations": 335.0000,
+					"Avg. norm. citations": 8.6085
+				}
+			},
+			{
+				"id": 9,
+				"label": "canadá",
+				"x": -0.2422,
+				"y": -0.3591,
+				"cluster": 2,
+				"weights": {
+					"Links": 12.0000,
+					"Total link strength": 30.0000,
+					"Documents": 16.0000,
+					"Citations": 922.0000,
+					"Norm. citations": 23.6927
+				},
+				"scores": {
+					"Avg. pub. year": 2015.0000,
+					"Avg. citations": 57.6250,
+					"Avg. norm. citations": 1.4808
+				}
+			},
+			{
+				"id": 11,
+				"label": "chequia",
+				"x": 0.2726,
+				"y": 0.2106,
+				"cluster": 7,
+				"weights": {
+					"Links": 2.0000,
+					"Total link strength": 2.0000,
+					"Documents": 1.0000,
+					"Citations": 57.0000,
+					"Norm. citations": 1.4647
+				},
+				"scores": {
+					"Avg. pub. year": 2015.0000,
+					"Avg. citations": 57.0000,
+					"Avg. norm. citations": 1.4647
+				}
+			},
+			{
+				"id": 12,
+				"label": "china",
+				"x": -0.1514,
+				"y": -0.3140,
+				"cluster": 4,
+				"weights": {
+					"Links": 8.0000,
+					"Total link strength": 11.0000,
+					"Documents": 4.0000,
+					"Citations": 139.0000,
+					"Norm. citations": 3.5719
+				},
+				"scores": {
+					"Avg. pub. year": 2015.0000,
+					"Avg. citations": 34.7500,
+					"Avg. norm. citations": 0.8930
+				}
+			},
+			{
+				"id": 13,
+				"label": "colombia",
+				"x": -0.6816,
+				"y": 0.4491,
+				"cluster": 1,
+				"weights": {
+					"Links": 11.0000,
+					"Total link strength": 21.0000,
+					"Documents": 9.0000,
+					"Citations": 140.0000,
+					"Norm. citations": 3.5976
+				},
+				"scores": {
+					"Avg. pub. year": 2015.0000,
+					"Avg. citations": 15.5556,
+					"Avg. norm. citations": 0.3997
+				}
+			},
+			{
+				"id": 14,
+				"label": "corea del sur",
+				"x": 0.1520,
+				"y": -0.2640,
+				"cluster": 3,
+				"weights": {
+					"Links": 6.0000,
+					"Total link strength": 6.0000,
+					"Documents": 1.0000,
+					"Citations": 18.0000,
+					"Norm. citations": 0.4625
+				},
+				"scores": {
+					"Avg. pub. year": 2015.0000,
+					"Avg. citations": 18.0000,
+					"Avg. norm. citations": 0.4625
+				}
+			},
+			{
+				"id": 15,
+				"label": "dinamarca",
+				"x": -0.2307,
+				"y": -0.5130,
+				"cluster": 2,
+				"weights": {
+					"Links": 6.0000,
+					"Total link strength": 6.0000,
+					"Documents": 1.0000,
+					"Citations": 537.0000,
+					"Norm. citations": 13.7993
+				},
+				"scores": {
+					"Avg. pub. year": 2015.0000,
+					"Avg. citations": 537.0000,
+					"Avg. norm. citations": 13.7993
+				}
+			},
+			{
+				"id": 16,
+				"label": "ecuador",
+				"x": -0.5262,
+				"y": 0.5156,
+				"cluster": 8,
+				"weights": {
+					"Links": 4.0000,
+					"Total link strength": 5.0000,
+					"Documents": 2.0000,
+					"Citations": 68.0000,
+					"Norm. citations": 1.7474
+				},
+				"scores": {
+					"Avg. pub. year": 2015.0000,
+					"Avg. citations": 34.0000,
+					"Avg. norm. citations": 0.8737
+				}
+			},
+			{
+				"id": 17,
+				"label": "el salvador",
+				"x": -0.7423,
+				"y": 0.5017,
+				"cluster": 1,
+				"weights": {
+					"Links": 8.0000,
+					"Total link strength": 8.0000,
+					"Documents": 1.0000,
+					"Citations": 26.0000,
+					"Norm. citations": 0.6681
+				},
+				"scores": {
+					"Avg. pub. year": 2015.0000,
+					"Avg. citations": 26.0000,
+					"Avg. norm. citations": 0.6681
+				}
+			},
+			{
+				"id": 18,
+				"label": "españa",
+				"x": -0.0045,
+				"y": 0.0354,
+				"cluster": 7,
+				"weights": {
+					"Links": 25.0000,
+					"Total link strength": 100.0000,
+					"Documents": 62.0000,
+					"Citations": 2334.0000,
+					"Norm. citations": 59.9770
+				},
+				"scores": {
+					"Avg. pub. year": 2015.0000,
+					"Avg. citations": 37.6452,
+					"Avg. norm. citations": 0.9674
+				}
+			},
+			{
+				"id": 19,
+				"label": "estados unidos",
+				"x": -0.3676,
+				"y": -0.0376,
+				"cluster": 6,
+				"weights": {
+					"Links": 28.0000,
+					"Total link strength": 82.0000,
+					"Documents": 33.0000,
+					"Citations": 2057.0000,
+					"Norm. citations": 52.8589
+				},
+				"scores": {
+					"Avg. pub. year": 2015.0000,
+					"Avg. citations": 62.3333,
+					"Avg. norm. citations": 1.6018
+				}
+			},
+			{
+				"id": 20,
+				"label": "finlandia",
+				"x": -0.2128,
+				"y": -0.5828,
+				"cluster": 2,
+				"weights": {
+					"Links": 2.0000,
+					"Total link strength": 2.0000,
+					"Documents": 1.0000,
+					"Citations": 78.0000,
+					"Norm. citations": 2.0044
+				},
+				"scores": {
+					"Avg. pub. year": 2015.0000,
+					"Avg. citations": 78.0000,
+					"Avg. norm. citations": 2.0044
+				}
+			},
+			{
+				"id": 21,
+				"label": "francia",
+				"x": -0.1253,
+				"y": -0.4864,
+				"cluster": 2,
+				"weights": {
+					"Links": 13.0000,
+					"Total link strength": 27.0000,
+					"Documents": 9.0000,
+					"Citations": 868.0000,
+					"Norm. citations": 22.3051
+				},
+				"scores": {
+					"Avg. pub. year": 2015.0000,
+					"Avg. citations": 96.4444,
+					"Avg. norm. citations": 2.4783
+				}
+			},
+			{
+				"id": 22,
+				"label": "guadalupe",
+				"x": -0.0903,
+				"y": -0.5680,
+				"cluster": 2,
+				"weights": {
+					"Links": 2.0000,
+					"Total link strength": 2.0000,
+					"Documents": 1.0000,
+					"Citations": 53.0000,
+					"Norm. citations": 1.3619
+				},
+				"scores": {
+					"Avg. pub. year": 2015.0000,
+					"Avg. citations": 53.0000,
+					"Avg. norm. citations": 1.3619
+				}
+			},
+			{
+				"id": 23,
+				"label": "hong kong",
+				"x": -0.2287,
+				"y": -0.5132,
+				"cluster": 2,
+				"weights": {
+					"Links": 6.0000,
+					"Total link strength": 6.0000,
+					"Documents": 1.0000,
+					"Citations": 537.0000,
+					"Norm. citations": 13.7993
+				},
+				"scores": {
+					"Avg. pub. year": 2015.0000,
+					"Avg. citations": 537.0000,
+					"Avg. norm. citations": 13.7993
+				}
+			},
+			{
+				"id": 24,
+				"label": "india",
+				"x": 0.2856,
+				"y": 0.6925,
+				"cluster": 5,
+				"weights": {
+					"Links": 1.0000,
+					"Total link strength": 1.0000,
+					"Documents": 2.0000,
+					"Citations": 28.0000,
+					"Norm. citations": 0.7195
+				},
+				"scores": {
+					"Avg. pub. year": 2015.0000,
+					"Avg. citations": 14.0000,
+					"Avg. norm. citations": 0.3598
+				}
+			},
+			{
+				"id": 25,
+				"label": "islandia",
+				"x": 0.2274,
+				"y": 0.2490,
+				"cluster": 7,
+				"weights": {
+					"Links": 2.0000,
+					"Total link strength": 2.0000,
+					"Documents": 1.0000,
+					"Citations": 22.0000,
+					"Norm. citations": 0.5653
+				},
+				"scores": {
+					"Avg. pub. year": 2015.0000,
+					"Avg. citations": 22.0000,
+					"Avg. norm. citations": 0.5653
+				}
+			},
+			{
+				"id": 26,
+				"label": "italia",
+				"x": 0.0389,
+				"y": -0.3077,
+				"cluster": 3,
+				"weights": {
+					"Links": 12.0000,
+					"Total link strength": 19.0000,
+					"Documents": 6.0000,
+					"Citations": 206.0000,
+					"Norm. citations": 5.2936
+				},
+				"scores": {
+					"Avg. pub. year": 2015.0000,
+					"Avg. citations": 34.3333,
+					"Avg. norm. citations": 0.8823
+				}
+			},
+			{
+				"id": 27,
+				"label": "jamaica",
+				"x": -0.7382,
+				"y": 0.5019,
+				"cluster": 1,
+				"weights": {
+					"Links": 8.0000,
+					"Total link strength": 8.0000,
+					"Documents": 1.0000,
+					"Citations": 26.0000,
+					"Norm. citations": 0.6681
+				},
+				"scores": {
+					"Avg. pub. year": 2015.0000,
+					"Avg. citations": 26.0000,
+					"Avg. norm. citations": 0.6681
+				}
+			},
+			{
+				"id": 28,
+				"label": "japón",
+				"x": -0.0989,
+				"y": -0.3210,
+				"cluster": 4,
+				"weights": {
+					"Links": 9.0000,
+					"Total link strength": 11.0000,
+					"Documents": 2.0000,
+					"Citations": 129.0000,
+					"Norm. citations": 3.3149
+				},
+				"scores": {
+					"Avg. pub. year": 2015.0000,
+					"Avg. citations": 64.5000,
+					"Avg. norm. citations": 1.6575
+				}
+			},
+			{
+				"id": 29,
+				"label": "malasia",
+				"x": 0.3987,
+				"y": 0.6176,
+				"cluster": 5,
+				"weights": {
+					"Links": 1.0000,
+					"Total link strength": 2.0000,
+					"Documents": 2.0000,
+					"Citations": 64.0000,
+					"Norm. citations": 1.6446
+				},
+				"scores": {
+					"Avg. pub. year": 2015.0000,
+					"Avg. citations": 32.0000,
+					"Avg. norm. citations": 0.8223
+				}
+			},
+			{
+				"id": 30,
+				"label": "maule",
+				"x": -0.0807,
+				"y": 0.0953,
+				"cluster": 5,
+				"weights": {
+					"Links": 38.0000,
+					"Total link strength": 253.0000,
+					"Documents": 174.0000,
+					"Citations": 6411.0000,
+					"Norm. citations": 164.7441
+				},
+				"scores": {
+					"Avg. pub. year": 2015.0000,
+					"Avg. citations": 36.8448,
+					"Avg. norm. citations": 0.9468
+				}
+			},
+			{
+				"id": 31,
+				"label": "méxico",
+				"x": -0.6455,
+				"y": 0.4911,
+				"cluster": 1,
+				"weights": {
+					"Links": 12.0000,
+					"Total link strength": 25.0000,
+					"Documents": 9.0000,
+					"Citations": 342.0000,
+					"Norm. citations": 8.7884
+				},
+				"scores": {
+					"Avg. pub. year": 2015.0000,
+					"Avg. citations": 38.0000,
+					"Avg. norm. citations": 0.9765
+				}
+			},
+			{
+				"id": 32,
+				"label": "netherlands",
+				"x": -0.2053,
+				"y": -0.5372,
+				"cluster": 2,
+				"weights": {
+					"Links": 10.0000,
+					"Total link strength": 14.0000,
+					"Documents": 4.0000,
+					"Citations": 768.0000,
+					"Norm. citations": 19.7354
+				},
+				"scores": {
+					"Avg. pub. year": 2015.0000,
+					"Avg. citations": 192.0000,
+					"Avg. norm. citations": 4.9338
+				}
+			},
+			{
+				"id": 33,
+				"label": "nueva zelanda",
+				"x": 0.1646,
+				"y": -0.2081,
+				"cluster": 3,
+				"weights": {
+					"Links": 7.0000,
+					"Total link strength": 14.0000,
+					"Documents": 6.0000,
+					"Citations": 81.0000,
+					"Norm. citations": 2.0815
+				},
+				"scores": {
+					"Avg. pub. year": 2015.0000,
+					"Avg. citations": 13.5000,
+					"Avg. norm. citations": 0.3469
+				}
+			},
+			{
+				"id": 34,
+				"label": "perú",
+				"x": -0.7430,
+				"y": 0.4979,
+				"cluster": 1,
+				"weights": {
+					"Links": 8.0000,
+					"Total link strength": 8.0000,
+					"Documents": 1.0000,
+					"Citations": 26.0000,
+					"Norm. citations": 0.6681
+				},
+				"scores": {
+					"Avg. pub. year": 2015.0000,
+					"Avg. citations": 26.0000,
+					"Avg. norm. citations": 0.6681
+				}
+			},
+			{
+				"id": 35,
+				"label": "polonia",
+				"x": 0.5048,
+				"y": 0.5138,
+				"cluster": 5,
+				"weights": {
+					"Links": 1.0000,
+					"Total link strength": 1.0000,
+					"Documents": 1.0000,
+					"Citations": 9.0000,
+					"Norm. citations": 0.2313
+				},
+				"scores": {
+					"Avg. pub. year": 2015.0000,
+					"Avg. citations": 9.0000,
+					"Avg. norm. citations": 0.2313
+				}
+			},
+			{
+				"id": 36,
+				"label": "portugal",
+				"x": 0.1148,
+				"y": -0.0324,
+				"cluster": 3,
+				"weights": {
+					"Links": 4.0000,
+					"Total link strength": 10.0000,
+					"Documents": 4.0000,
+					"Citations": 140.0000,
+					"Norm. citations": 3.5976
+				},
+				"scores": {
+					"Avg. pub. year": 2015.0000,
+					"Avg. citations": 35.0000,
+					"Avg. norm. citations": 0.8994
+				}
+			},
+			{
+				"id": 37,
+				"label": "reino unido",
+				"x": -0.2406,
+				"y": 0.0665,
+				"cluster": 6,
+				"weights": {
+					"Links": 9.0000,
+					"Total link strength": 29.0000,
+					"Documents": 16.0000,
+					"Citations": 748.0000,
+					"Norm. citations": 19.2214
+				},
+				"scores": {
+					"Avg. pub. year": 2015.0000,
+					"Avg. citations": 46.7500,
+					"Avg. norm. citations": 1.2013
+				}
+			},
+			{
+				"id": 38,
+				"label": "suecia",
+				"x": -0.1517,
+				"y": -0.3227,
+				"cluster": 4,
+				"weights": {
+					"Links": 8.0000,
+					"Total link strength": 9.0000,
+					"Documents": 2.0000,
+					"Citations": 152.0000,
+					"Norm. citations": 3.9060
+				},
+				"scores": {
+					"Avg. pub. year": 2015.0000,
+					"Avg. citations": 76.0000,
+					"Avg. norm. citations": 1.9530
+				}
+			},
+			{
+				"id": 39,
+				"label": "suiza",
+				"x": -0.1382,
+				"y": -0.4205,
+				"cluster": 9,
+				"weights": {
+					"Links": 4.0000,
+					"Total link strength": 11.0000,
+					"Documents": 6.0000,
+					"Citations": 269.0000,
+					"Norm. citations": 6.9125
+				},
+				"scores": {
+					"Avg. pub. year": 2015.0000,
+					"Avg. citations": 44.8333,
+					"Avg. norm. citations": 1.1521
+				}
+			},
+			{
+				"id": 40,
+				"label": "taiwán",
+				"x": 7.8901,
+				"y": 0.1832,
+				"cluster": 10,
+				"weights": {
+					"Links": 0.0000,
+					"Total link strength": 0.0000,
+					"Documents": 1.0000,
+					"Citations": 58.0000,
+					"Norm. citations": 1.4904
+				},
+				"scores": {
+					"Avg. pub. year": 2015.0000,
+					"Avg. citations": 58.0000,
+					"Avg. norm. citations": 1.4904
+				}
+			},
+			{
+				"id": 41,
+				"label": "turquía",
+				"x": 0.0924,
+				"y": -0.2867,
+				"cluster": 3,
+				"weights": {
+					"Links": 9.0000,
+					"Total link strength": 10.0000,
+					"Documents": 2.0000,
+					"Citations": 31.0000,
+					"Norm. citations": 0.7966
+				},
+				"scores": {
+					"Avg. pub. year": 2015.0000,
+					"Avg. citations": 15.5000,
+					"Avg. norm. citations": 0.3983
+				}
+			},
+			{
+				"id": 42,
+				"label": "uruguay",
+				"x": -0.6734,
+				"y": 0.4317,
+				"cluster": 1,
+				"weights": {
+					"Links": 12.0000,
+					"Total link strength": 19.0000,
+					"Documents": 4.0000,
+					"Citations": 321.0000,
+					"Norm. citations": 8.2488
+				},
+				"scores": {
+					"Avg. pub. year": 2015.0000,
+					"Avg. citations": 80.2500,
+					"Avg. norm. citations": 2.0622
+				}
+			},
+			{
+				"id": 43,
+				"label": "vietnam",
+				"x": -0.5244,
+				"y": -0.0081,
+				"cluster": 6,
+				"weights": {
+					"Links": 2.0000,
+					"Total link strength": 2.0000,
+					"Documents": 1.0000,
+					"Citations": 2.0000,
+					"Norm. citations": 0.0514
+				},
+				"scores": {
+					"Avg. pub. year": 2015.0000,
+					"Avg. citations": 2.0000,
+					"Avg. norm. citations": 0.0514
+				}
+			}
+		],
+		"links": [
+			{
+				"source_id": 1,
+				"target_id": 2,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 1,
+				"target_id": 5,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 1,
+				"target_id": 7,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 1,
+				"target_id": 9,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 1,
+				"target_id": 12,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 1,
+				"target_id": 15,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 1,
+				"target_id": 18,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 1,
+				"target_id": 19,
+				"strength": 3.0000
+			},
+			{
+				"source_id": 1,
+				"target_id": 21,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 1,
+				"target_id": 23,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 1,
+				"target_id": 26,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 1,
+				"target_id": 28,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 1,
+				"target_id": 30,
+				"strength": 13.0000
+			},
+			{
+				"source_id": 1,
+				"target_id": 32,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 1,
+				"target_id": 38,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 1,
+				"target_id": 39,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 2,
+				"target_id": 12,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 2,
+				"target_id": 18,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 2,
+				"target_id": 19,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 2,
+				"target_id": 28,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 2,
+				"target_id": 30,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 2,
+				"target_id": 38,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 3,
+				"target_id": 7,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 3,
+				"target_id": 16,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 3,
+				"target_id": 18,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 3,
+				"target_id": 19,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 3,
+				"target_id": 30,
+				"strength": 13.0000
+			},
+			{
+				"source_id": 3,
+				"target_id": 31,
+				"strength": 3.0000
+			},
+			{
+				"source_id": 3,
+				"target_id": 42,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 4,
+				"target_id": 14,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 4,
+				"target_id": 18,
+				"strength": 3.0000
+			},
+			{
+				"source_id": 4,
+				"target_id": 19,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 4,
+				"target_id": 26,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 4,
+				"target_id": 30,
+				"strength": 10.0000
+			},
+			{
+				"source_id": 4,
+				"target_id": 33,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 4,
+				"target_id": 41,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 5,
+				"target_id": 18,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 5,
+				"target_id": 19,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 5,
+				"target_id": 21,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 5,
+				"target_id": 26,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 5,
+				"target_id": 30,
+				"strength": 3.0000
+			},
+			{
+				"source_id": 5,
+				"target_id": 39,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 6,
+				"target_id": 13,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 6,
+				"target_id": 17,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 6,
+				"target_id": 19,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 6,
+				"target_id": 27,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 6,
+				"target_id": 30,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 6,
+				"target_id": 31,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 6,
+				"target_id": 34,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 6,
+				"target_id": 42,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 7,
+				"target_id": 13,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 7,
+				"target_id": 18,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 7,
+				"target_id": 19,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 7,
+				"target_id": 30,
+				"strength": 9.0000
+			},
+			{
+				"source_id": 7,
+				"target_id": 31,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 7,
+				"target_id": 37,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 7,
+				"target_id": 42,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 8,
+				"target_id": 19,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 8,
+				"target_id": 30,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 8,
+				"target_id": 37,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 9,
+				"target_id": 12,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 9,
+				"target_id": 15,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 9,
+				"target_id": 19,
+				"strength": 3.0000
+			},
+			{
+				"source_id": 9,
+				"target_id": 21,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 9,
+				"target_id": 23,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 9,
+				"target_id": 30,
+				"strength": 15.0000
+			},
+			{
+				"source_id": 9,
+				"target_id": 32,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 9,
+				"target_id": 37,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 9,
+				"target_id": 38,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 9,
+				"target_id": 39,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 9,
+				"target_id": 42,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 11,
+				"target_id": 18,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 11,
+				"target_id": 30,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 12,
+				"target_id": 18,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 12,
+				"target_id": 19,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 12,
+				"target_id": 28,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 12,
+				"target_id": 30,
+				"strength": 4.0000
+			},
+			{
+				"source_id": 12,
+				"target_id": 38,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 13,
+				"target_id": 17,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 13,
+				"target_id": 18,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 13,
+				"target_id": 19,
+				"strength": 3.0000
+			},
+			{
+				"source_id": 13,
+				"target_id": 27,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 13,
+				"target_id": 30,
+				"strength": 9.0000
+			},
+			{
+				"source_id": 13,
+				"target_id": 31,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 13,
+				"target_id": 34,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 13,
+				"target_id": 37,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 13,
+				"target_id": 42,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 14,
+				"target_id": 18,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 14,
+				"target_id": 26,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 14,
+				"target_id": 30,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 14,
+				"target_id": 33,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 14,
+				"target_id": 41,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 15,
+				"target_id": 19,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 15,
+				"target_id": 21,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 15,
+				"target_id": 23,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 15,
+				"target_id": 32,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 16,
+				"target_id": 18,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 16,
+				"target_id": 30,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 16,
+				"target_id": 31,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 17,
+				"target_id": 19,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 17,
+				"target_id": 27,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 17,
+				"target_id": 30,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 17,
+				"target_id": 31,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 17,
+				"target_id": 34,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 17,
+				"target_id": 42,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 18,
+				"target_id": 19,
+				"strength": 4.0000
+			},
+			{
+				"source_id": 18,
+				"target_id": 21,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 18,
+				"target_id": 25,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 18,
+				"target_id": 26,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 18,
+				"target_id": 28,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 18,
+				"target_id": 30,
+				"strength": 59.0000
+			},
+			{
+				"source_id": 18,
+				"target_id": 31,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 18,
+				"target_id": 32,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 18,
+				"target_id": 33,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 18,
+				"target_id": 36,
+				"strength": 4.0000
+			},
+			{
+				"source_id": 18,
+				"target_id": 37,
+				"strength": 3.0000
+			},
+			{
+				"source_id": 18,
+				"target_id": 38,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 18,
+				"target_id": 41,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 18,
+				"target_id": 42,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 19,
+				"target_id": 21,
+				"strength": 5.0000
+			},
+			{
+				"source_id": 19,
+				"target_id": 23,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 19,
+				"target_id": 26,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 19,
+				"target_id": 27,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 19,
+				"target_id": 28,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 19,
+				"target_id": 30,
+				"strength": 32.0000
+			},
+			{
+				"source_id": 19,
+				"target_id": 31,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 19,
+				"target_id": 32,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 19,
+				"target_id": 34,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 19,
+				"target_id": 37,
+				"strength": 3.0000
+			},
+			{
+				"source_id": 19,
+				"target_id": 38,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 19,
+				"target_id": 41,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 19,
+				"target_id": 42,
+				"strength": 3.0000
+			},
+			{
+				"source_id": 19,
+				"target_id": 43,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 20,
+				"target_id": 30,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 20,
+				"target_id": 32,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 21,
+				"target_id": 22,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 21,
+				"target_id": 23,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 21,
+				"target_id": 26,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 21,
+				"target_id": 28,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 21,
+				"target_id": 30,
+				"strength": 8.0000
+			},
+			{
+				"source_id": 21,
+				"target_id": 32,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 21,
+				"target_id": 41,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 22,
+				"target_id": 30,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 23,
+				"target_id": 32,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 24,
+				"target_id": 30,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 25,
+				"target_id": 30,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 26,
+				"target_id": 30,
+				"strength": 6.0000
+			},
+			{
+				"source_id": 26,
+				"target_id": 32,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 26,
+				"target_id": 33,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 26,
+				"target_id": 37,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 26,
+				"target_id": 41,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 27,
+				"target_id": 30,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 27,
+				"target_id": 31,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 27,
+				"target_id": 34,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 27,
+				"target_id": 42,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 28,
+				"target_id": 30,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 28,
+				"target_id": 38,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 28,
+				"target_id": 41,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 29,
+				"target_id": 30,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 30,
+				"target_id": 31,
+				"strength": 9.0000
+			},
+			{
+				"source_id": 30,
+				"target_id": 32,
+				"strength": 3.0000
+			},
+			{
+				"source_id": 30,
+				"target_id": 33,
+				"strength": 6.0000
+			},
+			{
+				"source_id": 30,
+				"target_id": 34,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 30,
+				"target_id": 35,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 30,
+				"target_id": 36,
+				"strength": 4.0000
+			},
+			{
+				"source_id": 30,
+				"target_id": 37,
+				"strength": 16.0000
+			},
+			{
+				"source_id": 30,
+				"target_id": 38,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 30,
+				"target_id": 39,
+				"strength": 6.0000
+			},
+			{
+				"source_id": 30,
+				"target_id": 41,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 30,
+				"target_id": 42,
+				"strength": 4.0000
+			},
+			{
+				"source_id": 30,
+				"target_id": 43,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 31,
+				"target_id": 34,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 31,
+				"target_id": 42,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 33,
+				"target_id": 36,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 33,
+				"target_id": 41,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 34,
+				"target_id": 42,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 36,
+				"target_id": 37,
+				"strength": 1.0000
+			}
+		]
+	}
+}

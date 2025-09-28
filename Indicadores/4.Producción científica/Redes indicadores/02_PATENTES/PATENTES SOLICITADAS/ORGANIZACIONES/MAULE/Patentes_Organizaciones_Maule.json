@@ -1,0 +1,562 @@
+﻿{
+	"network": {
+		"items": [
+			{
+				"id": 1,
+				"label": "ALFONSO ORLANDO LILLO ARAYA",
+				"x": -237.2953,
+				"y": 256.0111,
+				"cluster": 4,
+				"weights": {
+					"Links": 1.0000
+				}
+			},
+			{
+				"id": 2,
+				"label": "KARIN PAZ ROESCHMANN",
+				"x": -364.8550,
+				"y": -423.2899,
+				"cluster": 3,
+				"weights": {
+					"Links": 1.0000
+				}
+			},
+			{
+				"id": 3,
+				"label": "TECMINOMET S.A.",
+				"x": 268.8403,
+				"y": 30.3479,
+				"cluster": 5,
+				"weights": {
+					"Links": 0.0000
+				}
+			},
+			{
+				"id": 4,
+				"label": "INGENIO FILTRACIONES SPA",
+				"x": 22.8086,
+				"y": 366.0374,
+				"cluster": 6,
+				"weights": {
+					"Links": 0.0000
+				}
+			},
+			{
+				"id": 5,
+				"label": "MARCHANT FIGUEROA, CARLOS MARCEL",
+				"x": -117.9522,
+				"y": 184.0065,
+				"cluster": 7,
+				"weights": {
+					"Links": 0.0000
+				}
+			},
+			{
+				"id": 6,
+				"label": "MARIO GUERRERO MENDEZ",
+				"x": 422.3880,
+				"y": -10.9046,
+				"cluster": 8,
+				"weights": {
+					"Links": 0.0000
+				}
+			},
+			{
+				"id": 7,
+				"label": "REYES PACHECO JOSE EDUARDO",
+				"x": 467.2627,
+				"y": 306.8637,
+				"cluster": 9,
+				"weights": {
+					"Links": 0.0000
+				}
+			},
+			{
+				"id": 8,
+				"label": "LEIVA LETELIER DANIEL SEGUNDO",
+				"x": 438.2832,
+				"y": 374.8599,
+				"cluster": 10,
+				"weights": {
+					"Links": 0.0000
+				}
+			},
+			{
+				"id": 9,
+				"label": "SEBASTIAN SIMON QUIROGA MANRIQUEZ",
+				"x": -137.8084,
+				"y": -320.4183,
+				"cluster": 11,
+				"weights": {
+					"Links": 0.0000
+				}
+			},
+			{
+				"id": 10,
+				"label": "RODOLFO HERNAN GONZALEZ ESPINOZA",
+				"x": 483.8982,
+				"y": 298.8327,
+				"cluster": 12,
+				"weights": {
+					"Links": 0.0000
+				}
+			},
+			{
+				"id": 11,
+				"label": "FITOTECNOLOGIA FTGL SPA",
+				"x": 106.0840,
+				"y": -361.6320,
+				"cluster": 13,
+				"weights": {
+					"Links": 0.0000
+				}
+			},
+			{
+				"id": 12,
+				"label": "UNIVERSIDAD DE TALCA",
+				"x": 53.1424,
+				"y": -379.6773,
+				"cluster": 1,
+				"weights": {
+					"Links": 6.0000
+				}
+			},
+			{
+				"id": 13,
+				"label": "INOXMETAL INGENIERIA SPA",
+				"x": -20.5051,
+				"y": -271.0265,
+				"cluster": 14,
+				"weights": {
+					"Links": 0.0000
+				}
+			},
+			{
+				"id": 14,
+				"label": "AGRICOMEC INGENIERIA E INNOVACION SPA",
+				"x": 313.6794,
+				"y": -22.4410,
+				"cluster": 15,
+				"weights": {
+					"Links": 0.0000
+				}
+			},
+			{
+				"id": 15,
+				"label": "CARLOS JONATAN PEREIRA PACHECO",
+				"x": -330.2350,
+				"y": -100.5278,
+				"cluster": 16,
+				"weights": {
+					"Links": 0.0000
+				}
+			},
+			{
+				"id": 16,
+				"label": "BIO INSUMOS NATIVA SPA",
+				"x": 51.9828,
+				"y": 50.0434,
+				"cluster": 17,
+				"weights": {
+					"Links": 0.0000
+				}
+			},
+			{
+				"id": 17,
+				"label": "AGVISION S.A.",
+				"x": 127.9234,
+				"y": 333.9033,
+				"cluster": 18,
+				"weights": {
+					"Links": 0.0000
+				}
+			},
+			{
+				"id": 18,
+				"label": "NEFTALI HUMBERTO ARAYA MIRANDA",
+				"x": -483.1383,
+				"y": 240.7117,
+				"cluster": 19,
+				"weights": {
+					"Links": 0.0000
+				}
+			},
+			{
+				"id": 19,
+				"label": "MUNOZ INOSTROZA HAROLDO",
+				"x": 214.9443,
+				"y": -87.3539,
+				"cluster": 20,
+				"weights": {
+					"Links": 0.0000
+				}
+			},
+			{
+				"id": 20,
+				"label": "ANIBAL GERARDO MORA BURGOS",
+				"x": -494.0324,
+				"y": -95.1137,
+				"cluster": 21,
+				"weights": {
+					"Links": 0.0000
+				}
+			},
+			{
+				"id": 21,
+				"label": "FABRER ALVEAR, FLORENCIO",
+				"x": 48.7636,
+				"y": -299.5632,
+				"cluster": 22,
+				"weights": {
+					"Links": 0.0000
+				}
+			},
+			{
+				"id": 22,
+				"label": "CAMILO SOFFIA VAN WERSCH",
+				"x": 118.8980,
+				"y": 58.6690,
+				"cluster": 3,
+				"weights": {
+					"Links": 1.0000
+				}
+			},
+			{
+				"id": 23,
+				"label": "NICOLAS ANDRES LILLO ARAYA",
+				"x": 58.1912,
+				"y": 309.2267,
+				"cluster": 4,
+				"weights": {
+					"Links": 1.0000
+				}
+			},
+			{
+				"id": 24,
+				"label": "ALONDRA FOODS SPA",
+				"x": -39.1375,
+				"y": -163.6652,
+				"cluster": 23,
+				"weights": {
+					"Links": 0.0000
+				}
+			},
+			{
+				"id": 25,
+				"label": "CENTRO DE ESTUDIOS EN ALIMENTOS PROCESADOS",
+				"x": 125.8283,
+				"y": 460.6183,
+				"cluster": 1,
+				"weights": {
+					"Links": 1.0000
+				}
+			},
+			{
+				"id": 26,
+				"label": "RODRIGO CARVAJAL CORONADO",
+				"x": 222.4791,
+				"y": -165.5461,
+				"cluster": 24,
+				"weights": {
+					"Links": 0.0000
+				}
+			},
+			{
+				"id": 27,
+				"label": "ACEVEDO OSORIO, ANDRES",
+				"x": -140.6727,
+				"y": -418.5942,
+				"cluster": 25,
+				"weights": {
+					"Links": 0.0000
+				}
+			},
+			{
+				"id": 28,
+				"label": "RODRIGO ANDRES VARGAS VALDES",
+				"x": -15.8812,
+				"y": -120.1199,
+				"cluster": 26,
+				"weights": {
+					"Links": 0.0000
+				}
+			},
+			{
+				"id": 29,
+				"label": "ORELLANA MADRIGAL HECTOR JAVIER",
+				"x": 468.8086,
+				"y": -194.2123,
+				"cluster": 27,
+				"weights": {
+					"Links": 0.0000
+				}
+			},
+			{
+				"id": 30,
+				"label": "SOCIEDAD VINICOLA MIGUEL TORRES S.A.",
+				"x": 297.3220,
+				"y": -310.5891,
+				"cluster": 28,
+				"weights": {
+					"Links": 0.0000
+				}
+			},
+			{
+				"id": 31,
+				"label": "FELIPE ALEJANDRO ORTEGA SAZO",
+				"x": -52.0270,
+				"y": 329.1028,
+				"cluster": 29,
+				"weights": {
+					"Links": 0.0000
+				}
+			},
+			{
+				"id": 32,
+				"label": "ORTEGA SAZO, FELIPE ALEJANDRO",
+				"x": 81.1557,
+				"y": 350.8361,
+				"cluster": 30,
+				"weights": {
+					"Links": 0.0000
+				}
+			},
+			{
+				"id": 33,
+				"label": "SOCIEDAD MINERA IHOLDI TECHNOLOGIES LIMITADA",
+				"x": 257.4290,
+				"y": -339.5135,
+				"cluster": 31,
+				"weights": {
+					"Links": 0.0000
+				}
+			},
+			{
+				"id": 34,
+				"label": "BIOTECNOLOGICA EMPRESARIAL DEL SUR SPA",
+				"x": -362.0122,
+				"y": -451.7410,
+				"cluster": 32,
+				"weights": {
+					"Links": 0.0000
+				}
+			},
+			{
+				"id": 35,
+				"label": "JUAN CARLOS CELEDON ROBLES",
+				"x": -9.0245,
+				"y": -44.3709,
+				"cluster": 33,
+				"weights": {
+					"Links": 0.0000
+				}
+			},
+			{
+				"id": 36,
+				"label": "SILVANA NICOLE HERRERA LEIVA",
+				"x": -358.9974,
+				"y": -21.0167,
+				"cluster": 1,
+				"weights": {
+					"Links": 1.0000
+				}
+			},
+			{
+				"id": 37,
+				"label": "FERMELO S.A.",
+				"x": -430.9376,
+				"y": 275.8570,
+				"cluster": 2,
+				"weights": {
+					"Links": 3.0000
+				}
+			},
+			{
+				"id": 38,
+				"label": "FUNDACION FRAUNHOFER CHILE RESEARCH",
+				"x": -225.1144,
+				"y": 464.9292,
+				"cluster": 1,
+				"weights": {
+					"Links": 1.0000
+				}
+			},
+			{
+				"id": 39,
+				"label": "BERNARDITA MARICEL JARA MEZA",
+				"x": 348.3745,
+				"y": 316.0504,
+				"cluster": 34,
+				"weights": {
+					"Links": 0.0000
+				}
+			},
+			{
+				"id": 40,
+				"label": "SERVICIOS INDUSTRIALES HARRY & BURNS CHILE S.A.",
+				"x": -178.5452,
+				"y": -151.5498,
+				"cluster": 35,
+				"weights": {
+					"Links": 0.0000
+				}
+			},
+			{
+				"id": 41,
+				"label": "INVESTIGACIONES AGRICOLAS Y FORESTALES DEL MAULE S.A.",
+				"x": 162.4608,
+				"y": -128.5562,
+				"cluster": 2,
+				"weights": {
+					"Links": 3.0000
+				}
+			},
+			{
+				"id": 42,
+				"label": "UNIVERSIDAD CATOLICA DEL MAULE",
+				"x": -126.3805,
+				"y": -119.4089,
+				"cluster": 36,
+				"weights": {
+					"Links": 0.0000
+				}
+			},
+			{
+				"id": 43,
+				"label": "INVERSIONES Y ASESORIA OLIVARES Y MELOSSI LTDA.",
+				"x": -284.4383,
+				"y": 72.1528,
+				"cluster": 2,
+				"weights": {
+					"Links": 3.0000
+				}
+			},
+			{
+				"id": 44,
+				"label": "DIONISIO MANUEL ILLANES IBARRA",
+				"x": -466.1009,
+				"y": -40.7621,
+				"cluster": 37,
+				"weights": {
+					"Links": 0.0000
+				}
+			},
+			{
+				"id": 45,
+				"label": "ROBERTO ANTONIO MENDOZA SANCHEZ",
+				"x": -59.7428,
+				"y": 204.3013,
+				"cluster": 38,
+				"weights": {
+					"Links": 0.0000
+				}
+			},
+			{
+				"id": 46,
+				"label": "ACUANATIVA SPA",
+				"x": 407.8327,
+				"y": -244.7233,
+				"cluster": 39,
+				"weights": {
+					"Links": 0.0000
+				}
+			},
+			{
+				"id": 47,
+				"label": "GISSELLE MACARENA ROA SARMIENTO",
+				"x": -100.7095,
+				"y": -242.0808,
+				"cluster": 40,
+				"weights": {
+					"Links": 0.0000
+				}
+			},
+			{
+				"id": 48,
+				"label": "JAIME CESAR MATURANA MADARIAGA",
+				"x": -62.0329,
+				"y": 476.7934,
+				"cluster": 41,
+				"weights": {
+					"Links": 0.0000
+				}
+			},
+			{
+				"id": 49,
+				"label": "GUTIERREZ ALVAREZ, ALDO ESTEBAN",
+				"x": 62.8967,
+				"y": 194.3155,
+				"cluster": 42,
+				"weights": {
+					"Links": 0.0000
+				}
+			},
+			{
+				"id": 50,
+				"label": "PATRICIO CONTRERAS DANECK",
+				"x": -359.2924,
+				"y": -235.4943,
+				"cluster": 43,
+				"weights": {
+					"Links": 0.0000
+				}
+			},
+			{
+				"id": 51,
+				"label": "SERGIO ANDRES VALDIVIA HERNANDEZ",
+				"x": -174.8086,
+				"y": -190.5778,
+				"cluster": 44,
+				"weights": {
+					"Links": 0.0000
+				}
+			}
+		],
+		"links": [
+			{
+				"source_id": 1,
+				"target_id": 23
+			},
+			{
+				"source_id": 2,
+				"target_id": 22
+			},
+			{
+				"source_id": 12,
+				"target_id": 25
+			},
+			{
+				"source_id": 12,
+				"target_id": 36
+			},
+			{
+				"source_id": 12,
+				"target_id": 37
+			},
+			{
+				"source_id": 12,
+				"target_id": 38
+			},
+			{
+				"source_id": 12,
+				"target_id": 41
+			},
+			{
+				"source_id": 12,
+				"target_id": 43
+			},
+			{
+				"source_id": 37,
+				"target_id": 41
+			},
+			{
+				"source_id": 37,
+				"target_id": 43
+			},
+			{
+				"source_id": 41,
+				"target_id": 43
+			}
+		]
+	}
+}

@@ -1,0 +1,9915 @@
+﻿{
+	"network": {
+		"items": [
+			{
+				"id": 1,
+				"label": "advanced center for chronic diseases",
+				"x": 0.1271,
+				"y": 0.0347,
+				"cluster": 2,
+				"weights": {
+					"Links": 3.0000,
+					"Total link strength": 3.0000,
+					"Documents": 1.0000,
+					"Citations": 41.0000,
+					"Norm. citations": 1.0536
+				},
+				"scores": {
+					"Avg. pub. year": 2015.0000,
+					"Avg. citations": 41.0000,
+					"Avg. norm. citations": 1.0536
+				}
+			},
+			{
+				"id": 2,
+				"label": "agencia de salud pública de barcelona",
+				"x": -0.7322,
+				"y": 0.0953,
+				"cluster": 24,
+				"weights": {
+					"Links": 3.0000,
+					"Total link strength": 3.0000,
+					"Documents": 1.0000,
+					"Citations": 13.0000,
+					"Norm. citations": 0.3341
+				},
+				"scores": {
+					"Avg. pub. year": 2015.0000,
+					"Avg. citations": 13.0000,
+					"Avg. norm. citations": 0.3341
+				}
+			},
+			{
+				"id": 3,
+				"label": "agricultural research service",
+				"x": -0.6367,
+				"y": -1.0413,
+				"cluster": 11,
+				"weights": {
+					"Links": 10.0000,
+					"Total link strength": 10.0000,
+					"Documents": 1.0000,
+					"Citations": 148.0000,
+					"Norm. citations": 3.8032
+				},
+				"scores": {
+					"Avg. pub. year": 2015.0000,
+					"Avg. citations": 148.0000,
+					"Avg. norm. citations": 3.8032
+				}
+			},
+			{
+				"id": 4,
+				"label": "agropolis international",
+				"x": -0.9856,
+				"y": 0.2983,
+				"cluster": 13,
+				"weights": {
+					"Links": 5.0000,
+					"Total link strength": 5.0000,
+					"Documents": 1.0000,
+					"Citations": 53.0000,
+					"Norm. citations": 1.3619
+				},
+				"scores": {
+					"Avg. pub. year": 2015.0000,
+					"Avg. citations": 53.0000,
+					"Avg. norm. citations": 1.3619
+				}
+			},
+			{
+				"id": 5,
+				"label": "albany medical center hospital",
+				"x": 0.4627,
+				"y": 0.5397,
+				"cluster": 5,
+				"weights": {
+					"Links": 3.0000,
+					"Total link strength": 3.0000,
+					"Documents": 1.0000,
+					"Citations": 0.0000,
+					"Norm. citations": 0.0000
+				},
+				"scores": {
+					"Avg. pub. year": 2015.0000,
+					"Avg. citations": 0.0000,
+					"Avg. norm. citations": 0.0000
+				}
+			},
+			{
+				"id": 6,
+				"label": "alberta health",
+				"x": 0.4481,
+				"y": 0.5320,
+				"cluster": 5,
+				"weights": {
+					"Links": 3.0000,
+					"Total link strength": 3.0000,
+					"Documents": 1.0000,
+					"Citations": 58.0000,
+					"Norm. citations": 1.4904
+				},
+				"scores": {
+					"Avg. pub. year": 2015.0000,
+					"Avg. citations": 58.0000,
+					"Avg. norm. citations": 1.4904
+				}
+			},
+			{
+				"id": 7,
+				"label": "andalusian institute of agricultural and fisheries research and training",
+				"x": -0.6348,
+				"y": -1.0414,
+				"cluster": 11,
+				"weights": {
+					"Links": 10.0000,
+					"Total link strength": 10.0000,
+					"Documents": 1.0000,
+					"Citations": 148.0000,
+					"Norm. citations": 3.8032
+				},
+				"scores": {
+					"Avg. pub. year": 2015.0000,
+					"Avg. citations": 148.0000,
+					"Avg. norm. citations": 3.8032
+				}
+			},
+			{
+				"id": 8,
+				"label": "andong national university",
+				"x": 0.4328,
+				"y": -0.2228,
+				"cluster": 8,
+				"weights": {
+					"Links": 9.0000,
+					"Total link strength": 9.0000,
+					"Documents": 1.0000,
+					"Citations": 18.0000,
+					"Norm. citations": 0.4625
+				},
+				"scores": {
+					"Avg. pub. year": 2015.0000,
+					"Avg. citations": 18.0000,
+					"Avg. norm. citations": 0.4625
+				}
+			},
+			{
+				"id": 9,
+				"label": "arizona state university",
+				"x": 0.6323,
+				"y": -0.4897,
+				"cluster": 3,
+				"weights": {
+					"Links": 13.0000,
+					"Total link strength": 13.0000,
+					"Documents": 1.0000,
+					"Citations": 26.0000,
+					"Norm. citations": 0.6681
+				},
+				"scores": {
+					"Avg. pub. year": 2015.0000,
+					"Avg. citations": 26.0000,
+					"Avg. norm. citations": 0.6681
+				}
+			},
+			{
+				"id": 10,
+				"label": "auckland university of technology",
+				"x": 0.4409,
+				"y": 0.4960,
+				"cluster": 5,
+				"weights": {
+					"Links": 1.0000,
+					"Total link strength": 1.0000,
+					"Documents": 1.0000,
+					"Citations": 0.0000,
+					"Norm. citations": 0.0000
+				},
+				"scores": {
+					"Avg. pub. year": 2015.0000,
+					"Avg. citations": 0.0000,
+					"Avg. norm. citations": 0.0000
+				}
+			},
+			{
+				"id": 11,
+				"label": "banco central del uruguay",
+				"x": 0.6321,
+				"y": -0.4904,
+				"cluster": 3,
+				"weights": {
+					"Links": 13.0000,
+					"Total link strength": 13.0000,
+					"Documents": 1.0000,
+					"Citations": 26.0000,
+					"Norm. citations": 0.6681
+				},
+				"scores": {
+					"Avg. pub. year": 2015.0000,
+					"Avg. citations": 26.0000,
+					"Avg. norm. citations": 0.6681
+				}
+			},
+			{
+				"id": 12,
+				"label": "baylor college of medicine",
+				"x": 0.7809,
+				"y": -0.7534,
+				"cluster": 9,
+				"weights": {
+					"Links": 10.0000,
+					"Total link strength": 10.0000,
+					"Documents": 1.0000,
+					"Citations": 13.0000,
+					"Norm. citations": 0.3341
+				},
+				"scores": {
+					"Avg. pub. year": 2015.0000,
+					"Avg. citations": 13.0000,
+					"Avg. norm. citations": 0.3341
+				}
+			},
+			{
+				"id": 13,
+				"label": "bc cancer agency",
+				"x": -0.0603,
+				"y": 1.6082,
+				"cluster": 6,
+				"weights": {
+					"Links": 11.0000,
+					"Total link strength": 11.0000,
+					"Documents": 1.0000,
+					"Citations": 537.0000,
+					"Norm. citations": 13.7993
+				},
+				"scores": {
+					"Avg. pub. year": 2015.0000,
+					"Avg. citations": 537.0000,
+					"Avg. norm. citations": 13.7993
+				}
+			},
+			{
+				"id": 14,
+				"label": "biologie du fruit et pathologie",
+				"x": -0.6361,
+				"y": -1.0416,
+				"cluster": 11,
+				"weights": {
+					"Links": 10.0000,
+					"Total link strength": 10.0000,
+					"Documents": 1.0000,
+					"Citations": 148.0000,
+					"Norm. citations": 3.8032
+				},
+				"scores": {
+					"Avg. pub. year": 2015.0000,
+					"Avg. citations": 148.0000,
+					"Avg. norm. citations": 3.8032
+				}
+			},
+			{
+				"id": 15,
+				"label": "biomedical research institute of lleida",
+				"x": 0.4319,
+				"y": -0.2227,
+				"cluster": 8,
+				"weights": {
+					"Links": 9.0000,
+					"Total link strength": 9.0000,
+					"Documents": 1.0000,
+					"Citations": 18.0000,
+					"Norm. citations": 0.4625
+				},
+				"scores": {
+					"Avg. pub. year": 2015.0000,
+					"Avg. citations": 18.0000,
+					"Avg. norm. citations": 0.4625
+				}
+			},
+			{
+				"id": 16,
+				"label": "biomedical research networking center on neurodegenerative diseases",
+				"x": 0.5975,
+				"y": -0.0790,
+				"cluster": 15,
+				"weights": {
+					"Links": 8.0000,
+					"Total link strength": 10.0000,
+					"Documents": 2.0000,
+					"Citations": 91.0000,
+					"Norm. citations": 2.3384
+				},
+				"scores": {
+					"Avg. pub. year": 2015.0000,
+					"Avg. citations": 45.5000,
+					"Avg. norm. citations": 1.1692
+				}
+			},
+			{
+				"id": 17,
+				"label": "biotechnology institute thurgau",
+				"x": 0.1475,
+				"y": 0.5127,
+				"cluster": 12,
+				"weights": {
+					"Links": 3.0000,
+					"Total link strength": 3.0000,
+					"Documents": 1.0000,
+					"Citations": 16.0000,
+					"Norm. citations": 0.4112
+				},
+				"scores": {
+					"Avg. pub. year": 2015.0000,
+					"Avg. citations": 16.0000,
+					"Avg. norm. citations": 0.4112
+				}
+			},
+			{
+				"id": 18,
+				"label": "boston children's hospital",
+				"x": 0.7805,
+				"y": -0.7540,
+				"cluster": 9,
+				"weights": {
+					"Links": 10.0000,
+					"Total link strength": 10.0000,
+					"Documents": 1.0000,
+					"Citations": 13.0000,
+					"Norm. citations": 0.3341
+				},
+				"scores": {
+					"Avg. pub. year": 2015.0000,
+					"Avg. citations": 13.0000,
+					"Avg. norm. citations": 0.3341
+				}
+			},
+			{
+				"id": 19,
+				"label": "brazilian agricultural research corporation",
+				"x": -0.5208,
+				"y": -0.3001,
+				"cluster": 30,
+				"weights": {
+					"Links": 2.0000,
+					"Total link strength": 2.0000,
+					"Documents": 1.0000,
+					"Citations": 4.0000,
+					"Norm. citations": 0.1028
+				},
+				"scores": {
+					"Avg. pub. year": 2015.0000,
+					"Avg. citations": 4.0000,
+					"Avg. norm. citations": 0.1028
+				}
+			},
+			{
+				"id": 20,
+				"label": "brazilian biosciences national laboratory",
+				"x": 0.6524,
+				"y": 0.5211,
+				"cluster": 17,
+				"weights": {
+					"Links": 4.0000,
+					"Total link strength": 4.0000,
+					"Documents": 1.0000,
+					"Citations": 112.0000,
+					"Norm. citations": 2.8781
+				},
+				"scores": {
+					"Avg. pub. year": 2015.0000,
+					"Avg. citations": 112.0000,
+					"Avg. norm. citations": 2.8781
+				}
+			},
+			{
+				"id": 21,
+				"label": "brazilian center for research in energy and materials",
+				"x": 0.6526,
+				"y": 0.5207,
+				"cluster": 17,
+				"weights": {
+					"Links": 4.0000,
+					"Total link strength": 4.0000,
+					"Documents": 1.0000,
+					"Citations": 112.0000,
+					"Norm. citations": 2.8781
+				},
+				"scores": {
+					"Avg. pub. year": 2015.0000,
+					"Avg. citations": 112.0000,
+					"Avg. norm. citations": 2.8781
+				}
+			},
+			{
+				"id": 22,
+				"label": "bursa uludağ üni̇versi̇tesi̇",
+				"x": 0.4327,
+				"y": -0.2225,
+				"cluster": 8,
+				"weights": {
+					"Links": 9.0000,
+					"Total link strength": 9.0000,
+					"Documents": 1.0000,
+					"Citations": 18.0000,
+					"Norm. citations": 0.4625
+				},
+				"scores": {
+					"Avg. pub. year": 2015.0000,
+					"Avg. citations": 18.0000,
+					"Avg. norm. citations": 0.4625
+				}
+			},
+			{
+				"id": 23,
+				"label": "can tho university",
+				"x": -0.7531,
+				"y": -0.3767,
+				"cluster": 18,
+				"weights": {
+					"Links": 4.0000,
+					"Total link strength": 4.0000,
+					"Documents": 1.0000,
+					"Citations": 2.0000,
+					"Norm. citations": 0.0514
+				},
+				"scores": {
+					"Avg. pub. year": 2015.0000,
+					"Avg. citations": 2.0000,
+					"Avg. norm. citations": 0.0514
+				}
+			},
+			{
+				"id": 24,
+				"label": "caribbean disaster emergency management agency",
+				"x": 0.6332,
+				"y": -0.4908,
+				"cluster": 3,
+				"weights": {
+					"Links": 13.0000,
+					"Total link strength": 13.0000,
+					"Documents": 1.0000,
+					"Citations": 26.0000,
+					"Norm. citations": 0.6681
+				},
+				"scores": {
+					"Avg. pub. year": 2015.0000,
+					"Avg. citations": 26.0000,
+					"Avg. norm. citations": 0.6681
+				}
+			},
+			{
+				"id": 25,
+				"label": "carleton university",
+				"x": -0.3753,
+				"y": -0.0461,
+				"cluster": 16,
+				"weights": {
+					"Links": 1.0000,
+					"Total link strength": 1.0000,
+					"Documents": 1.0000,
+					"Citations": 0.0000,
+					"Norm. citations": 0.0000
+				},
+				"scores": {
+					"Avg. pub. year": 2015.0000,
+					"Avg. citations": 0.0000,
+					"Avg. norm. citations": 0.0000
+				}
+			},
+			{
+				"id": 27,
+				"label": "catholic university of america",
+				"x": 0.4642,
+				"y": -0.1688,
+				"cluster": 7,
+				"weights": {
+					"Links": 9.0000,
+					"Total link strength": 9.0000,
+					"Documents": 1.0000,
+					"Citations": 244.0000,
+					"Norm. citations": 6.2701
+				},
+				"scores": {
+					"Avg. pub. year": 2015.0000,
+					"Avg. citations": 244.0000,
+					"Avg. norm. citations": 6.2701
+				}
+			},
+			{
+				"id": 28,
+				"label": "center for remote sensing (united states)",
+				"x": 0.5786,
+				"y": -0.2632,
+				"cluster": 7,
+				"weights": {
+					"Links": 5.0000,
+					"Total link strength": 5.0000,
+					"Documents": 1.0000,
+					"Citations": 59.0000,
+					"Norm. citations": 1.5161
+				},
+				"scores": {
+					"Avg. pub. year": 2015.0000,
+					"Avg. citations": 59.0000,
+					"Avg. norm. citations": 1.5161
+				}
+			},
+			{
+				"id": 29,
+				"label": "center for research and advanced studies of the national polytechnic institute",
+				"x": 0.2667,
+				"y": -0.0788,
+				"cluster": 2,
+				"weights": {
+					"Links": 3.0000,
+					"Total link strength": 3.0000,
+					"Documents": 1.0000,
+					"Citations": 3.0000,
+					"Norm. citations": 0.0771
+				},
+				"scores": {
+					"Avg. pub. year": 2015.0000,
+					"Avg. citations": 3.0000,
+					"Avg. norm. citations": 0.0771
+				}
+			},
+			{
+				"id": 30,
+				"label": "center for research in agricultural genomics",
+				"x": -0.6352,
+				"y": -1.0418,
+				"cluster": 11,
+				"weights": {
+					"Links": 10.0000,
+					"Total link strength": 10.0000,
+					"Documents": 1.0000,
+					"Citations": 148.0000,
+					"Norm. citations": 3.8032
+				},
+				"scores": {
+					"Avg. pub. year": 2015.0000,
+					"Avg. citations": 148.0000,
+					"Avg. norm. citations": 3.8032
+				}
+			},
+			{
+				"id": 31,
+				"label": "central university hospital of asturias",
+				"x": 0.8446,
+				"y": 0.0755,
+				"cluster": 23,
+				"weights": {
+					"Links": 3.0000,
+					"Total link strength": 3.0000,
+					"Documents": 1.0000,
+					"Citations": 21.0000,
+					"Norm. citations": 0.5396
+				},
+				"scores": {
+					"Avg. pub. year": 2015.0000,
+					"Avg. citations": 21.0000,
+					"Avg. norm. citations": 0.5396
+				}
+			},
+			{
+				"id": 32,
+				"label": "centre de coopération internationale en recherche agronomique pour le développement",
+				"x": -0.9856,
+				"y": 0.2984,
+				"cluster": 13,
+				"weights": {
+					"Links": 5.0000,
+					"Total link strength": 5.0000,
+					"Documents": 1.0000,
+					"Citations": 53.0000,
+					"Norm. citations": 1.3619
+				},
+				"scores": {
+					"Avg. pub. year": 2015.0000,
+					"Avg. citations": 53.0000,
+					"Avg. norm. citations": 1.3619
+				}
+			},
+			{
+				"id": 33,
+				"label": "centre for biomedical network research on rare diseases",
+				"x": 0.9058,
+				"y": -0.0552,
+				"cluster": 1,
+				"weights": {
+					"Links": 6.0000,
+					"Total link strength": 6.0000,
+					"Documents": 1.0000,
+					"Citations": 49.0000,
+					"Norm. citations": 1.2592
+				},
+				"scores": {
+					"Avg. pub. year": 2015.0000,
+					"Avg. citations": 49.0000,
+					"Avg. norm. citations": 1.2592
+				}
+			},
+			{
+				"id": 34,
+				"label": "centre for plant biotechnology and genomics",
+				"x": -0.4848,
+				"y": 0.5827,
+				"cluster": 10,
+				"weights": {
+					"Links": 11.0000,
+					"Total link strength": 13.0000,
+					"Documents": 2.0000,
+					"Citations": 126.0000,
+					"Norm. citations": 3.2378
+				},
+				"scores": {
+					"Avg. pub. year": 2015.0000,
+					"Avg. citations": 63.0000,
+					"Avg. norm. citations": 1.6189
+				}
+			},
+			{
+				"id": 35,
+				"label": "centre national de la recherche scientifique",
+				"x": -0.5623,
+				"y": -0.5320,
+				"cluster": 22,
+				"weights": {
+					"Links": 5.0000,
+					"Total link strength": 6.0000,
+					"Documents": 2.0000,
+					"Citations": 81.0000,
+					"Norm. citations": 2.0815
+				},
+				"scores": {
+					"Avg. pub. year": 2015.0000,
+					"Avg. citations": 40.5000,
+					"Avg. norm. citations": 1.0407
+				}
+			},
+			{
+				"id": 36,
+				"label": "centro andaluz de biología del desarrollo",
+				"x": 0.9056,
+				"y": -0.0552,
+				"cluster": 1,
+				"weights": {
+					"Links": 6.0000,
+					"Total link strength": 6.0000,
+					"Documents": 1.0000,
+					"Citations": 49.0000,
+					"Norm. citations": 1.2592
+				},
+				"scores": {
+					"Avg. pub. year": 2015.0000,
+					"Avg. citations": 49.0000,
+					"Avg. norm. citations": 1.2592
+				}
+			},
+			{
+				"id": 37,
+				"label": "centro de estudios cientificos",
+				"x": -0.9841,
+				"y": 1.3168,
+				"cluster": 31,
+				"weights": {
+					"Links": 1.0000,
+					"Total link strength": 1.0000,
+					"Documents": 1.0000,
+					"Citations": 52.0000,
+					"Norm. citations": 1.3362
+				},
+				"scores": {
+					"Avg. pub. year": 2015.0000,
+					"Avg. citations": 52.0000,
+					"Avg. norm. citations": 1.3362
+				}
+			},
+			{
+				"id": 38,
+				"label": "centro de investigación biomédica en red de epidemiología y salud pública",
+				"x": -0.7322,
+				"y": 0.0953,
+				"cluster": 24,
+				"weights": {
+					"Links": 3.0000,
+					"Total link strength": 3.0000,
+					"Documents": 1.0000,
+					"Citations": 13.0000,
+					"Norm. citations": 0.3341
+				},
+				"scores": {
+					"Avg. pub. year": 2015.0000,
+					"Avg. citations": 13.0000,
+					"Avg. norm. citations": 0.3341
+				}
+			},
+			{
+				"id": 39,
+				"label": "centro de investigación y extensión forestal andino patagónico",
+				"x": 0.1552,
+				"y": -0.0611,
+				"cluster": 2,
+				"weights": {
+					"Links": 2.0000,
+					"Total link strength": 2.0000,
+					"Documents": 1.0000,
+					"Citations": 2.0000,
+					"Norm. citations": 0.0514
+				},
+				"scores": {
+					"Avg. pub. year": 2015.0000,
+					"Avg. citations": 2.0000,
+					"Avg. norm. citations": 0.0514
+				}
+			},
+			{
+				"id": 40,
+				"label": "chinese academy of sciences",
+				"x": -0.4517,
+				"y": 0.5478,
+				"cluster": 10,
+				"weights": {
+					"Links": 11.0000,
+					"Total link strength": 12.0000,
+					"Documents": 2.0000,
+					"Citations": 120.0000,
+					"Norm. citations": 3.0837
+				},
+				"scores": {
+					"Avg. pub. year": 2015.0000,
+					"Avg. citations": 60.0000,
+					"Avg. norm. citations": 1.5418
+				}
+			},
+			{
+				"id": 41,
+				"label": "cleveland clinic",
+				"x": -0.0586,
+				"y": 1.6080,
+				"cluster": 6,
+				"weights": {
+					"Links": 11.0000,
+					"Total link strength": 11.0000,
+					"Documents": 1.0000,
+					"Citations": 537.0000,
+					"Norm. citations": 13.7993
+				},
+				"scores": {
+					"Avg. pub. year": 2015.0000,
+					"Avg. citations": 537.0000,
+					"Avg. norm. citations": 13.7993
+				}
+			},
+			{
+				"id": 42,
+				"label": "clinica santa maria",
+				"x": -0.6035,
+				"y": 0.0109,
+				"cluster": 32,
+				"weights": {
+					"Links": 2.0000,
+					"Total link strength": 2.0000,
+					"Documents": 1.0000,
+					"Citations": 7.0000,
+					"Norm. citations": 0.1799
+				},
+				"scores": {
+					"Avg. pub. year": 2015.0000,
+					"Avg. citations": 7.0000,
+					"Avg. norm. citations": 0.1799
+				}
+			},
+			{
+				"id": 43,
+				"label": "columbia university",
+				"x": 0.6321,
+				"y": -0.4908,
+				"cluster": 3,
+				"weights": {
+					"Links": 13.0000,
+					"Total link strength": 13.0000,
+					"Documents": 1.0000,
+					"Citations": 26.0000,
+					"Norm. citations": 0.6681
+				},
+				"scores": {
+					"Avg. pub. year": 2015.0000,
+					"Avg. citations": 26.0000,
+					"Avg. norm. citations": 0.6681
+				}
+			},
+			{
+				"id": 44,
+				"label": "comision chilena de energia nuclear",
+				"x": -0.1745,
+				"y": 0.0820,
+				"cluster": 4,
+				"weights": {
+					"Links": 2.0000,
+					"Total link strength": 2.0000,
+					"Documents": 1.0000,
+					"Citations": 37.0000,
+					"Norm. citations": 0.9508
+				},
+				"scores": {
+					"Avg. pub. year": 2015.0000,
+					"Avg. citations": 37.0000,
+					"Avg. norm. citations": 0.9508
+				}
+			},
+			{
+				"id": 45,
+				"label": "complejo hospitalario universitario de toledo",
+				"x": 0.8927,
+				"y": -0.0111,
+				"cluster": 20,
+				"weights": {
+					"Links": 2.0000,
+					"Total link strength": 2.0000,
+					"Documents": 1.0000,
+					"Citations": 44.0000,
+					"Norm. citations": 1.1307
+				},
+				"scores": {
+					"Avg. pub. year": 2015.0000,
+					"Avg. citations": 44.0000,
+					"Avg. norm. citations": 1.1307
+				}
+			},
+			{
+				"id": 46,
+				"label": "connecticut sea grant",
+				"x": -0.7530,
+				"y": -0.3769,
+				"cluster": 18,
+				"weights": {
+					"Links": 4.0000,
+					"Total link strength": 4.0000,
+					"Documents": 1.0000,
+					"Citations": 2.0000,
+					"Norm. citations": 0.0514
+				},
+				"scores": {
+					"Avg. pub. year": 2015.0000,
+					"Avg. citations": 2.0000,
+					"Avg. norm. citations": 0.0514
+				}
+			},
+			{
+				"id": 47,
+				"label": "consejo nacional de investigaciones científicas y técnicas",
+				"x": 0.1723,
+				"y": -0.0588,
+				"cluster": 2,
+				"weights": {
+					"Links": 9.0000,
+					"Total link strength": 11.0000,
+					"Documents": 4.0000,
+					"Citations": 42.0000,
+					"Norm. citations": 1.0793
+				},
+				"scores": {
+					"Avg. pub. year": 2015.0000,
+					"Avg. citations": 10.5000,
+					"Avg. norm. citations": 0.2698
+				}
+			},
+			{
+				"id": 48,
+				"label": "consejo superior de investigaciones científicas",
+				"x": 0.5433,
+				"y": -0.1966,
+				"cluster": 7,
+				"weights": {
+					"Links": 17.0000,
+					"Total link strength": 17.0000,
+					"Documents": 3.0000,
+					"Citations": 355.0000,
+					"Norm. citations": 9.1225
+				},
+				"scores": {
+					"Avg. pub. year": 2015.0000,
+					"Avg. citations": 118.3333,
+					"Avg. norm. citations": 3.0408
+				}
+			},
+			{
+				"id": 49,
+				"label": "cy cergy paris université",
+				"x": 0.1477,
+				"y": 0.5206,
+				"cluster": 12,
+				"weights": {
+					"Links": 4.0000,
+					"Total link strength": 4.0000,
+					"Documents": 1.0000,
+					"Citations": 34.0000,
+					"Norm. citations": 0.8737
+				},
+				"scores": {
+					"Avg. pub. year": 2015.0000,
+					"Avg. citations": 34.0000,
+					"Avg. norm. citations": 0.8737
+				}
+			},
+			{
+				"id": 50,
+				"label": "dalhousie university",
+				"x": 0.1270,
+				"y": 0.0347,
+				"cluster": 2,
+				"weights": {
+					"Links": 3.0000,
+					"Total link strength": 3.0000,
+					"Documents": 1.0000,
+					"Citations": 41.0000,
+					"Norm. citations": 1.0536
+				},
+				"scores": {
+					"Avg. pub. year": 2015.0000,
+					"Avg. citations": 41.0000,
+					"Avg. norm. citations": 1.0536
+				}
+			},
+			{
+				"id": 51,
+				"label": "dana-farber cancer institute",
+				"x": 0.7803,
+				"y": -0.7526,
+				"cluster": 9,
+				"weights": {
+					"Links": 10.0000,
+					"Total link strength": 10.0000,
+					"Documents": 1.0000,
+					"Citations": 13.0000,
+					"Norm. citations": 0.3341
+				},
+				"scores": {
+					"Avg. pub. year": 2015.0000,
+					"Avg. citations": 13.0000,
+					"Avg. norm. citations": 0.3341
+				}
+			},
+			{
+				"id": 52,
+				"label": "delft university of technology",
+				"x": -0.5738,
+				"y": 0.1099,
+				"cluster": 40,
+				"weights": {
+					"Links": 2.0000,
+					"Total link strength": 2.0000,
+					"Documents": 1.0000,
+					"Citations": 78.0000,
+					"Norm. citations": 2.0044
+				},
+				"scores": {
+					"Avg. pub. year": 2015.0000,
+					"Avg. citations": 78.0000,
+					"Avg. norm. citations": 2.0044
+				}
+			},
+			{
+				"id": 53,
+				"label": "department of industrial technology",
+				"x": 0.7548,
+				"y": 1.4612,
+				"cluster": 41,
+				"weights": {
+					"Links": 0.0000,
+					"Total link strength": 0.0000,
+					"Documents": 1.0000,
+					"Citations": 58.0000,
+					"Norm. citations": 1.4904
+				},
+				"scores": {
+					"Avg. pub. year": 2015.0000,
+					"Avg. citations": 58.0000,
+					"Avg. norm. citations": 1.4904
+				}
+			},
+			{
+				"id": 54,
+				"label": "duke university",
+				"x": -0.6036,
+				"y": -0.1704,
+				"cluster": 33,
+				"weights": {
+					"Links": 2.0000,
+					"Total link strength": 2.0000,
+					"Documents": 1.0000,
+					"Citations": 2.0000,
+					"Norm. citations": 0.0514
+				},
+				"scores": {
+					"Avg. pub. year": 2015.0000,
+					"Avg. citations": 2.0000,
+					"Avg. norm. citations": 0.0514
+				}
+			},
+			{
+				"id": 55,
+				"label": "earth island institute",
+				"x": 0.6325,
+				"y": -0.4915,
+				"cluster": 3,
+				"weights": {
+					"Links": 13.0000,
+					"Total link strength": 13.0000,
+					"Documents": 1.0000,
+					"Citations": 26.0000,
+					"Norm. citations": 0.6681
+				},
+				"scores": {
+					"Avg. pub. year": 2015.0000,
+					"Avg. citations": 26.0000,
+					"Avg. norm. citations": 0.6681
+				}
+			},
+			{
+				"id": 56,
+				"label": "florida agricultural and mechanical university",
+				"x": -0.7456,
+				"y": -0.3718,
+				"cluster": 18,
+				"weights": {
+					"Links": 3.0000,
+					"Total link strength": 3.0000,
+					"Documents": 1.0000,
+					"Citations": 88.0000,
+					"Norm. citations": 2.2613
+				},
+				"scores": {
+					"Avg. pub. year": 2015.0000,
+					"Avg. citations": 88.0000,
+					"Avg. norm. citations": 2.2613
+				}
+			},
+			{
+				"id": 57,
+				"label": "florida international university",
+				"x": -0.6201,
+				"y": -0.1118,
+				"cluster": 36,
+				"weights": {
+					"Links": 2.0000,
+					"Total link strength": 2.0000,
+					"Documents": 1.0000,
+					"Citations": 11.0000,
+					"Norm. citations": 0.2827
+				},
+				"scores": {
+					"Avg. pub. year": 2015.0000,
+					"Avg. citations": 11.0000,
+					"Avg. norm. citations": 0.2827
+				}
+			},
+			{
+				"id": 58,
+				"label": "fonctionnement et conduite des systèmes de culture tropicaux et méditerranéens",
+				"x": -0.9856,
+				"y": 0.2984,
+				"cluster": 13,
+				"weights": {
+					"Links": 5.0000,
+					"Total link strength": 5.0000,
+					"Documents": 1.0000,
+					"Citations": 53.0000,
+					"Norm. citations": 1.3619
+				},
+				"scores": {
+					"Avg. pub. year": 2015.0000,
+					"Avg. citations": 53.0000,
+					"Avg. norm. citations": 1.3619
+				}
+			},
+			{
+				"id": 59,
+				"label": "fondazione edmund mach",
+				"x": -0.6356,
+				"y": -1.0424,
+				"cluster": 11,
+				"weights": {
+					"Links": 10.0000,
+					"Total link strength": 10.0000,
+					"Documents": 1.0000,
+					"Citations": 148.0000,
+					"Norm. citations": 3.8032
+				},
+				"scores": {
+					"Avg. pub. year": 2015.0000,
+					"Avg. citations": 148.0000,
+					"Avg. norm. citations": 3.8032
+				}
+			},
+			{
+				"id": 60,
+				"label": "forest institute",
+				"x": -0.5887,
+				"y": 0.0610,
+				"cluster": 34,
+				"weights": {
+					"Links": 2.0000,
+					"Total link strength": 2.0000,
+					"Documents": 1.0000,
+					"Citations": 0.0000,
+					"Norm. citations": 0.0000
+				},
+				"scores": {
+					"Avg. pub. year": 2015.0000,
+					"Avg. citations": 0.0000,
+					"Avg. norm. citations": 0.0000
+				}
+			},
+			{
+				"id": 61,
+				"label": "forestry research institute of sweden",
+				"x": -0.1095,
+				"y": 0.2122,
+				"cluster": 14,
+				"weights": {
+					"Links": 3.0000,
+					"Total link strength": 3.0000,
+					"Documents": 1.0000,
+					"Citations": 36.0000,
+					"Norm. citations": 0.9251
+				},
+				"scores": {
+					"Avg. pub. year": 2015.0000,
+					"Avg. citations": 36.0000,
+					"Avg. norm. citations": 0.9251
+				}
+			},
+			{
+				"id": 62,
+				"label": "fraunhofer chile research foundation",
+				"x": -0.1149,
+				"y": 0.0736,
+				"cluster": 4,
+				"weights": {
+					"Links": 7.0000,
+					"Total link strength": 9.0000,
+					"Documents": 3.0000,
+					"Citations": 57.0000,
+					"Norm. citations": 1.4647
+				},
+				"scores": {
+					"Avg. pub. year": 2015.0000,
+					"Avg. citations": 19.0000,
+					"Avg. norm. citations": 0.4882
+				}
+			},
+			{
+				"id": 63,
+				"label": "fraunhofer institute for molecular biology and applied ecology",
+				"x": -0.1434,
+				"y": 0.0780,
+				"cluster": 4,
+				"weights": {
+					"Links": 4.0000,
+					"Total link strength": 4.0000,
+					"Documents": 1.0000,
+					"Citations": 10.0000,
+					"Norm. citations": 0.2570
+				},
+				"scores": {
+					"Avg. pub. year": 2015.0000,
+					"Avg. citations": 10.0000,
+					"Avg. norm. citations": 0.2570
+				}
+			},
+			{
+				"id": 64,
+				"label": "fundación ciencias exactas y naturales",
+				"x": -0.3913,
+				"y": -0.0159,
+				"cluster": 16,
+				"weights": {
+					"Links": 1.0000,
+					"Total link strength": 1.0000,
+					"Documents": 1.0000,
+					"Citations": 11.0000,
+					"Norm. citations": 0.2827
+				},
+				"scores": {
+					"Avg. pub. year": 2015.0000,
+					"Avg. citations": 11.0000,
+					"Avg. norm. citations": 0.2827
+				}
+			},
+			{
+				"id": 65,
+				"label": "fundación renal",
+				"x": 0.8389,
+				"y": 0.0744,
+				"cluster": 23,
+				"weights": {
+					"Links": 4.0000,
+					"Total link strength": 5.0000,
+					"Documents": 2.0000,
+					"Citations": 22.0000,
+					"Norm. citations": 0.5653
+				},
+				"scores": {
+					"Avg. pub. year": 2015.0000,
+					"Avg. citations": 11.0000,
+					"Avg. norm. citations": 0.2827
+				}
+			},
+			{
+				"id": 66,
+				"label": "fundación valle del lili",
+				"x": -0.6034,
+				"y": 0.0113,
+				"cluster": 32,
+				"weights": {
+					"Links": 2.0000,
+					"Total link strength": 2.0000,
+					"Documents": 1.0000,
+					"Citations": 7.0000,
+					"Norm. citations": 0.1799
+				},
+				"scores": {
+					"Avg. pub. year": 2015.0000,
+					"Avg. citations": 7.0000,
+					"Avg. norm. citations": 0.1799
+				}
+			},
+			{
+				"id": 67,
+				"label": "genethon (france)",
+				"x": 0.7811,
+				"y": -0.7529,
+				"cluster": 9,
+				"weights": {
+					"Links": 10.0000,
+					"Total link strength": 10.0000,
+					"Documents": 1.0000,
+					"Citations": 13.0000,
+					"Norm. citations": 0.3341
+				},
+				"scores": {
+					"Avg. pub. year": 2015.0000,
+					"Avg. citations": 13.0000,
+					"Avg. norm. citations": 0.3341
+				}
+			},
+			{
+				"id": 68,
+				"label": "georgia institute of technology",
+				"x": -0.7574,
+				"y": 0.2269,
+				"cluster": 25,
+				"weights": {
+					"Links": 3.0000,
+					"Total link strength": 3.0000,
+					"Documents": 1.0000,
+					"Citations": 15.0000,
+					"Norm. citations": 0.3855
+				},
+				"scores": {
+					"Avg. pub. year": 2015.0000,
+					"Avg. citations": 15.0000,
+					"Avg. norm. citations": 0.3855
+				}
+			},
+			{
+				"id": 69,
+				"label": "helmholtz-zentrum dresden-rossendorf",
+				"x": -0.4577,
+				"y": -0.4327,
+				"cluster": 26,
+				"weights": {
+					"Links": 3.0000,
+					"Total link strength": 3.0000,
+					"Documents": 1.0000,
+					"Citations": 11.0000,
+					"Norm. citations": 0.2827
+				},
+				"scores": {
+					"Avg. pub. year": 2015.0000,
+					"Avg. citations": 11.0000,
+					"Avg. norm. citations": 0.2827
+				}
+			},
+			{
+				"id": 70,
+				"label": "hospital luis calvo mackenna",
+				"x": 0.7804,
+				"y": -0.7529,
+				"cluster": 9,
+				"weights": {
+					"Links": 10.0000,
+					"Total link strength": 10.0000,
+					"Documents": 1.0000,
+					"Citations": 13.0000,
+					"Norm. citations": 0.3341
+				},
+				"scores": {
+					"Avg. pub. year": 2015.0000,
+					"Avg. citations": 13.0000,
+					"Avg. norm. citations": 0.3341
+				}
+			},
+			{
+				"id": 71,
+				"label": "hospital regional de talca",
+				"x": 0.7814,
+				"y": -0.7533,
+				"cluster": 9,
+				"weights": {
+					"Links": 10.0000,
+					"Total link strength": 10.0000,
+					"Documents": 1.0000,
+					"Citations": 13.0000,
+					"Norm. citations": 0.3341
+				},
+				"scores": {
+					"Avg. pub. year": 2015.0000,
+					"Avg. citations": 13.0000,
+					"Avg. norm. citations": 0.3341
+				}
+			},
+			{
+				"id": 72,
+				"label": "hospital san pedro de alcántara",
+				"x": 0.8260,
+				"y": -0.0563,
+				"cluster": 1,
+				"weights": {
+					"Links": 2.0000,
+					"Total link strength": 2.0000,
+					"Documents": 1.0000,
+					"Citations": 21.0000,
+					"Norm. citations": 0.5396
+				},
+				"scores": {
+					"Avg. pub. year": 2015.0000,
+					"Avg. citations": 21.0000,
+					"Avg. norm. citations": 0.5396
+				}
+			},
+			{
+				"id": 73,
+				"label": "hospital universitari arnau de vilanova",
+				"x": 0.4326,
+				"y": -0.2228,
+				"cluster": 8,
+				"weights": {
+					"Links": 9.0000,
+					"Total link strength": 9.0000,
+					"Documents": 1.0000,
+					"Citations": 18.0000,
+					"Norm. citations": 0.4625
+				},
+				"scores": {
+					"Avg. pub. year": 2015.0000,
+					"Avg. citations": 18.0000,
+					"Avg. norm. citations": 0.4625
+				}
+			},
+			{
+				"id": 74,
+				"label": "hospital universitario de cabueñes",
+				"x": 0.5993,
+				"y": -0.1726,
+				"cluster": 7,
+				"weights": {
+					"Links": 3.0000,
+					"Total link strength": 3.0000,
+					"Documents": 1.0000,
+					"Citations": 52.0000,
+					"Norm. citations": 1.3362
+				},
+				"scores": {
+					"Avg. pub. year": 2015.0000,
+					"Avg. citations": 52.0000,
+					"Avg. norm. citations": 1.3362
+				}
+			},
+			{
+				"id": 75,
+				"label": "hospital universitario puerta de hierro majadahonda",
+				"x": 0.8446,
+				"y": 0.0755,
+				"cluster": 23,
+				"weights": {
+					"Links": 3.0000,
+					"Total link strength": 3.0000,
+					"Documents": 1.0000,
+					"Citations": 21.0000,
+					"Norm. citations": 0.5396
+				},
+				"scores": {
+					"Avg. pub. year": 2015.0000,
+					"Avg. citations": 21.0000,
+					"Avg. norm. citations": 0.5396
+				}
+			},
+			{
+				"id": 76,
+				"label": "hospital virgen de la luz",
+				"x": 0.9053,
+				"y": -0.0079,
+				"cluster": 20,
+				"weights": {
+					"Links": 3.0000,
+					"Total link strength": 5.0000,
+					"Documents": 2.0000,
+					"Citations": 194.0000,
+					"Norm. citations": 4.9852
+				},
+				"scores": {
+					"Avg. pub. year": 2015.0000,
+					"Avg. citations": 97.0000,
+					"Avg. norm. citations": 2.4926
+				}
+			},
+			{
+				"id": 77,
+				"label": "hôpital européen georges-pompidou",
+				"x": -0.0595,
+				"y": 1.6076,
+				"cluster": 6,
+				"weights": {
+					"Links": 11.0000,
+					"Total link strength": 11.0000,
+					"Documents": 1.0000,
+					"Citations": 537.0000,
+					"Norm. citations": 13.7993
+				},
+				"scores": {
+					"Avg. pub. year": 2015.0000,
+					"Avg. citations": 537.0000,
+					"Avg. norm. citations": 13.7993
+				}
+			},
+			{
+				"id": 78,
+				"label": "icahn school of medicine at mount sinai",
+				"x": 0.4644,
+				"y": -0.1682,
+				"cluster": 7,
+				"weights": {
+					"Links": 9.0000,
+					"Total link strength": 9.0000,
+					"Documents": 1.0000,
+					"Citations": 244.0000,
+					"Norm. citations": 6.2701
+				},
+				"scores": {
+					"Avg. pub. year": 2015.0000,
+					"Avg. citations": 244.0000,
+					"Avg. norm. citations": 6.2701
+				}
+			},
+			{
+				"id": 79,
+				"label": "indian institute of technology kanpur",
+				"x": 0.2025,
+				"y": -1.6307,
+				"cluster": 42,
+				"weights": {
+					"Links": 0.0000,
+					"Total link strength": 0.0000,
+					"Documents": 1.0000,
+					"Citations": 10.0000,
+					"Norm. citations": 0.2570
+				},
+				"scores": {
+					"Avg. pub. year": 2015.0000,
+					"Avg. citations": 10.0000,
+					"Avg. norm. citations": 0.2570
+				}
+			},
+			{
+				"id": 80,
+				"label": "indian institute of technology kharagpur",
+				"x": -0.3648,
+				"y": -0.0804,
+				"cluster": 43,
+				"weights": {
+					"Links": 1.0000,
+					"Total link strength": 1.0000,
+					"Documents": 1.0000,
+					"Citations": 18.0000,
+					"Norm. citations": 0.4625
+				},
+				"scores": {
+					"Avg. pub. year": 2015.0000,
+					"Avg. citations": 18.0000,
+					"Avg. norm. citations": 0.4625
+				}
+			},
+			{
+				"id": 81,
+				"label": "inserm",
+				"x": -0.0600,
+				"y": 1.6068,
+				"cluster": 6,
+				"weights": {
+					"Links": 11.0000,
+					"Total link strength": 11.0000,
+					"Documents": 1.0000,
+					"Citations": 537.0000,
+					"Norm. citations": 13.7993
+				},
+				"scores": {
+					"Avg. pub. year": 2015.0000,
+					"Avg. citations": 537.0000,
+					"Avg. norm. citations": 13.7993
+				}
+			},
+			{
+				"id": 82,
+				"label": "institut agro montpellier",
+				"x": -0.9821,
+				"y": 0.2966,
+				"cluster": 13,
+				"weights": {
+					"Links": 8.0000,
+					"Total link strength": 9.0000,
+					"Documents": 2.0000,
+					"Citations": 55.0000,
+					"Norm. citations": 1.4133
+				},
+				"scores": {
+					"Avg. pub. year": 2015.0000,
+					"Avg. citations": 27.5000,
+					"Avg. norm. citations": 0.7067
+				}
+			},
+			{
+				"id": 83,
+				"label": "institut für forensische genetik",
+				"x": -0.8407,
+				"y": -0.1419,
+				"cluster": 27,
+				"weights": {
+					"Links": 3.0000,
+					"Total link strength": 3.0000,
+					"Documents": 1.0000,
+					"Citations": 50.0000,
+					"Norm. citations": 1.2849
+				},
+				"scores": {
+					"Avg. pub. year": 2015.0000,
+					"Avg. citations": 50.0000,
+					"Avg. norm. citations": 1.2849
+				}
+			},
+			{
+				"id": 84,
+				"label": "institut universitaire en santé mentale de québec",
+				"x": -0.2869,
+				"y": 0.3467,
+				"cluster": 14,
+				"weights": {
+					"Links": 3.0000,
+					"Total link strength": 4.0000,
+					"Documents": 2.0000,
+					"Citations": 8.0000,
+					"Norm. citations": 0.2056
+				},
+				"scores": {
+					"Avg. pub. year": 2015.0000,
+					"Avg. citations": 4.0000,
+					"Avg. norm. citations": 0.1028
+				}
+			},
+			{
+				"id": 85,
+				"label": "institute for research and technology in food and agriculture",
+				"x": 0.4326,
+				"y": -0.2232,
+				"cluster": 8,
+				"weights": {
+					"Links": 9.0000,
+					"Total link strength": 9.0000,
+					"Documents": 1.0000,
+					"Citations": 18.0000,
+					"Norm. citations": 0.4625
+				},
+				"scores": {
+					"Avg. pub. year": 2015.0000,
+					"Avg. citations": 18.0000,
+					"Avg. norm. citations": 0.4625
+				}
+			},
+			{
+				"id": 86,
+				"label": "institute of intelligent systems for automation",
+				"x": -0.4597,
+				"y": -0.2270,
+				"cluster": 28,
+				"weights": {
+					"Links": 2.0000,
+					"Total link strength": 2.0000,
+					"Documents": 1.0000,
+					"Citations": 15.0000,
+					"Norm. citations": 0.3855
+				},
+				"scores": {
+					"Avg. pub. year": 2015.0000,
+					"Avg. citations": 15.0000,
+					"Avg. norm. citations": 0.3855
+				}
+			},
+			{
+				"id": 87,
+				"label": "institute of social and preventive medicine",
+				"x": 0.4478,
+				"y": 0.5323,
+				"cluster": 5,
+				"weights": {
+					"Links": 3.0000,
+					"Total link strength": 3.0000,
+					"Documents": 1.0000,
+					"Citations": 110.0000,
+					"Norm. citations": 2.8267
+				},
+				"scores": {
+					"Avg. pub. year": 2015.0000,
+					"Avg. citations": 110.0000,
+					"Avg. norm. citations": 2.8267
+				}
+			},
+			{
+				"id": 88,
+				"label": "institute on taxation and economic policy",
+				"x": -0.9784,
+				"y": 0.2949,
+				"cluster": 13,
+				"weights": {
+					"Links": 4.0000,
+					"Total link strength": 4.0000,
+					"Documents": 1.0000,
+					"Citations": 2.0000,
+					"Norm. citations": 0.0514
+				},
+				"scores": {
+					"Avg. pub. year": 2015.0000,
+					"Avg. citations": 2.0000,
+					"Avg. norm. citations": 0.0514
+				}
+			},
+			{
+				"id": 89,
+				"label": "instituto de investigaciones agropecuarias",
+				"x": -0.2386,
+				"y": 0.2952,
+				"cluster": 14,
+				"weights": {
+					"Links": 4.0000,
+					"Total link strength": 4.0000,
+					"Documents": 1.0000,
+					"Citations": 49.0000,
+					"Norm. citations": 1.2592
+				},
+				"scores": {
+					"Avg. pub. year": 2015.0000,
+					"Avg. citations": 49.0000,
+					"Avg. norm. citations": 1.2592
+				}
+			},
+			{
+				"id": 90,
+				"label": "instituto de investigaciones en ciencias de la salud",
+				"x": 0.1566,
+				"y": -0.0339,
+				"cluster": 2,
+				"weights": {
+					"Links": 3.0000,
+					"Total link strength": 3.0000,
+					"Documents": 1.0000,
+					"Citations": 9.0000,
+					"Norm. citations": 0.2313
+				},
+				"scores": {
+					"Avg. pub. year": 2015.0000,
+					"Avg. citations": 9.0000,
+					"Avg. norm. citations": 0.2313
+				}
+			},
+			{
+				"id": 91,
+				"label": "instituto de investigación biosanitaria de granada",
+				"x": 0.8879,
+				"y": -0.0649,
+				"cluster": 1,
+				"weights": {
+					"Links": 2.0000,
+					"Total link strength": 2.0000,
+					"Documents": 1.0000,
+					"Citations": 15.0000,
+					"Norm. citations": 0.3855
+				},
+				"scores": {
+					"Avg. pub. year": 2015.0000,
+					"Avg. citations": 15.0000,
+					"Avg. norm. citations": 0.3855
+				}
+			},
+			{
+				"id": 92,
+				"label": "instituto de productos lácteos de asturias",
+				"x": 0.5993,
+				"y": -0.1725,
+				"cluster": 7,
+				"weights": {
+					"Links": 3.0000,
+					"Total link strength": 3.0000,
+					"Documents": 1.0000,
+					"Citations": 52.0000,
+					"Norm. citations": 1.3362
+				},
+				"scores": {
+					"Avg. pub. year": 2015.0000,
+					"Avg. citations": 52.0000,
+					"Avg. norm. citations": 1.3362
+				}
+			},
+			{
+				"id": 93,
+				"label": "instituto de química y fisicoquímica biológicas",
+				"x": 0.5936,
+				"y": -0.0807,
+				"cluster": 15,
+				"weights": {
+					"Links": 8.0000,
+					"Total link strength": 8.0000,
+					"Documents": 1.0000,
+					"Citations": 61.0000,
+					"Norm. citations": 1.5675
+				},
+				"scores": {
+					"Avg. pub. year": 2015.0000,
+					"Avg. citations": 61.0000,
+					"Avg. norm. citations": 1.5675
+				}
+			},
+			{
+				"id": 94,
+				"label": "instituto de salud carlos iii",
+				"x": 0.9052,
+				"y": -0.0548,
+				"cluster": 1,
+				"weights": {
+					"Links": 6.0000,
+					"Total link strength": 6.0000,
+					"Documents": 1.0000,
+					"Citations": 49.0000,
+					"Norm. citations": 1.2592
+				},
+				"scores": {
+					"Avg. pub. year": 2015.0000,
+					"Avg. citations": 49.0000,
+					"Avg. norm. citations": 1.2592
+				}
+			},
+			{
+				"id": 95,
+				"label": "instituto do câncer do estado de são paulo",
+				"x": 0.6524,
+				"y": 0.5210,
+				"cluster": 17,
+				"weights": {
+					"Links": 4.0000,
+					"Total link strength": 4.0000,
+					"Documents": 1.0000,
+					"Citations": 112.0000,
+					"Norm. citations": 2.8781
+				},
+				"scores": {
+					"Avg. pub. year": 2015.0000,
+					"Avg. citations": 112.0000,
+					"Avg. norm. citations": 2.8781
+				}
+			},
+			{
+				"id": 96,
+				"label": "instituto federal de educação",
+				"x": 0.4501,
+				"y": 0.5132,
+				"cluster": 5,
+				"weights": {
+					"Links": 2.0000,
+					"Total link strength": 2.0000,
+					"Documents": 1.0000,
+					"Citations": 4.0000,
+					"Norm. citations": 0.1028
+				},
+				"scores": {
+					"Avg. pub. year": 2015.0000,
+					"Avg. citations": 4.0000,
+					"Avg. norm. citations": 0.1028
+				}
+			},
+			{
+				"id": 97,
+				"label": "instituto nacional de investigación agropecuaria",
+				"x": -0.2386,
+				"y": 0.2951,
+				"cluster": 14,
+				"weights": {
+					"Links": 4.0000,
+					"Total link strength": 4.0000,
+					"Documents": 1.0000,
+					"Citations": 49.0000,
+					"Norm. citations": 1.2592
+				},
+				"scores": {
+					"Avg. pub. year": 2015.0000,
+					"Avg. citations": 49.0000,
+					"Avg. norm. citations": 1.2592
+				}
+			},
+			{
+				"id": 98,
+				"label": "instituto politécnico nacional",
+				"x": -0.3825,
+				"y": -0.0999,
+				"cluster": 16,
+				"weights": {
+					"Links": 1.0000,
+					"Total link strength": 1.0000,
+					"Documents": 1.0000,
+					"Citations": 1.0000,
+					"Norm. citations": 0.0257
+				},
+				"scores": {
+					"Avg. pub. year": 2015.0000,
+					"Avg. citations": 1.0000,
+					"Avg. norm. citations": 0.0257
+				}
+			},
+			{
+				"id": 99,
+				"label": "instituto tecnológico autónomo de méxico",
+				"x": 0.6324,
+				"y": -0.4918,
+				"cluster": 3,
+				"weights": {
+					"Links": 13.0000,
+					"Total link strength": 13.0000,
+					"Documents": 1.0000,
+					"Citations": 26.0000,
+					"Norm. citations": 0.6681
+				},
+				"scores": {
+					"Avg. pub. year": 2015.0000,
+					"Avg. citations": 26.0000,
+					"Avg. norm. citations": 0.6681
+				}
+			},
+			{
+				"id": 100,
+				"label": "johannes gutenberg university mainz",
+				"x": -0.0592,
+				"y": 1.6081,
+				"cluster": 6,
+				"weights": {
+					"Links": 11.0000,
+					"Total link strength": 11.0000,
+					"Documents": 1.0000,
+					"Citations": 537.0000,
+					"Norm. citations": 13.7993
+				},
+				"scores": {
+					"Avg. pub. year": 2015.0000,
+					"Avg. citations": 537.0000,
+					"Avg. norm. citations": 13.7993
+				}
+			},
+			{
+				"id": 101,
+				"label": "junta de andalucía",
+				"x": 0.8970,
+				"y": -0.0602,
+				"cluster": 1,
+				"weights": {
+					"Links": 8.0000,
+					"Total link strength": 8.0000,
+					"Documents": 2.0000,
+					"Citations": 64.0000,
+					"Norm. citations": 1.6446
+				},
+				"scores": {
+					"Avg. pub. year": 2015.0000,
+					"Avg. citations": 32.0000,
+					"Avg. norm. citations": 0.8223
+				}
+			},
+			{
+				"id": 102,
+				"label": "kansas state university",
+				"x": -0.2423,
+				"y": 0.2938,
+				"cluster": 14,
+				"weights": {
+					"Links": 5.0000,
+					"Total link strength": 6.0000,
+					"Documents": 2.0000,
+					"Citations": 50.0000,
+					"Norm. citations": 1.2849
+				},
+				"scores": {
+					"Avg. pub. year": 2015.0000,
+					"Avg. citations": 25.0000,
+					"Avg. norm. citations": 0.6424
+				}
+			},
+			{
+				"id": 103,
+				"label": "king saud university",
+				"x": -0.4830,
+				"y": 0.5867,
+				"cluster": 10,
+				"weights": {
+					"Links": 10.0000,
+					"Total link strength": 10.0000,
+					"Documents": 1.0000,
+					"Citations": 116.0000,
+					"Norm. citations": 2.9809
+				},
+				"scores": {
+					"Avg. pub. year": 2015.0000,
+					"Avg. citations": 116.0000,
+					"Avg. norm. citations": 2.9809
+				}
+			},
+			{
+				"id": 104,
+				"label": "klinikum darmstadt",
+				"x": -0.0597,
+				"y": 1.6077,
+				"cluster": 6,
+				"weights": {
+					"Links": 11.0000,
+					"Total link strength": 11.0000,
+					"Documents": 1.0000,
+					"Citations": 537.0000,
+					"Norm. citations": 13.7993
+				},
+				"scores": {
+					"Avg. pub. year": 2015.0000,
+					"Avg. citations": 537.0000,
+					"Avg. norm. citations": 13.7993
+				}
+			},
+			{
+				"id": 105,
+				"label": "ku leuven",
+				"x": -0.0967,
+				"y": -0.1033,
+				"cluster": 21,
+				"weights": {
+					"Links": 4.0000,
+					"Total link strength": 4.0000,
+					"Documents": 1.0000,
+					"Citations": 335.0000,
+					"Norm. citations": 8.6085
+				},
+				"scores": {
+					"Avg. pub. year": 2015.0000,
+					"Avg. citations": 335.0000,
+					"Avg. norm. citations": 8.6085
+				}
+			},
+			{
+				"id": 106,
+				"label": "kyoto university",
+				"x": -0.4827,
+				"y": 0.5870,
+				"cluster": 10,
+				"weights": {
+					"Links": 10.0000,
+					"Total link strength": 10.0000,
+					"Documents": 1.0000,
+					"Citations": 116.0000,
+					"Norm. citations": 2.9809
+				},
+				"scores": {
+					"Avg. pub. year": 2015.0000,
+					"Avg. citations": 116.0000,
+					"Avg. norm. citations": 2.9809
+				}
+			},
+			{
+				"id": 107,
+				"label": "laboratoire de physique théorique",
+				"x": -0.5621,
+				"y": -0.5319,
+				"cluster": 22,
+				"weights": {
+					"Links": 3.0000,
+					"Total link strength": 3.0000,
+					"Documents": 1.0000,
+					"Citations": 70.0000,
+					"Norm. citations": 1.7988
+				},
+				"scores": {
+					"Avg. pub. year": 2015.0000,
+					"Avg. citations": 70.0000,
+					"Avg. norm. citations": 1.7988
+				}
+			},
+			{
+				"id": 108,
+				"label": "laboratoire informatique d'avignon",
+				"x": -0.9784,
+				"y": 0.2950,
+				"cluster": 13,
+				"weights": {
+					"Links": 4.0000,
+					"Total link strength": 4.0000,
+					"Documents": 1.0000,
+					"Citations": 2.0000,
+					"Norm. citations": 0.0514
+				},
+				"scores": {
+					"Avg. pub. year": 2015.0000,
+					"Avg. citations": 2.0000,
+					"Avg. norm. citations": 0.0514
+				}
+			},
+			{
+				"id": 109,
+				"label": "laboratoire interdisciplinaire des environnements continentaux",
+				"x": -0.5625,
+				"y": -0.5321,
+				"cluster": 22,
+				"weights": {
+					"Links": 3.0000,
+					"Total link strength": 3.0000,
+					"Documents": 1.0000,
+					"Citations": 11.0000,
+					"Norm. citations": 0.2827
+				},
+				"scores": {
+					"Avg. pub. year": 2015.0000,
+					"Avg. citations": 11.0000,
+					"Avg. norm. citations": 0.2827
+				}
+			},
+			{
+				"id": 110,
+				"label": "laboratório nacional de ciência e tecnologia do bioetanol",
+				"x": 0.6525,
+				"y": 0.5207,
+				"cluster": 17,
+				"weights": {
+					"Links": 4.0000,
+					"Total link strength": 4.0000,
+					"Documents": 1.0000,
+					"Citations": 112.0000,
+					"Norm. citations": 2.8781
+				},
+				"scores": {
+					"Avg. pub. year": 2015.0000,
+					"Avg. citations": 112.0000,
+					"Avg. norm. citations": 2.8781
+				}
+			},
+			{
+				"id": 111,
+				"label": "lanzhou jiaotong university",
+				"x": -0.3700,
+				"y": -0.0630,
+				"cluster": 44,
+				"weights": {
+					"Links": 1.0000,
+					"Total link strength": 1.0000,
+					"Documents": 1.0000,
+					"Citations": 13.0000,
+					"Norm. citations": 0.3341
+				},
+				"scores": {
+					"Avg. pub. year": 2015.0000,
+					"Avg. citations": 13.0000,
+					"Avg. norm. citations": 0.3341
+				}
+			},
+			{
+				"id": 112,
+				"label": "leo pharma (denmark)",
+				"x": -0.0596,
+				"y": 1.6085,
+				"cluster": 6,
+				"weights": {
+					"Links": 11.0000,
+					"Total link strength": 11.0000,
+					"Documents": 1.0000,
+					"Citations": 537.0000,
+					"Norm. citations": 13.7993
+				},
+				"scores": {
+					"Avg. pub. year": 2015.0000,
+					"Avg. citations": 537.0000,
+					"Avg. norm. citations": 13.7993
+				}
+			},
+			{
+				"id": 113,
+				"label": "london metropolitan university",
+				"x": 0.3649,
+				"y": 0.4512,
+				"cluster": 5,
+				"weights": {
+					"Links": 2.0000,
+					"Total link strength": 2.0000,
+					"Documents": 1.0000,
+					"Citations": 5.0000,
+					"Norm. citations": 0.1285
+				},
+				"scores": {
+					"Avg. pub. year": 2015.0000,
+					"Avg. citations": 5.0000,
+					"Avg. norm. citations": 0.1285
+				}
+			},
+			{
+				"id": 114,
+				"label": "manchester academic health science centre",
+				"x": -0.8541,
+				"y": -0.0200,
+				"cluster": 29,
+				"weights": {
+					"Links": 3.0000,
+					"Total link strength": 3.0000,
+					"Documents": 1.0000,
+					"Citations": 63.0000,
+					"Norm. citations": 1.6189
+				},
+				"scores": {
+					"Avg. pub. year": 2015.0000,
+					"Avg. citations": 63.0000,
+					"Avg. norm. citations": 1.6189
+				}
+			},
+			{
+				"id": 115,
+				"label": "marmara university",
+				"x": 0.7809,
+				"y": -0.7535,
+				"cluster": 9,
+				"weights": {
+					"Links": 10.0000,
+					"Total link strength": 10.0000,
+					"Documents": 1.0000,
+					"Citations": 13.0000,
+					"Norm. citations": 0.3341
+				},
+				"scores": {
+					"Avg. pub. year": 2015.0000,
+					"Avg. citations": 13.0000,
+					"Avg. norm. citations": 0.3341
+				}
+			},
+			{
+				"id": 116,
+				"label": "mexican social security institute",
+				"x": 0.5936,
+				"y": -0.0808,
+				"cluster": 15,
+				"weights": {
+					"Links": 8.0000,
+					"Total link strength": 8.0000,
+					"Documents": 1.0000,
+					"Citations": 61.0000,
+					"Norm. citations": 1.5675
+				},
+				"scores": {
+					"Avg. pub. year": 2015.0000,
+					"Avg. citations": 61.0000,
+					"Avg. norm. citations": 1.5675
+				}
+			},
+			{
+				"id": 117,
+				"label": "meyer (china)",
+				"x": -0.0597,
+				"y": 1.6084,
+				"cluster": 6,
+				"weights": {
+					"Links": 11.0000,
+					"Total link strength": 11.0000,
+					"Documents": 1.0000,
+					"Citations": 537.0000,
+					"Norm. citations": 13.7993
+				},
+				"scores": {
+					"Avg. pub. year": 2015.0000,
+					"Avg. citations": 537.0000,
+					"Avg. norm. citations": 13.7993
+				}
+			},
+			{
+				"id": 118,
+				"label": "michigan state university",
+				"x": -0.6344,
+				"y": -1.0377,
+				"cluster": 11,
+				"weights": {
+					"Links": 10.0000,
+					"Total link strength": 11.0000,
+					"Documents": 2.0000,
+					"Citations": 242.0000,
+					"Norm. citations": 6.2187
+				},
+				"scores": {
+					"Avg. pub. year": 2015.0000,
+					"Avg. citations": 121.0000,
+					"Avg. norm. citations": 3.1093
+				}
+			},
+			{
+				"id": 119,
+				"label": "museo nacional de ciencias naturales",
+				"x": 0.2945,
+				"y": 0.2517,
+				"cluster": 2,
+				"weights": {
+					"Links": 2.0000,
+					"Total link strength": 2.0000,
+					"Documents": 1.0000,
+					"Citations": 7.0000,
+					"Norm. citations": 0.1799
+				},
+				"scores": {
+					"Avg. pub. year": 2015.0000,
+					"Avg. citations": 7.0000,
+					"Avg. norm. citations": 0.1799
+				}
+			},
+			{
+				"id": 120,
+				"label": "national university of rosario",
+				"x": -0.3919,
+				"y": -0.0793,
+				"cluster": 45,
+				"weights": {
+					"Links": 1.0000,
+					"Total link strength": 1.0000,
+					"Documents": 1.0000,
+					"Citations": 31.0000,
+					"Norm. citations": 0.7966
+				},
+				"scores": {
+					"Avg. pub. year": 2015.0000,
+					"Avg. citations": 31.0000,
+					"Avg. norm. citations": 0.7966
+				}
+			},
+			{
+				"id": 121,
+				"label": "national university of san juan",
+				"x": 0.1091,
+				"y": -0.0694,
+				"cluster": 2,
+				"weights": {
+					"Links": 2.0000,
+					"Total link strength": 2.0000,
+					"Documents": 1.0000,
+					"Citations": 71.0000,
+					"Norm. citations": 1.8245
+				},
+				"scores": {
+					"Avg. pub. year": 2015.0000,
+					"Avg. citations": 71.0000,
+					"Avg. norm. citations": 1.8245
+				}
+			},
+			{
+				"id": 122,
+				"label": "national university of san luis",
+				"x": 0.1233,
+				"y": 0.0292,
+				"cluster": 2,
+				"weights": {
+					"Links": 2.0000,
+					"Total link strength": 2.0000,
+					"Documents": 1.0000,
+					"Citations": 2.0000,
+					"Norm. citations": 0.0514
+				},
+				"scores": {
+					"Avg. pub. year": 2015.0000,
+					"Avg. citations": 2.0000,
+					"Avg. norm. citations": 0.0514
+				}
+			},
+			{
+				"id": 123,
+				"label": "national university of tucumán",
+				"x": 0.1232,
+				"y": -0.0669,
+				"cluster": 2,
+				"weights": {
+					"Links": 3.0000,
+					"Total link strength": 4.0000,
+					"Documents": 2.0000,
+					"Citations": 38.0000,
+					"Norm. citations": 0.9765
+				},
+				"scores": {
+					"Avg. pub. year": 2015.0000,
+					"Avg. citations": 19.0000,
+					"Avg. norm. citations": 0.4882
+				}
+			},
+			{
+				"id": 124,
+				"label": "nephrologisches zentrum goettingen",
+				"x": 0.2763,
+				"y": 0.5170,
+				"cluster": 12,
+				"weights": {
+					"Links": 3.0000,
+					"Total link strength": 3.0000,
+					"Documents": 1.0000,
+					"Citations": 6.0000,
+					"Norm. citations": 0.1542
+				},
+				"scores": {
+					"Avg. pub. year": 2015.0000,
+					"Avg. citations": 6.0000,
+					"Avg. norm. citations": 0.1542
+				}
+			},
+			{
+				"id": 125,
+				"label": "niigata university",
+				"x": 0.7806,
+				"y": -0.7534,
+				"cluster": 9,
+				"weights": {
+					"Links": 10.0000,
+					"Total link strength": 10.0000,
+					"Documents": 1.0000,
+					"Citations": 13.0000,
+					"Norm. citations": 0.3341
+				},
+				"scores": {
+					"Avg. pub. year": 2015.0000,
+					"Avg. citations": 13.0000,
+					"Avg. norm. citations": 0.3341
+				}
+			},
+			{
+				"id": 126,
+				"label": "pennsylvania state university",
+				"x": -0.4090,
+				"y": -0.1009,
+				"cluster": 46,
+				"weights": {
+					"Links": 1.0000,
+					"Total link strength": 1.0000,
+					"Documents": 1.0000,
+					"Citations": 2.0000,
+					"Norm. citations": 0.0514
+				},
+				"scores": {
+					"Avg. pub. year": 2015.0000,
+					"Avg. citations": 2.0000,
+					"Avg. norm. citations": 0.0514
+				}
+			},
+			{
+				"id": 127,
+				"label": "philipps university of marburg",
+				"x": -0.8407,
+				"y": -0.1419,
+				"cluster": 27,
+				"weights": {
+					"Links": 3.0000,
+					"Total link strength": 3.0000,
+					"Documents": 1.0000,
+					"Citations": 50.0000,
+					"Norm. citations": 1.2849
+				},
+				"scores": {
+					"Avg. pub. year": 2015.0000,
+					"Avg. citations": 50.0000,
+					"Avg. norm. citations": 1.2849
+				}
+			},
+			{
+				"id": 128,
+				"label": "pierre fabre (germany)",
+				"x": -0.9778,
+				"y": 0.2945,
+				"cluster": 13,
+				"weights": {
+					"Links": 4.0000,
+					"Total link strength": 4.0000,
+					"Documents": 1.0000,
+					"Citations": 2.0000,
+					"Norm. citations": 0.0514
+				},
+				"scores": {
+					"Avg. pub. year": 2015.0000,
+					"Avg. citations": 2.0000,
+					"Avg. norm. citations": 0.0514
+				}
+			},
+			{
+				"id": 129,
+				"label": "plant & food research",
+				"x": 0.4329,
+				"y": -0.2223,
+				"cluster": 8,
+				"weights": {
+					"Links": 9.0000,
+					"Total link strength": 9.0000,
+					"Documents": 1.0000,
+					"Citations": 18.0000,
+					"Norm. citations": 0.4625
+				},
+				"scores": {
+					"Avg. pub. year": 2015.0000,
+					"Avg. citations": 18.0000,
+					"Avg. norm. citations": 0.4625
+				}
+			},
+			{
+				"id": 130,
+				"label": "pontifical catholic university of peru",
+				"x": 0.6336,
+				"y": -0.4904,
+				"cluster": 3,
+				"weights": {
+					"Links": 13.0000,
+					"Total link strength": 13.0000,
+					"Documents": 1.0000,
+					"Citations": 26.0000,
+					"Norm. citations": 0.6681
+				},
+				"scores": {
+					"Avg. pub. year": 2015.0000,
+					"Avg. citations": 26.0000,
+					"Avg. norm. citations": 0.6681
+				}
+			},
+			{
+				"id": 131,
+				"label": "pontificia universidad catolica de chile",
+				"x": -0.0585,
+				"y": 0.0648,
+				"cluster": 4,
+				"weights": {
+					"Links": 6.0000,
+					"Total link strength": 7.0000,
+					"Documents": 2.0000,
+					"Citations": 34.0000,
+					"Norm. citations": 0.8737
+				},
+				"scores": {
+					"Avg. pub. year": 2015.0000,
+					"Avg. citations": 17.0000,
+					"Avg. norm. citations": 0.4369
+				}
+			},
+			{
+				"id": 132,
+				"label": "pontifícia universidade católica de campinas",
+				"x": 0.6045,
+				"y": 0.4606,
+				"cluster": 17,
+				"weights": {
+					"Links": 4.0000,
+					"Total link strength": 4.0000,
+					"Documents": 1.0000,
+					"Citations": 10.0000,
+					"Norm. citations": 0.2570
+				},
+				"scores": {
+					"Avg. pub. year": 2015.0000,
+					"Avg. citations": 10.0000,
+					"Avg. norm. citations": 0.2570
+				}
+			},
+			{
+				"id": 133,
+				"label": "pontifícia universidade católica de são paulo",
+				"x": 0.6044,
+				"y": 0.4606,
+				"cluster": 17,
+				"weights": {
+					"Links": 4.0000,
+					"Total link strength": 4.0000,
+					"Documents": 1.0000,
+					"Citations": 10.0000,
+					"Norm. citations": 0.2570
+				},
+				"scores": {
+					"Avg. pub. year": 2015.0000,
+					"Avg. citations": 10.0000,
+					"Avg. norm. citations": 0.2570
+				}
+			},
+			{
+				"id": 134,
+				"label": "purdue university west lafayette",
+				"x": -0.4831,
+				"y": 0.5865,
+				"cluster": 10,
+				"weights": {
+					"Links": 10.0000,
+					"Total link strength": 10.0000,
+					"Documents": 1.0000,
+					"Citations": 116.0000,
+					"Norm. citations": 2.9809
+				},
+				"scores": {
+					"Avg. pub. year": 2015.0000,
+					"Avg. citations": 116.0000,
+					"Avg. norm. citations": 2.9809
+				}
+			},
+			{
+				"id": 135,
+				"label": "queensland university of technology",
+				"x": 0.4427,
+				"y": -0.2011,
+				"cluster": 8,
+				"weights": {
+					"Links": 11.0000,
+					"Total link strength": 16.0000,
+					"Documents": 5.0000,
+					"Citations": 171.0000,
+					"Norm. citations": 4.3942
+				},
+				"scores": {
+					"Avg. pub. year": 2015.0000,
+					"Avg. citations": 34.2000,
+					"Avg. norm. citations": 0.8788
+				}
+			},
+			{
+				"id": 136,
+				"label": "reykjavík university",
+				"x": 0.8263,
+				"y": -0.0564,
+				"cluster": 1,
+				"weights": {
+					"Links": 2.0000,
+					"Total link strength": 2.0000,
+					"Documents": 1.0000,
+					"Citations": 22.0000,
+					"Norm. citations": 0.5653
+				},
+				"scores": {
+					"Avg. pub. year": 2015.0000,
+					"Avg. citations": 22.0000,
+					"Avg. norm. citations": 0.5653
+				}
+			},
+			{
+				"id": 137,
+				"label": "rutgers",
+				"x": -0.1020,
+				"y": -0.1048,
+				"cluster": 21,
+				"weights": {
+					"Links": 5.0000,
+					"Total link strength": 6.0000,
+					"Documents": 2.0000,
+					"Citations": 349.0000,
+					"Norm. citations": 8.9683
+				},
+				"scores": {
+					"Avg. pub. year": 2015.0000,
+					"Avg. citations": 174.5000,
+					"Avg. norm. citations": 4.4841
+				}
+			},
+			{
+				"id": 138,
+				"label": "rwth aachen university",
+				"x": -0.1434,
+				"y": 0.0779,
+				"cluster": 4,
+				"weights": {
+					"Links": 4.0000,
+					"Total link strength": 4.0000,
+					"Documents": 1.0000,
+					"Citations": 10.0000,
+					"Norm. citations": 0.2570
+				},
+				"scores": {
+					"Avg. pub. year": 2015.0000,
+					"Avg. citations": 10.0000,
+					"Avg. norm. citations": 0.2570
+				}
+			},
+			{
+				"id": 139,
+				"label": "shanghai institutes for biological sciences",
+				"x": -0.4824,
+				"y": 0.5870,
+				"cluster": 10,
+				"weights": {
+					"Links": 10.0000,
+					"Total link strength": 10.0000,
+					"Documents": 1.0000,
+					"Citations": 116.0000,
+					"Norm. citations": 2.9809
+				},
+				"scores": {
+					"Avg. pub. year": 2015.0000,
+					"Avg. citations": 116.0000,
+					"Avg. norm. citations": 2.9809
+				}
+			},
+			{
+				"id": 140,
+				"label": "southern company (united states)",
+				"x": -0.7573,
+				"y": 0.2263,
+				"cluster": 25,
+				"weights": {
+					"Links": 3.0000,
+					"Total link strength": 3.0000,
+					"Documents": 1.0000,
+					"Citations": 15.0000,
+					"Norm. citations": 0.3855
+				},
+				"scores": {
+					"Avg. pub. year": 2015.0000,
+					"Avg. citations": 15.0000,
+					"Avg. norm. citations": 0.3855
+				}
+			},
+			{
+				"id": 141,
+				"label": "stony brook university",
+				"x": -0.0969,
+				"y": -0.1029,
+				"cluster": 21,
+				"weights": {
+					"Links": 4.0000,
+					"Total link strength": 4.0000,
+					"Documents": 1.0000,
+					"Citations": 335.0000,
+					"Norm. citations": 8.6085
+				},
+				"scores": {
+					"Avg. pub. year": 2015.0000,
+					"Avg. citations": 335.0000,
+					"Avg. norm. citations": 8.6085
+				}
+			},
+			{
+				"id": 142,
+				"label": "swedish university of agricultural sciences",
+				"x": -0.4829,
+				"y": 0.5862,
+				"cluster": 10,
+				"weights": {
+					"Links": 10.0000,
+					"Total link strength": 10.0000,
+					"Documents": 1.0000,
+					"Citations": 116.0000,
+					"Norm. citations": 2.9809
+				},
+				"scores": {
+					"Avg. pub. year": 2015.0000,
+					"Avg. citations": 116.0000,
+					"Avg. norm. citations": 2.9809
+				}
+			},
+			{
+				"id": 143,
+				"label": "texas children's hospital",
+				"x": 0.7811,
+				"y": -0.7529,
+				"cluster": 9,
+				"weights": {
+					"Links": 10.0000,
+					"Total link strength": 10.0000,
+					"Documents": 1.0000,
+					"Citations": 13.0000,
+					"Norm. citations": 0.3341
+				},
+				"scores": {
+					"Avg. pub. year": 2015.0000,
+					"Avg. citations": 13.0000,
+					"Avg. norm. citations": 0.3341
+				}
+			},
+			{
+				"id": 144,
+				"label": "the christie nhs foundation trust",
+				"x": -0.8541,
+				"y": -0.0199,
+				"cluster": 29,
+				"weights": {
+					"Links": 3.0000,
+					"Total link strength": 3.0000,
+					"Documents": 1.0000,
+					"Citations": 63.0000,
+					"Norm. citations": 1.6189
+				},
+				"scores": {
+					"Avg. pub. year": 2015.0000,
+					"Avg. citations": 63.0000,
+					"Avg. norm. citations": 1.6189
+				}
+			},
+			{
+				"id": 145,
+				"label": "the ohio state university",
+				"x": 0.5786,
+				"y": -0.2629,
+				"cluster": 7,
+				"weights": {
+					"Links": 5.0000,
+					"Total link strength": 5.0000,
+					"Documents": 1.0000,
+					"Citations": 59.0000,
+					"Norm. citations": 1.5161
+				},
+				"scores": {
+					"Avg. pub. year": 2015.0000,
+					"Avg. citations": 59.0000,
+					"Avg. norm. citations": 1.5161
+				}
+			},
+			{
+				"id": 146,
+				"label": "tokyo medical and dental university",
+				"x": 0.7804,
+				"y": -0.7526,
+				"cluster": 9,
+				"weights": {
+					"Links": 10.0000,
+					"Total link strength": 10.0000,
+					"Documents": 1.0000,
+					"Citations": 13.0000,
+					"Norm. citations": 0.3341
+				},
+				"scores": {
+					"Avg. pub. year": 2015.0000,
+					"Avg. citations": 13.0000,
+					"Avg. norm. citations": 0.3341
+				}
+			},
+			{
+				"id": 147,
+				"label": "toronto metropolitan university",
+				"x": -0.4580,
+				"y": -0.2256,
+				"cluster": 28,
+				"weights": {
+					"Links": 2.0000,
+					"Total link strength": 5.0000,
+					"Documents": 3.0000,
+					"Citations": 74.0000,
+					"Norm. citations": 1.9016
+				},
+				"scores": {
+					"Avg. pub. year": 2015.0000,
+					"Avg. citations": 24.6667,
+					"Avg. norm. citations": 0.6339
+				}
+			},
+			{
+				"id": 148,
+				"label": "touro university california",
+				"x": 0.4639,
+				"y": -0.1687,
+				"cluster": 7,
+				"weights": {
+					"Links": 9.0000,
+					"Total link strength": 9.0000,
+					"Documents": 1.0000,
+					"Citations": 244.0000,
+					"Norm. citations": 6.2701
+				},
+				"scores": {
+					"Avg. pub. year": 2015.0000,
+					"Avg. citations": 244.0000,
+					"Avg. norm. citations": 6.2701
+				}
+			},
+			{
+				"id": 149,
+				"label": "tu dresden",
+				"x": -0.4570,
+				"y": -0.4305,
+				"cluster": 26,
+				"weights": {
+					"Links": 3.0000,
+					"Total link strength": 5.0000,
+					"Documents": 3.0000,
+					"Citations": 1470.0000,
+					"Norm. citations": 37.7747
+				},
+				"scores": {
+					"Avg. pub. year": 2015.0000,
+					"Avg. citations": 490.0000,
+					"Avg. norm. citations": 12.5916
+				}
+			},
+			{
+				"id": 150,
+				"label": "unité de recherche agrosystèmes tropicaux",
+				"x": -0.9856,
+				"y": 0.2985,
+				"cluster": 13,
+				"weights": {
+					"Links": 5.0000,
+					"Total link strength": 5.0000,
+					"Documents": 1.0000,
+					"Citations": 53.0000,
+					"Norm. citations": 1.3619
+				},
+				"scores": {
+					"Avg. pub. year": 2015.0000,
+					"Avg. citations": 53.0000,
+					"Avg. norm. citations": 1.3619
+				}
+			},
+			{
+				"id": 151,
+				"label": "universidad andres bello",
+				"x": -0.1616,
+				"y": 0.0796,
+				"cluster": 4,
+				"weights": {
+					"Links": 7.0000,
+					"Total link strength": 8.0000,
+					"Documents": 3.0000,
+					"Citations": 53.0000,
+					"Norm. citations": 1.3619
+				},
+				"scores": {
+					"Avg. pub. year": 2015.0000,
+					"Avg. citations": 17.6667,
+					"Avg. norm. citations": 0.4540
+				}
+			},
+			{
+				"id": 152,
+				"label": "universidad arturo prat",
+				"x": 0.1163,
+				"y": -0.0681,
+				"cluster": 2,
+				"weights": {
+					"Links": 4.0000,
+					"Total link strength": 5.0000,
+					"Documents": 2.0000,
+					"Citations": 99.0000,
+					"Norm. citations": 2.5440
+				},
+				"scores": {
+					"Avg. pub. year": 2015.0000,
+					"Avg. citations": 49.5000,
+					"Avg. norm. citations": 1.2720
+				}
+			},
+			{
+				"id": 153,
+				"label": "universidad autonoma de chile",
+				"x": 0.7851,
+				"y": 0.0036,
+				"cluster": 1,
+				"weights": {
+					"Links": 48.0000,
+					"Total link strength": 91.0000,
+					"Documents": 37.0000,
+					"Citations": 1345.0000,
+					"Norm. citations": 34.5626
+				},
+				"scores": {
+					"Avg. pub. year": 2015.0000,
+					"Avg. citations": 36.3514,
+					"Avg. norm. citations": 0.9341
+				}
+			},
+			{
+				"id": 154,
+				"label": "universidad autónoma de bucaramanga",
+				"x": -0.3720,
+				"y": -0.1203,
+				"cluster": 16,
+				"weights": {
+					"Links": 1.0000,
+					"Total link strength": 1.0000,
+					"Documents": 1.0000,
+					"Citations": 1.0000,
+					"Norm. citations": 0.0257
+				},
+				"scores": {
+					"Avg. pub. year": 2015.0000,
+					"Avg. citations": 1.0000,
+					"Avg. norm. citations": 0.0257
+				}
+			},
+			{
+				"id": 155,
+				"label": "universidad autónoma de nuevo león",
+				"x": -0.6223,
+				"y": -0.0519,
+				"cluster": 37,
+				"weights": {
+					"Links": 2.0000,
+					"Total link strength": 4.0000,
+					"Documents": 2.0000,
+					"Citations": 4.0000,
+					"Norm. citations": 0.1028
+				},
+				"scores": {
+					"Avg. pub. year": 2015.0000,
+					"Avg. citations": 2.0000,
+					"Avg. norm. citations": 0.0514
+				}
+			},
+			{
+				"id": 156,
+				"label": "universidad catolica del maule",
+				"x": 0.4328,
+				"y": 0.4799,
+				"cluster": 5,
+				"weights": {
+					"Links": 22.0000,
+					"Total link strength": 31.0000,
+					"Documents": 13.0000,
+					"Citations": 333.0000,
+					"Norm. citations": 8.5571
+				},
+				"scores": {
+					"Avg. pub. year": 2015.0000,
+					"Avg. citations": 25.6154,
+					"Avg. norm. citations": 0.6582
+				}
+			},
+			{
+				"id": 157,
+				"label": "universidad católica luis amigó",
+				"x": -0.3813,
+				"y": -0.0296,
+				"cluster": 47,
+				"weights": {
+					"Links": 1.0000,
+					"Total link strength": 1.0000,
+					"Documents": 1.0000,
+					"Citations": 17.0000,
+					"Norm. citations": 0.4369
+				},
+				"scores": {
+					"Avg. pub. year": 2015.0000,
+					"Avg. citations": 17.0000,
+					"Avg. norm. citations": 0.4369
+				}
+			},
+			{
+				"id": 158,
+				"label": "universidad complutense de madrid",
+				"x": -0.5777,
+				"y": -1.5634,
+				"cluster": 48,
+				"weights": {
+					"Links": 0.0000,
+					"Total link strength": 0.0000,
+					"Documents": 1.0000,
+					"Citations": 5.0000,
+					"Norm. citations": 0.1285
+				},
+				"scores": {
+					"Avg. pub. year": 2015.0000,
+					"Avg. citations": 5.0000,
+					"Avg. norm. citations": 0.1285
+				}
+			},
+			{
+				"id": 159,
+				"label": "universidad de alcalá",
+				"x": 0.6138,
+				"y": -0.2159,
+				"cluster": 7,
+				"weights": {
+					"Links": 9.0000,
+					"Total link strength": 12.0000,
+					"Documents": 5.0000,
+					"Citations": 113.0000,
+					"Norm. citations": 2.9038
+				},
+				"scores": {
+					"Avg. pub. year": 2015.0000,
+					"Avg. citations": 22.6000,
+					"Avg. norm. citations": 0.5808
+				}
+			},
+			{
+				"id": 160,
+				"label": "universidad de chile",
+				"x": 0.1635,
+				"y": 0.0324,
+				"cluster": 2,
+				"weights": {
+					"Links": 23.0000,
+					"Total link strength": 27.0000,
+					"Documents": 8.0000,
+					"Citations": 387.0000,
+					"Norm. citations": 9.9448
+				},
+				"scores": {
+					"Avg. pub. year": 2015.0000,
+					"Avg. citations": 48.3750,
+					"Avg. norm. citations": 1.2431
+				}
+			},
+			{
+				"id": 161,
+				"label": "universidad de concepcion",
+				"x": -0.2368,
+				"y": -1.6303,
+				"cluster": 35,
+				"weights": {
+					"Links": 1.0000,
+					"Total link strength": 1.0000,
+					"Documents": 1.0000,
+					"Citations": 32.0000,
+					"Norm. citations": 0.8223
+				},
+				"scores": {
+					"Avg. pub. year": 2015.0000,
+					"Avg. citations": 32.0000,
+					"Avg. norm. citations": 0.8223
+				}
+			},
+			{
+				"id": 162,
+				"label": "universidad de cádiz",
+				"x": 0.8788,
+				"y": -0.0545,
+				"cluster": 1,
+				"weights": {
+					"Links": 3.0000,
+					"Total link strength": 3.0000,
+					"Documents": 1.0000,
+					"Citations": 53.0000,
+					"Norm. citations": 1.3619
+				},
+				"scores": {
+					"Avg. pub. year": 2015.0000,
+					"Avg. citations": 53.0000,
+					"Avg. norm. citations": 1.3619
+				}
+			},
+			{
+				"id": 163,
+				"label": "universidad de extremadura",
+				"x": 0.8145,
+				"y": -0.0694,
+				"cluster": 1,
+				"weights": {
+					"Links": 8.0000,
+					"Total link strength": 18.0000,
+					"Documents": 10.0000,
+					"Citations": 265.0000,
+					"Norm. citations": 6.8097
+				},
+				"scores": {
+					"Avg. pub. year": 2015.0000,
+					"Avg. citations": 26.5000,
+					"Avg. norm. citations": 0.6810
+				}
+			},
+			{
+				"id": 164,
+				"label": "universidad de granada",
+				"x": 0.8685,
+				"y": -0.0690,
+				"cluster": 1,
+				"weights": {
+					"Links": 6.0000,
+					"Total link strength": 8.0000,
+					"Documents": 3.0000,
+					"Citations": 102.0000,
+					"Norm. citations": 2.6211
+				},
+				"scores": {
+					"Avg. pub. year": 2015.0000,
+					"Avg. citations": 34.0000,
+					"Avg. norm. citations": 0.8737
+				}
+			},
+			{
+				"id": 165,
+				"label": "universidad de guadalajara",
+				"x": 0.5937,
+				"y": -0.0807,
+				"cluster": 15,
+				"weights": {
+					"Links": 8.0000,
+					"Total link strength": 8.0000,
+					"Documents": 1.0000,
+					"Citations": 61.0000,
+					"Norm. citations": 1.5675
+				},
+				"scores": {
+					"Avg. pub. year": 2015.0000,
+					"Avg. citations": 61.0000,
+					"Avg. norm. citations": 1.5675
+				}
+			},
+			{
+				"id": 166,
+				"label": "universidad de guanajuato",
+				"x": 0.4646,
+				"y": -0.1690,
+				"cluster": 7,
+				"weights": {
+					"Links": 9.0000,
+					"Total link strength": 9.0000,
+					"Documents": 1.0000,
+					"Citations": 244.0000,
+					"Norm. citations": 6.2701
+				},
+				"scores": {
+					"Avg. pub. year": 2015.0000,
+					"Avg. citations": 244.0000,
+					"Avg. norm. citations": 6.2701
+				}
+			},
+			{
+				"id": 167,
+				"label": "universidad de huelva",
+				"x": 0.9357,
+				"y": -0.0415,
+				"cluster": 1,
+				"weights": {
+					"Links": 4.0000,
+					"Total link strength": 4.0000,
+					"Documents": 1.0000,
+					"Citations": 57.0000,
+					"Norm. citations": 1.4647
+				},
+				"scores": {
+					"Avg. pub. year": 2015.0000,
+					"Avg. citations": 57.0000,
+					"Avg. norm. citations": 1.4647
+				}
+			},
+			{
+				"id": 168,
+				"label": "universidad de ibagué",
+				"x": -0.0181,
+				"y": 0.0580,
+				"cluster": 4,
+				"weights": {
+					"Links": 3.0000,
+					"Total link strength": 3.0000,
+					"Documents": 1.0000,
+					"Citations": 7.0000,
+					"Norm. citations": 0.1799
+				},
+				"scores": {
+					"Avg. pub. year": 2015.0000,
+					"Avg. citations": 7.0000,
+					"Avg. norm. citations": 0.1799
+				}
+			},
+			{
+				"id": 169,
+				"label": "universidad de la laguna",
+				"x": -0.2365,
+				"y": -1.6303,
+				"cluster": 35,
+				"weights": {
+					"Links": 1.0000,
+					"Total link strength": 1.0000,
+					"Documents": 1.0000,
+					"Citations": 32.0000,
+					"Norm. citations": 0.8223
+				},
+				"scores": {
+					"Avg. pub. year": 2015.0000,
+					"Avg. citations": 32.0000,
+					"Avg. norm. citations": 0.8223
+				}
+			},
+			{
+				"id": 170,
+				"label": "universidad de la república",
+				"x": 0.5826,
+				"y": -0.3135,
+				"cluster": 3,
+				"weights": {
+					"Links": 25.0000,
+					"Total link strength": 25.0000,
+					"Documents": 3.0000,
+					"Citations": 272.0000,
+					"Norm. citations": 6.9896
+				},
+				"scores": {
+					"Avg. pub. year": 2015.0000,
+					"Avg. citations": 90.6667,
+					"Avg. norm. citations": 2.3299
+				}
+			},
+			{
+				"id": 171,
+				"label": "universidad de la rioja",
+				"x": 0.6735,
+				"y": 0.0200,
+				"cluster": 61,
+				"weights": {
+					"Links": 2.0000,
+					"Total link strength": 3.0000,
+					"Documents": 2.0000,
+					"Citations": 58.0000,
+					"Norm. citations": 1.4904
+				},
+				"scores": {
+					"Avg. pub. year": 2015.0000,
+					"Avg. citations": 29.0000,
+					"Avg. norm. citations": 0.7452
+				}
+			},
+			{
+				"id": 172,
+				"label": "universidad de la sabana",
+				"x": -1.1248,
+				"y": -0.3379,
+				"cluster": 19,
+				"weights": {
+					"Links": 6.0000,
+					"Total link strength": 6.0000,
+					"Documents": 1.0000,
+					"Citations": 59.0000,
+					"Norm. citations": 1.5161
+				},
+				"scores": {
+					"Avg. pub. year": 2015.0000,
+					"Avg. citations": 59.0000,
+					"Avg. norm. citations": 1.5161
+				}
+			},
+			{
+				"id": 173,
+				"label": "universidad de león",
+				"x": -0.4194,
+				"y": -0.0696,
+				"cluster": 49,
+				"weights": {
+					"Links": 1.0000,
+					"Total link strength": 1.0000,
+					"Documents": 1.0000,
+					"Citations": 1.0000,
+					"Norm. citations": 0.0257
+				},
+				"scores": {
+					"Avg. pub. year": 2015.0000,
+					"Avg. citations": 1.0000,
+					"Avg. norm. citations": 0.0257
+				}
+			},
+			{
+				"id": 174,
+				"label": "universidad de morelia",
+				"x": -0.3538,
+				"y": -0.1150,
+				"cluster": 16,
+				"weights": {
+					"Links": 1.0000,
+					"Total link strength": 2.0000,
+					"Documents": 2.0000,
+					"Citations": 3.0000,
+					"Norm. citations": 0.0771
+				},
+				"scores": {
+					"Avg. pub. year": 2015.0000,
+					"Avg. citations": 1.5000,
+					"Avg. norm. citations": 0.0385
+				}
+			},
+			{
+				"id": 175,
+				"label": "universidad de murcia",
+				"x": 0.7954,
+				"y": -0.0977,
+				"cluster": 1,
+				"weights": {
+					"Links": 4.0000,
+					"Total link strength": 7.0000,
+					"Documents": 3.0000,
+					"Citations": 33.0000,
+					"Norm. citations": 0.8480
+				},
+				"scores": {
+					"Avg. pub. year": 2015.0000,
+					"Avg. citations": 11.0000,
+					"Avg. norm. citations": 0.2827
+				}
+			},
+			{
+				"id": 176,
+				"label": "universidad de oviedo",
+				"x": 0.8230,
+				"y": 0.0732,
+				"cluster": 23,
+				"weights": {
+					"Links": 3.0000,
+					"Total link strength": 3.0000,
+					"Documents": 2.0000,
+					"Citations": 31.0000,
+					"Norm. citations": 0.7966
+				},
+				"scores": {
+					"Avg. pub. year": 2015.0000,
+					"Avg. citations": 15.5000,
+					"Avg. norm. citations": 0.3983
+				}
+			},
+			{
+				"id": 177,
+				"label": "universidad de salamanca",
+				"x": -0.4045,
+				"y": -0.0100,
+				"cluster": 50,
+				"weights": {
+					"Links": 1.0000,
+					"Total link strength": 1.0000,
+					"Documents": 1.0000,
+					"Citations": 0.0000,
+					"Norm. citations": 0.0000
+				},
+				"scores": {
+					"Avg. pub. year": 2015.0000,
+					"Avg. citations": 0.0000,
+					"Avg. norm. citations": 0.0000
+				}
+			},
+			{
+				"id": 178,
+				"label": "universidad de santiago de chile",
+				"x": -0.1828,
+				"y": 0.0814,
+				"cluster": 4,
+				"weights": {
+					"Links": 5.0000,
+					"Total link strength": 6.0000,
+					"Documents": 3.0000,
+					"Citations": 58.0000,
+					"Norm. citations": 1.4904
+				},
+				"scores": {
+					"Avg. pub. year": 2015.0000,
+					"Avg. citations": 19.3333,
+					"Avg. norm. citations": 0.4968
+				}
+			},
+			{
+				"id": 179,
+				"label": "universidad de sevilla",
+				"x": 0.8676,
+				"y": -0.0617,
+				"cluster": 1,
+				"weights": {
+					"Links": 9.0000,
+					"Total link strength": 11.0000,
+					"Documents": 3.0000,
+					"Citations": 278.0000,
+					"Norm. citations": 7.1438
+				},
+				"scores": {
+					"Avg. pub. year": 2015.0000,
+					"Avg. citations": 92.6667,
+					"Avg. norm. citations": 2.3813
+				}
+			},
+			{
+				"id": 180,
+				"label": "universidad de talca",
+				"x": -0.3162,
+				"y": -0.0575,
+				"cluster": 16,
+				"weights": {
+					"Links": 192.0000,
+					"Total link strength": 264.0000,
+					"Documents": 126.0000,
+					"Citations": 4552.0000,
+					"Norm. citations": 116.9732
+				},
+				"scores": {
+					"Avg. pub. year": 2015.0000,
+					"Avg. citations": 36.1270,
+					"Avg. norm. citations": 0.9284
+				}
+			},
+			{
+				"id": 181,
+				"label": "universidad de valladolid",
+				"x": -0.3895,
+				"y": -0.1295,
+				"cluster": 51,
+				"weights": {
+					"Links": 1.0000,
+					"Total link strength": 2.0000,
+					"Documents": 2.0000,
+					"Citations": 63.0000,
+					"Norm. citations": 1.6189
+				},
+				"scores": {
+					"Avg. pub. year": 2015.0000,
+					"Avg. citations": 31.5000,
+					"Avg. norm. citations": 0.8095
+				}
+			},
+			{
+				"id": 182,
+				"label": "universidad de zaragoza",
+				"x": 0.9135,
+				"y": -0.0061,
+				"cluster": 20,
+				"weights": {
+					"Links": 4.0000,
+					"Total link strength": 10.0000,
+					"Documents": 3.0000,
+					"Citations": 120.0000,
+					"Norm. citations": 3.0837
+				},
+				"scores": {
+					"Avg. pub. year": 2015.0000,
+					"Avg. citations": 40.0000,
+					"Avg. norm. citations": 1.0279
+				}
+			},
+			{
+				"id": 183,
+				"label": "universidad del bio-bio",
+				"x": -0.5668,
+				"y": -0.2368,
+				"cluster": 38,
+				"weights": {
+					"Links": 2.0000,
+					"Total link strength": 2.0000,
+					"Documents": 1.0000,
+					"Citations": 30.0000,
+					"Norm. citations": 0.7709
+				},
+				"scores": {
+					"Avg. pub. year": 2015.0000,
+					"Avg. citations": 30.0000,
+					"Avg. norm. citations": 0.7709
+				}
+			},
+			{
+				"id": 184,
+				"label": "universidad del norte",
+				"x": 0.6328,
+				"y": -0.4901,
+				"cluster": 3,
+				"weights": {
+					"Links": 13.0000,
+					"Total link strength": 13.0000,
+					"Documents": 1.0000,
+					"Citations": 26.0000,
+					"Norm. citations": 0.6681
+				},
+				"scores": {
+					"Avg. pub. year": 2015.0000,
+					"Avg. citations": 26.0000,
+					"Avg. norm. citations": 0.6681
+				}
+			},
+			{
+				"id": 185,
+				"label": "universidad del rosario",
+				"x": -0.6204,
+				"y": -0.1117,
+				"cluster": 36,
+				"weights": {
+					"Links": 2.0000,
+					"Total link strength": 2.0000,
+					"Documents": 1.0000,
+					"Citations": 11.0000,
+					"Norm. citations": 0.2827
+				},
+				"scores": {
+					"Avg. pub. year": 2015.0000,
+					"Avg. citations": 11.0000,
+					"Avg. norm. citations": 0.2827
+				}
+			},
+			{
+				"id": 186,
+				"label": "universidad don bosco",
+				"x": 0.6317,
+				"y": -0.4911,
+				"cluster": 3,
+				"weights": {
+					"Links": 13.0000,
+					"Total link strength": 13.0000,
+					"Documents": 1.0000,
+					"Citations": 26.0000,
+					"Norm. citations": 0.6681
+				},
+				"scores": {
+					"Avg. pub. year": 2015.0000,
+					"Avg. citations": 26.0000,
+					"Avg. norm. citations": 0.6681
+				}
+			},
+			{
+				"id": 187,
+				"label": "universidad nacional de córdoba",
+				"x": 0.1436,
+				"y": -0.0348,
+				"cluster": 2,
+				"weights": {
+					"Links": 5.0000,
+					"Total link strength": 6.0000,
+					"Documents": 3.0000,
+					"Citations": 30.0000,
+					"Norm. citations": 0.7709
+				},
+				"scores": {
+					"Avg. pub. year": 2015.0000,
+					"Avg. citations": 10.0000,
+					"Avg. norm. citations": 0.2570
+				}
+			},
+			{
+				"id": 188,
+				"label": "universidad nacional de loja",
+				"x": 0.5941,
+				"y": -0.0802,
+				"cluster": 15,
+				"weights": {
+					"Links": 8.0000,
+					"Total link strength": 8.0000,
+					"Documents": 1.0000,
+					"Citations": 61.0000,
+					"Norm. citations": 1.5675
+				},
+				"scores": {
+					"Avg. pub. year": 2015.0000,
+					"Avg. citations": 61.0000,
+					"Avg. norm. citations": 1.5675
+				}
+			},
+			{
+				"id": 189,
+				"label": "universidad pablo de olavide",
+				"x": 0.9213,
+				"y": -0.0479,
+				"cluster": 1,
+				"weights": {
+					"Links": 9.0000,
+					"Total link strength": 10.0000,
+					"Documents": 2.0000,
+					"Citations": 106.0000,
+					"Norm. citations": 2.7239
+				},
+				"scores": {
+					"Avg. pub. year": 2015.0000,
+					"Avg. citations": 53.0000,
+					"Avg. norm. citations": 1.3619
+				}
+			},
+			{
+				"id": 190,
+				"label": "universidad politécnica de madrid",
+				"x": -0.4844,
+				"y": 0.5812,
+				"cluster": 10,
+				"weights": {
+					"Links": 11.0000,
+					"Total link strength": 14.0000,
+					"Documents": 3.0000,
+					"Citations": 129.0000,
+					"Norm. citations": 3.3149
+				},
+				"scores": {
+					"Avg. pub. year": 2015.0000,
+					"Avg. citations": 43.0000,
+					"Avg. norm. citations": 1.1050
+				}
+			},
+			{
+				"id": 191,
+				"label": "universidad rovira i virgili",
+				"x": 0.5939,
+				"y": -0.0811,
+				"cluster": 15,
+				"weights": {
+					"Links": 8.0000,
+					"Total link strength": 8.0000,
+					"Documents": 1.0000,
+					"Citations": 61.0000,
+					"Norm. citations": 1.5675
+				},
+				"scores": {
+					"Avg. pub. year": 2015.0000,
+					"Avg. citations": 61.0000,
+					"Avg. norm. citations": 1.5675
+				}
+			},
+			{
+				"id": 192,
+				"label": "universidad san sebastian",
+				"x": 0.4756,
+				"y": 0.3517,
+				"cluster": 5,
+				"weights": {
+					"Links": 3.0000,
+					"Total link strength": 3.0000,
+					"Documents": 1.0000,
+					"Citations": 7.0000,
+					"Norm. citations": 0.1799
+				},
+				"scores": {
+					"Avg. pub. year": 2015.0000,
+					"Avg. citations": 7.0000,
+					"Avg. norm. citations": 0.1799
+				}
+			},
+			{
+				"id": 193,
+				"label": "universidad tecnica federico santa maria",
+				"x": -0.6220,
+				"y": -0.0518,
+				"cluster": 37,
+				"weights": {
+					"Links": 2.0000,
+					"Total link strength": 4.0000,
+					"Documents": 2.0000,
+					"Citations": 4.0000,
+					"Norm. citations": 0.1028
+				},
+				"scores": {
+					"Avg. pub. year": 2015.0000,
+					"Avg. citations": 2.0000,
+					"Avg. norm. citations": 0.0514
+				}
+			},
+			{
+				"id": 194,
+				"label": "universidade de são paulo",
+				"x": 0.4643,
+				"y": -0.1690,
+				"cluster": 7,
+				"weights": {
+					"Links": 9.0000,
+					"Total link strength": 9.0000,
+					"Documents": 1.0000,
+					"Citations": 244.0000,
+					"Norm. citations": 6.2701
+				},
+				"scores": {
+					"Avg. pub. year": 2015.0000,
+					"Avg. citations": 244.0000,
+					"Avg. norm. citations": 6.2701
+				}
+			},
+			{
+				"id": 195,
+				"label": "universidade do porto",
+				"x": 0.9095,
+				"y": -0.0069,
+				"cluster": 20,
+				"weights": {
+					"Links": 5.0000,
+					"Total link strength": 9.0000,
+					"Documents": 3.0000,
+					"Citations": 117.0000,
+					"Norm. citations": 3.0066
+				},
+				"scores": {
+					"Avg. pub. year": 2015.0000,
+					"Avg. citations": 39.0000,
+					"Avg. norm. citations": 1.0022
+				}
+			},
+			{
+				"id": 196,
+				"label": "universidade estadual de campinas (unicamp)",
+				"x": 0.6288,
+				"y": 0.4927,
+				"cluster": 17,
+				"weights": {
+					"Links": 9.0000,
+					"Total link strength": 13.0000,
+					"Documents": 5.0000,
+					"Citations": 151.0000,
+					"Norm. citations": 3.8803
+				},
+				"scores": {
+					"Avg. pub. year": 2015.0000,
+					"Avg. citations": 30.2000,
+					"Avg. norm. citations": 0.7761
+				}
+			},
+			{
+				"id": 197,
+				"label": "universidade estadual de maringá",
+				"x": -0.5206,
+				"y": -0.2999,
+				"cluster": 30,
+				"weights": {
+					"Links": 2.0000,
+					"Total link strength": 2.0000,
+					"Documents": 1.0000,
+					"Citations": 4.0000,
+					"Norm. citations": 0.1028
+				},
+				"scores": {
+					"Avg. pub. year": 2015.0000,
+					"Avg. citations": 4.0000,
+					"Avg. norm. citations": 0.1028
+				}
+			},
+			{
+				"id": 198,
+				"label": "universidade federal de pernambuco",
+				"x": -0.3759,
+				"y": -0.1408,
+				"cluster": 16,
+				"weights": {
+					"Links": 1.0000,
+					"Total link strength": 1.0000,
+					"Documents": 1.0000,
+					"Citations": 6.0000,
+					"Norm. citations": 0.1542
+				},
+				"scores": {
+					"Avg. pub. year": 2015.0000,
+					"Avg. citations": 6.0000,
+					"Avg. norm. citations": 0.1542
+				}
+			},
+			{
+				"id": 199,
+				"label": "universidade federal do rio de janeiro",
+				"x": -1.1246,
+				"y": -0.3377,
+				"cluster": 19,
+				"weights": {
+					"Links": 6.0000,
+					"Total link strength": 6.0000,
+					"Documents": 1.0000,
+					"Citations": 59.0000,
+					"Norm. citations": 1.5161
+				},
+				"scores": {
+					"Avg. pub. year": 2015.0000,
+					"Avg. citations": 59.0000,
+					"Avg. norm. citations": 1.5161
+				}
+			},
+			{
+				"id": 200,
+				"label": "universidade paulista",
+				"x": -1.1250,
+				"y": -0.3381,
+				"cluster": 19,
+				"weights": {
+					"Links": 6.0000,
+					"Total link strength": 6.0000,
+					"Documents": 1.0000,
+					"Citations": 59.0000,
+					"Norm. citations": 1.5161
+				},
+				"scores": {
+					"Avg. pub. year": 2015.0000,
+					"Avg. citations": 59.0000,
+					"Avg. norm. citations": 1.5161
+				}
+			},
+			{
+				"id": 201,
+				"label": "universisdad católica de santiago de guayaquil",
+				"x": -0.4001,
+				"y": -0.1156,
+				"cluster": 52,
+				"weights": {
+					"Links": 1.0000,
+					"Total link strength": 1.0000,
+					"Documents": 1.0000,
+					"Citations": 7.0000,
+					"Norm. citations": 0.1799
+				},
+				"scores": {
+					"Avg. pub. year": 2015.0000,
+					"Avg. citations": 7.0000,
+					"Avg. norm. citations": 0.1799
+				}
+			},
+			{
+				"id": 202,
+				"label": "universitat autònoma de barcelona",
+				"x": 0.4548,
+				"y": -0.2059,
+				"cluster": 8,
+				"weights": {
+					"Links": 1.0000,
+					"Total link strength": 1.0000,
+					"Documents": 1.0000,
+					"Citations": 9.0000,
+					"Norm. citations": 0.2313
+				},
+				"scores": {
+					"Avg. pub. year": 2015.0000,
+					"Avg. citations": 9.0000,
+					"Avg. norm. citations": 0.2313
+				}
+			},
+			{
+				"id": 203,
+				"label": "universitat de barcelona",
+				"x": 0.6004,
+				"y": -0.0779,
+				"cluster": 15,
+				"weights": {
+					"Links": 8.0000,
+					"Total link strength": 11.0000,
+					"Documents": 3.0000,
+					"Citations": 96.0000,
+					"Norm. citations": 2.4669
+				},
+				"scores": {
+					"Avg. pub. year": 2015.0000,
+					"Avg. citations": 32.0000,
+					"Avg. norm. citations": 0.8223
+				}
+			},
+			{
+				"id": 204,
+				"label": "universitat de lleida",
+				"x": 0.4506,
+				"y": -0.2010,
+				"cluster": 8,
+				"weights": {
+					"Links": 19.0000,
+					"Total link strength": 19.0000,
+					"Documents": 3.0000,
+					"Citations": 271.0000,
+					"Norm. citations": 6.9639
+				},
+				"scores": {
+					"Avg. pub. year": 2015.0000,
+					"Avg. citations": 90.3333,
+					"Avg. norm. citations": 2.3213
+				}
+			},
+			{
+				"id": 205,
+				"label": "universitat jaume i",
+				"x": 0.9357,
+				"y": -0.0415,
+				"cluster": 1,
+				"weights": {
+					"Links": 4.0000,
+					"Total link strength": 4.0000,
+					"Documents": 1.0000,
+					"Citations": 57.0000,
+					"Norm. citations": 1.4647
+				},
+				"scores": {
+					"Avg. pub. year": 2015.0000,
+					"Avg. citations": 57.0000,
+					"Avg. norm. citations": 1.4647
+				}
+			},
+			{
+				"id": 206,
+				"label": "universitat oberta de catalunya",
+				"x": -0.7308,
+				"y": 0.0948,
+				"cluster": 24,
+				"weights": {
+					"Links": 3.0000,
+					"Total link strength": 4.0000,
+					"Documents": 2.0000,
+					"Citations": 18.0000,
+					"Norm. citations": 0.4625
+				},
+				"scores": {
+					"Avg. pub. year": 2015.0000,
+					"Avg. citations": 9.0000,
+					"Avg. norm. citations": 0.2313
+				}
+			},
+			{
+				"id": 207,
+				"label": "universitat politècnica de catalunya",
+				"x": 0.1476,
+				"y": 0.5204,
+				"cluster": 12,
+				"weights": {
+					"Links": 4.0000,
+					"Total link strength": 4.0000,
+					"Documents": 1.0000,
+					"Citations": 34.0000,
+					"Norm. citations": 0.8737
+				},
+				"scores": {
+					"Avg. pub. year": 2015.0000,
+					"Avg. citations": 34.0000,
+					"Avg. norm. citations": 0.8737
+				}
+			},
+			{
+				"id": 208,
+				"label": "universitat politècnica de valència",
+				"x": 0.3631,
+				"y": -0.1970,
+				"cluster": 8,
+				"weights": {
+					"Links": 2.0000,
+					"Total link strength": 6.0000,
+					"Documents": 4.0000,
+					"Citations": 168.0000,
+					"Norm. citations": 4.3171
+				},
+				"scores": {
+					"Avg. pub. year": 2015.0000,
+					"Avg. citations": 42.0000,
+					"Avg. norm. citations": 1.0793
+				}
+			},
+			{
+				"id": 209,
+				"label": "university hospital münster",
+				"x": -0.8408,
+				"y": -0.1419,
+				"cluster": 27,
+				"weights": {
+					"Links": 3.0000,
+					"Total link strength": 3.0000,
+					"Documents": 1.0000,
+					"Citations": 50.0000,
+					"Norm. citations": 1.2849
+				},
+				"scores": {
+					"Avg. pub. year": 2015.0000,
+					"Avg. citations": 50.0000,
+					"Avg. norm. citations": 1.2849
+				}
+			},
+			{
+				"id": 210,
+				"label": "university medical center groningen",
+				"x": -0.0606,
+				"y": 1.6084,
+				"cluster": 6,
+				"weights": {
+					"Links": 11.0000,
+					"Total link strength": 11.0000,
+					"Documents": 1.0000,
+					"Citations": 537.0000,
+					"Norm. citations": 13.7993
+				},
+				"scores": {
+					"Avg. pub. year": 2015.0000,
+					"Avg. citations": 537.0000,
+					"Avg. norm. citations": 13.7993
+				}
+			},
+			{
+				"id": 211,
+				"label": "university of adelaide",
+				"x": -0.4009,
+				"y": -0.0352,
+				"cluster": 53,
+				"weights": {
+					"Links": 1.0000,
+					"Total link strength": 1.0000,
+					"Documents": 1.0000,
+					"Citations": 7.0000,
+					"Norm. citations": 0.1799
+				},
+				"scores": {
+					"Avg. pub. year": 2015.0000,
+					"Avg. citations": 7.0000,
+					"Avg. norm. citations": 0.1799
+				}
+			},
+			{
+				"id": 212,
+				"label": "university of alberta",
+				"x": 0.4479,
+				"y": 0.5325,
+				"cluster": 5,
+				"weights": {
+					"Links": 4.0000,
+					"Total link strength": 6.0000,
+					"Documents": 2.0000,
+					"Citations": 168.0000,
+					"Norm. citations": 4.3171
+				},
+				"scores": {
+					"Avg. pub. year": 2015.0000,
+					"Avg. citations": 84.0000,
+					"Avg. norm. citations": 2.1586
+				}
+			},
+			{
+				"id": 213,
+				"label": "university of almería",
+				"x": 0.8022,
+				"y": -0.0914,
+				"cluster": 1,
+				"weights": {
+					"Links": 2.0000,
+					"Total link strength": 2.0000,
+					"Documents": 1.0000,
+					"Citations": 10.0000,
+					"Norm. citations": 0.2570
+				},
+				"scores": {
+					"Avg. pub. year": 2015.0000,
+					"Avg. citations": 10.0000,
+					"Avg. norm. citations": 0.2570
+				}
+			},
+			{
+				"id": 214,
+				"label": "university of amsterdam",
+				"x": -0.4554,
+				"y": -0.3297,
+				"cluster": 39,
+				"weights": {
+					"Links": 2.0000,
+					"Total link strength": 2.0000,
+					"Documents": 1.0000,
+					"Citations": 5.0000,
+					"Norm. citations": 0.1285
+				},
+				"scores": {
+					"Avg. pub. year": 2015.0000,
+					"Avg. citations": 5.0000,
+					"Avg. norm. citations": 0.1285
+				}
+			},
+			{
+				"id": 215,
+				"label": "university of arizona",
+				"x": -0.5889,
+				"y": 0.0611,
+				"cluster": 34,
+				"weights": {
+					"Links": 2.0000,
+					"Total link strength": 2.0000,
+					"Documents": 1.0000,
+					"Citations": 0.0000,
+					"Norm. citations": 0.0000
+				},
+				"scores": {
+					"Avg. pub. year": 2015.0000,
+					"Avg. citations": 0.0000,
+					"Avg. norm. citations": 0.0000
+				}
+			},
+			{
+				"id": 216,
+				"label": "university of arkansas at pine bluff",
+				"x": -0.7530,
+				"y": -0.3769,
+				"cluster": 18,
+				"weights": {
+					"Links": 4.0000,
+					"Total link strength": 4.0000,
+					"Documents": 1.0000,
+					"Citations": 2.0000,
+					"Norm. citations": 0.0514
+				},
+				"scores": {
+					"Avg. pub. year": 2015.0000,
+					"Avg. citations": 2.0000,
+					"Avg. norm. citations": 0.0514
+				}
+			},
+			{
+				"id": 217,
+				"label": "university of atlántico",
+				"x": -0.1877,
+				"y": 0.0802,
+				"cluster": 4,
+				"weights": {
+					"Links": 2.0000,
+					"Total link strength": 2.0000,
+					"Documents": 1.0000,
+					"Citations": 12.0000,
+					"Norm. citations": 0.3084
+				},
+				"scores": {
+					"Avg. pub. year": 2015.0000,
+					"Avg. citations": 12.0000,
+					"Avg. norm. citations": 0.3084
+				}
+			},
+			{
+				"id": 218,
+				"label": "university of auckland",
+				"x": 0.7628,
+				"y": -0.0857,
+				"cluster": 1,
+				"weights": {
+					"Links": 6.0000,
+					"Total link strength": 7.0000,
+					"Documents": 3.0000,
+					"Citations": 62.0000,
+					"Norm. citations": 1.5932
+				},
+				"scores": {
+					"Avg. pub. year": 2015.0000,
+					"Avg. citations": 20.6667,
+					"Avg. norm. citations": 0.5311
+				}
+			},
+			{
+				"id": 219,
+				"label": "university of bern",
+				"x": 0.4460,
+				"y": 0.5309,
+				"cluster": 5,
+				"weights": {
+					"Links": 5.0000,
+					"Total link strength": 7.0000,
+					"Documents": 3.0000,
+					"Citations": 182.0000,
+					"Norm. citations": 4.6769
+				},
+				"scores": {
+					"Avg. pub. year": 2015.0000,
+					"Avg. citations": 60.6667,
+					"Avg. norm. citations": 1.5590
+				}
+			},
+			{
+				"id": 220,
+				"label": "university of bologna",
+				"x": 0.2473,
+				"y": 0.5162,
+				"cluster": 12,
+				"weights": {
+					"Links": 6.0000,
+					"Total link strength": 6.0000,
+					"Documents": 2.0000,
+					"Citations": 19.0000,
+					"Norm. citations": 0.4882
+				},
+				"scores": {
+					"Avg. pub. year": 2015.0000,
+					"Avg. citations": 9.5000,
+					"Avg. norm. citations": 0.2441
+				}
+			},
+			{
+				"id": 221,
+				"label": "university of british columbia",
+				"x": -0.0602,
+				"y": 1.6075,
+				"cluster": 6,
+				"weights": {
+					"Links": 11.0000,
+					"Total link strength": 11.0000,
+					"Documents": 1.0000,
+					"Citations": 537.0000,
+					"Norm. citations": 13.7993
+				},
+				"scores": {
+					"Avg. pub. year": 2015.0000,
+					"Avg. citations": 537.0000,
+					"Avg. norm. citations": 13.7993
+				}
+			},
+			{
+				"id": 222,
+				"label": "university of buenos aires",
+				"x": 0.4730,
+				"y": -0.1123,
+				"cluster": 15,
+				"weights": {
+					"Links": 20.0000,
+					"Total link strength": 20.0000,
+					"Documents": 3.0000,
+					"Citations": 308.0000,
+					"Norm. citations": 7.9147
+				},
+				"scores": {
+					"Avg. pub. year": 2015.0000,
+					"Avg. citations": 102.6667,
+					"Avg. norm. citations": 2.6382
+				}
+			},
+			{
+				"id": 223,
+				"label": "university of california",
+				"x": 0.5905,
+				"y": -0.3985,
+				"cluster": 3,
+				"weights": {
+					"Links": 18.0000,
+					"Total link strength": 20.0000,
+					"Documents": 3.0000,
+					"Citations": 91.0000,
+					"Norm. citations": 2.3384
+				},
+				"scores": {
+					"Avg. pub. year": 2015.0000,
+					"Avg. citations": 30.3333,
+					"Avg. norm. citations": 0.7795
+				}
+			},
+			{
+				"id": 224,
+				"label": "university of castilla-la mancha",
+				"x": 0.8899,
+				"y": -0.0249,
+				"cluster": 20,
+				"weights": {
+					"Links": 9.0000,
+					"Total link strength": 27.0000,
+					"Documents": 11.0000,
+					"Citations": 503.0000,
+					"Norm. citations": 12.9256
+				},
+				"scores": {
+					"Avg. pub. year": 2015.0000,
+					"Avg. citations": 45.7273,
+					"Avg. norm. citations": 1.1751
+				}
+			},
+			{
+				"id": 225,
+				"label": "university of cincinnati",
+				"x": -0.1117,
+				"y": -0.1062,
+				"cluster": 21,
+				"weights": {
+					"Links": 2.0000,
+					"Total link strength": 3.0000,
+					"Documents": 2.0000,
+					"Citations": 19.0000,
+					"Norm. citations": 0.4882
+				},
+				"scores": {
+					"Avg. pub. year": 2015.0000,
+					"Avg. citations": 9.5000,
+					"Avg. norm. citations": 0.2441
+				}
+			},
+			{
+				"id": 226,
+				"label": "university of connecticut",
+				"x": -0.7465,
+				"y": -0.3725,
+				"cluster": 18,
+				"weights": {
+					"Links": 7.0000,
+					"Total link strength": 10.0000,
+					"Documents": 4.0000,
+					"Citations": 167.0000,
+					"Norm. citations": 4.2914
+				},
+				"scores": {
+					"Avg. pub. year": 2015.0000,
+					"Avg. citations": 41.7500,
+					"Avg. norm. citations": 1.0729
+				}
+			},
+			{
+				"id": 227,
+				"label": "university of córdoba",
+				"x": -0.4153,
+				"y": -0.0196,
+				"cluster": 54,
+				"weights": {
+					"Links": 1.0000,
+					"Total link strength": 2.0000,
+					"Documents": 2.0000,
+					"Citations": 16.0000,
+					"Norm. citations": 0.4112
+				},
+				"scores": {
+					"Avg. pub. year": 2015.0000,
+					"Avg. citations": 8.0000,
+					"Avg. norm. citations": 0.2056
+				}
+			},
+			{
+				"id": 228,
+				"label": "university of exeter",
+				"x": 0.9134,
+				"y": -0.0060,
+				"cluster": 20,
+				"weights": {
+					"Links": 4.0000,
+					"Total link strength": 10.0000,
+					"Documents": 3.0000,
+					"Citations": 120.0000,
+					"Norm. citations": 3.0837
+				},
+				"scores": {
+					"Avg. pub. year": 2015.0000,
+					"Avg. citations": 40.0000,
+					"Avg. norm. citations": 1.0279
+				}
+			},
+			{
+				"id": 229,
+				"label": "university of florida",
+				"x": -0.6357,
+				"y": -1.0410,
+				"cluster": 11,
+				"weights": {
+					"Links": 10.0000,
+					"Total link strength": 10.0000,
+					"Documents": 1.0000,
+					"Citations": 148.0000,
+					"Norm. citations": 3.8032
+				},
+				"scores": {
+					"Avg. pub. year": 2015.0000,
+					"Avg. citations": 148.0000,
+					"Avg. norm. citations": 3.8032
+				}
+			},
+			{
+				"id": 230,
+				"label": "university of freiburg",
+				"x": -0.4826,
+				"y": 0.5865,
+				"cluster": 10,
+				"weights": {
+					"Links": 10.0000,
+					"Total link strength": 10.0000,
+					"Documents": 1.0000,
+					"Citations": 116.0000,
+					"Norm. citations": 2.9809
+				},
+				"scores": {
+					"Avg. pub. year": 2015.0000,
+					"Avg. citations": 116.0000,
+					"Avg. norm. citations": 2.9809
+				}
+			},
+			{
+				"id": 231,
+				"label": "university of groningen",
+				"x": -0.0587,
+				"y": 1.6087,
+				"cluster": 6,
+				"weights": {
+					"Links": 11.0000,
+					"Total link strength": 11.0000,
+					"Documents": 1.0000,
+					"Citations": 537.0000,
+					"Norm. citations": 13.7993
+				},
+				"scores": {
+					"Avg. pub. year": 2015.0000,
+					"Avg. citations": 537.0000,
+					"Avg. norm. citations": 13.7993
+				}
+			},
+			{
+				"id": 232,
+				"label": "university of göttingen",
+				"x": 0.2735,
+				"y": 0.5149,
+				"cluster": 12,
+				"weights": {
+					"Links": 4.0000,
+					"Total link strength": 4.0000,
+					"Documents": 2.0000,
+					"Citations": 9.0000,
+					"Norm. citations": 0.2313
+				},
+				"scores": {
+					"Avg. pub. year": 2015.0000,
+					"Avg. citations": 4.5000,
+					"Avg. norm. citations": 0.1156
+				}
+			},
+			{
+				"id": 233,
+				"label": "university of hradec králové",
+				"x": 0.9358,
+				"y": -0.0417,
+				"cluster": 1,
+				"weights": {
+					"Links": 4.0000,
+					"Total link strength": 4.0000,
+					"Documents": 1.0000,
+					"Citations": 57.0000,
+					"Norm. citations": 1.4647
+				},
+				"scores": {
+					"Avg. pub. year": 2015.0000,
+					"Avg. citations": 57.0000,
+					"Avg. norm. citations": 1.4647
+				}
+			},
+			{
+				"id": 234,
+				"label": "university of illinois urbana-champaign",
+				"x": -0.5671,
+				"y": -0.2368,
+				"cluster": 38,
+				"weights": {
+					"Links": 2.0000,
+					"Total link strength": 2.0000,
+					"Documents": 1.0000,
+					"Citations": 30.0000,
+					"Norm. citations": 0.7709
+				},
+				"scores": {
+					"Avg. pub. year": 2015.0000,
+					"Avg. citations": 30.0000,
+					"Avg. norm. citations": 0.7709
+				}
+			},
+			{
+				"id": 235,
+				"label": "university of konstanz",
+				"x": 0.1476,
+				"y": 0.5130,
+				"cluster": 12,
+				"weights": {
+					"Links": 3.0000,
+					"Total link strength": 3.0000,
+					"Documents": 1.0000,
+					"Citations": 16.0000,
+					"Norm. citations": 0.4112
+				},
+				"scores": {
+					"Avg. pub. year": 2015.0000,
+					"Avg. citations": 16.0000,
+					"Avg. norm. citations": 0.4112
+				}
+			},
+			{
+				"id": 236,
+				"label": "university of leeds",
+				"x": -1.1249,
+				"y": -0.3377,
+				"cluster": 19,
+				"weights": {
+					"Links": 6.0000,
+					"Total link strength": 6.0000,
+					"Documents": 1.0000,
+					"Citations": 59.0000,
+					"Norm. citations": 1.5161
+				},
+				"scores": {
+					"Avg. pub. year": 2015.0000,
+					"Avg. citations": 59.0000,
+					"Avg. norm. citations": 1.5161
+				}
+			},
+			{
+				"id": 237,
+				"label": "university of malaya",
+				"x": -0.3973,
+				"y": -0.0575,
+				"cluster": 55,
+				"weights": {
+					"Links": 1.0000,
+					"Total link strength": 2.0000,
+					"Documents": 2.0000,
+					"Citations": 64.0000,
+					"Norm. citations": 1.6446
+				},
+				"scores": {
+					"Avg. pub. year": 2015.0000,
+					"Avg. citations": 32.0000,
+					"Avg. norm. citations": 0.8223
+				}
+			},
+			{
+				"id": 238,
+				"label": "university of manchester",
+				"x": -0.8540,
+				"y": -0.0205,
+				"cluster": 29,
+				"weights": {
+					"Links": 3.0000,
+					"Total link strength": 3.0000,
+					"Documents": 1.0000,
+					"Citations": 63.0000,
+					"Norm. citations": 1.6189
+				},
+				"scores": {
+					"Avg. pub. year": 2015.0000,
+					"Avg. citations": 63.0000,
+					"Avg. norm. citations": 1.6189
+				}
+			},
+			{
+				"id": 239,
+				"label": "university of maryland",
+				"x": 0.2099,
+				"y": 0.5157,
+				"cluster": 12,
+				"weights": {
+					"Links": 3.0000,
+					"Total link strength": 3.0000,
+					"Documents": 1.0000,
+					"Citations": 13.0000,
+					"Norm. citations": 0.3341
+				},
+				"scores": {
+					"Avg. pub. year": 2015.0000,
+					"Avg. citations": 13.0000,
+					"Avg. norm. citations": 0.3341
+				}
+			},
+			{
+				"id": 240,
+				"label": "university of melbourne",
+				"x": -0.3538,
+				"y": -0.1328,
+				"cluster": 16,
+				"weights": {
+					"Links": 1.0000,
+					"Total link strength": 3.0000,
+					"Documents": 3.0000,
+					"Citations": 57.0000,
+					"Norm. citations": 1.4647
+				},
+				"scores": {
+					"Avg. pub. year": 2015.0000,
+					"Avg. citations": 19.0000,
+					"Avg. norm. citations": 0.4882
+				}
+			},
+			{
+				"id": 241,
+				"label": "university of minnesota",
+				"x": -0.6040,
+				"y": -0.1706,
+				"cluster": 33,
+				"weights": {
+					"Links": 2.0000,
+					"Total link strength": 2.0000,
+					"Documents": 1.0000,
+					"Citations": 2.0000,
+					"Norm. citations": 0.0514
+				},
+				"scores": {
+					"Avg. pub. year": 2015.0000,
+					"Avg. citations": 2.0000,
+					"Avg. norm. citations": 0.0514
+				}
+			},
+			{
+				"id": 242,
+				"label": "university of münster",
+				"x": -0.0861,
+				"y": 0.0696,
+				"cluster": 4,
+				"weights": {
+					"Links": 4.0000,
+					"Total link strength": 4.0000,
+					"Documents": 1.0000,
+					"Citations": 27.0000,
+					"Norm. citations": 0.6938
+				},
+				"scores": {
+					"Avg. pub. year": 2015.0000,
+					"Avg. citations": 27.0000,
+					"Avg. norm. citations": 0.6938
+				}
+			},
+			{
+				"id": 243,
+				"label": "university of new england",
+				"x": -0.7458,
+				"y": -0.3724,
+				"cluster": 18,
+				"weights": {
+					"Links": 3.0000,
+					"Total link strength": 3.0000,
+					"Documents": 1.0000,
+					"Citations": 88.0000,
+					"Norm. citations": 2.2613
+				},
+				"scores": {
+					"Avg. pub. year": 2015.0000,
+					"Avg. citations": 88.0000,
+					"Avg. norm. citations": 2.2613
+				}
+			},
+			{
+				"id": 244,
+				"label": "university of new hampshire",
+				"x": -0.6362,
+				"y": -1.0426,
+				"cluster": 11,
+				"weights": {
+					"Links": 10.0000,
+					"Total link strength": 10.0000,
+					"Documents": 1.0000,
+					"Citations": 148.0000,
+					"Norm. citations": 3.8032
+				},
+				"scores": {
+					"Avg. pub. year": 2015.0000,
+					"Avg. citations": 148.0000,
+					"Avg. norm. citations": 3.8032
+				}
+			},
+			{
+				"id": 245,
+				"label": "university of nottingham",
+				"x": -0.4583,
+				"y": -0.2256,
+				"cluster": 28,
+				"weights": {
+					"Links": 3.0000,
+					"Total link strength": 10.0000,
+					"Documents": 7.0000,
+					"Citations": 119.0000,
+					"Norm. citations": 3.0580
+				},
+				"scores": {
+					"Avg. pub. year": 2015.0000,
+					"Avg. citations": 17.0000,
+					"Avg. norm. citations": 0.4369
+				}
+			},
+			{
+				"id": 246,
+				"label": "university of oklahoma health sciences center",
+				"x": -0.3616,
+				"y": -0.1445,
+				"cluster": 56,
+				"weights": {
+					"Links": 1.0000,
+					"Total link strength": 1.0000,
+					"Documents": 1.0000,
+					"Citations": 48.0000,
+					"Norm. citations": 1.2335
+				},
+				"scores": {
+					"Avg. pub. year": 2015.0000,
+					"Avg. citations": 48.0000,
+					"Avg. norm. citations": 1.2335
+				}
+			},
+			{
+				"id": 247,
+				"label": "university of ottawa",
+				"x": -0.2458,
+				"y": 0.2917,
+				"cluster": 14,
+				"weights": {
+					"Links": 2.0000,
+					"Total link strength": 2.0000,
+					"Documents": 1.0000,
+					"Citations": 1.0000,
+					"Norm. citations": 0.0257
+				},
+				"scores": {
+					"Avg. pub. year": 2015.0000,
+					"Avg. citations": 1.0000,
+					"Avg. norm. citations": 0.0257
+				}
+			},
+			{
+				"id": 248,
+				"label": "university of pavia",
+				"x": -0.1675,
+				"y": 0.0787,
+				"cluster": 4,
+				"weights": {
+					"Links": 2.0000,
+					"Total link strength": 2.0000,
+					"Documents": 1.0000,
+					"Citations": 6.0000,
+					"Norm. citations": 0.1542
+				},
+				"scores": {
+					"Avg. pub. year": 2015.0000,
+					"Avg. citations": 6.0000,
+					"Avg. norm. citations": 0.1542
+				}
+			},
+			{
+				"id": 249,
+				"label": "university of pennsylvania",
+				"x": 0.7117,
+				"y": -0.6310,
+				"cluster": 9,
+				"weights": {
+					"Links": 23.0000,
+					"Total link strength": 23.0000,
+					"Documents": 2.0000,
+					"Citations": 39.0000,
+					"Norm. citations": 1.0022
+				},
+				"scores": {
+					"Avg. pub. year": 2015.0000,
+					"Avg. citations": 19.5000,
+					"Avg. norm. citations": 0.5011
+				}
+			},
+			{
+				"id": 250,
+				"label": "university of potsdam",
+				"x": -0.4870,
+				"y": 0.5766,
+				"cluster": 10,
+				"weights": {
+					"Links": 3.0000,
+					"Total link strength": 3.0000,
+					"Documents": 1.0000,
+					"Citations": 10.0000,
+					"Norm. citations": 0.2570
+				},
+				"scores": {
+					"Avg. pub. year": 2015.0000,
+					"Avg. citations": 10.0000,
+					"Avg. norm. citations": 0.2570
+				}
+			},
+			{
+				"id": 251,
+				"label": "university of rostock",
+				"x": -0.4578,
+				"y": -0.4327,
+				"cluster": 26,
+				"weights": {
+					"Links": 3.0000,
+					"Total link strength": 3.0000,
+					"Documents": 1.0000,
+					"Citations": 11.0000,
+					"Norm. citations": 0.2827
+				},
+				"scores": {
+					"Avg. pub. year": 2015.0000,
+					"Avg. citations": 11.0000,
+					"Avg. norm. citations": 0.2827
+				}
+			},
+			{
+				"id": 252,
+				"label": "university of science and technology of china",
+				"x": -0.3091,
+				"y": 0.3750,
+				"cluster": 14,
+				"weights": {
+					"Links": 4.0000,
+					"Total link strength": 5.0000,
+					"Documents": 2.0000,
+					"Citations": 10.0000,
+					"Norm. citations": 0.2570
+				},
+				"scores": {
+					"Avg. pub. year": 2015.0000,
+					"Avg. citations": 5.0000,
+					"Avg. norm. citations": 0.1285
+				}
+			},
+			{
+				"id": 253,
+				"label": "university of southampton",
+				"x": -0.0868,
+				"y": -0.0974,
+				"cluster": 21,
+				"weights": {
+					"Links": 5.0000,
+					"Total link strength": 6.0000,
+					"Documents": 2.0000,
+					"Citations": 376.0000,
+					"Norm. citations": 9.6621
+				},
+				"scores": {
+					"Avg. pub. year": 2015.0000,
+					"Avg. citations": 188.0000,
+					"Avg. norm. citations": 4.8311
+				}
+			},
+			{
+				"id": 254,
+				"label": "university of strathclyde",
+				"x": 0.5351,
+				"y": -0.3942,
+				"cluster": 3,
+				"weights": {
+					"Links": 2.0000,
+					"Total link strength": 2.0000,
+					"Documents": 1.0000,
+					"Citations": 6.0000,
+					"Norm. citations": 0.1542
+				},
+				"scores": {
+					"Avg. pub. year": 2015.0000,
+					"Avg. citations": 6.0000,
+					"Avg. norm. citations": 0.1542
+				}
+			},
+			{
+				"id": 255,
+				"label": "university of tennessee at knoxville",
+				"x": -1.1249,
+				"y": -0.3380,
+				"cluster": 19,
+				"weights": {
+					"Links": 6.0000,
+					"Total link strength": 6.0000,
+					"Documents": 1.0000,
+					"Citations": 59.0000,
+					"Norm. citations": 1.5161
+				},
+				"scores": {
+					"Avg. pub. year": 2015.0000,
+					"Avg. citations": 59.0000,
+					"Avg. norm. citations": 1.5161
+				}
+			},
+			{
+				"id": 256,
+				"label": "university of the llanos",
+				"x": 0.5823,
+				"y": -0.2153,
+				"cluster": 7,
+				"weights": {
+					"Links": 2.0000,
+					"Total link strength": 2.0000,
+					"Documents": 1.0000,
+					"Citations": 0.0000,
+					"Norm. citations": 0.0000
+				},
+				"scores": {
+					"Avg. pub. year": 2015.0000,
+					"Avg. citations": 0.0000,
+					"Avg. norm. citations": 0.0000
+				}
+			},
+			{
+				"id": 257,
+				"label": "university of the west indies system",
+				"x": 0.6333,
+				"y": -0.4904,
+				"cluster": 3,
+				"weights": {
+					"Links": 13.0000,
+					"Total link strength": 13.0000,
+					"Documents": 1.0000,
+					"Citations": 26.0000,
+					"Norm. citations": 0.6681
+				},
+				"scores": {
+					"Avg. pub. year": 2015.0000,
+					"Avg. citations": 26.0000,
+					"Avg. norm. citations": 0.6681
+				}
+			},
+			{
+				"id": 258,
+				"label": "university of vienna",
+				"x": 0.1647,
+				"y": 0.5166,
+				"cluster": 12,
+				"weights": {
+					"Links": 8.0000,
+					"Total link strength": 10.0000,
+					"Documents": 3.0000,
+					"Citations": 63.0000,
+					"Norm. citations": 1.6189
+				},
+				"scores": {
+					"Avg. pub. year": 2015.0000,
+					"Avg. citations": 21.0000,
+					"Avg. norm. citations": 0.5396
+				}
+			},
+			{
+				"id": 259,
+				"label": "university of waikato",
+				"x": -0.4161,
+				"y": -0.0855,
+				"cluster": 57,
+				"weights": {
+					"Links": 1.0000,
+					"Total link strength": 1.0000,
+					"Documents": 1.0000,
+					"Citations": 1.0000,
+					"Norm. citations": 0.0257
+				},
+				"scores": {
+					"Avg. pub. year": 2015.0000,
+					"Avg. citations": 1.0000,
+					"Avg. norm. citations": 0.0257
+				}
+			},
+			{
+				"id": 260,
+				"label": "university of wisconsin–madison",
+				"x": -0.7406,
+				"y": -0.3683,
+				"cluster": 18,
+				"weights": {
+					"Links": 2.0000,
+					"Total link strength": 2.0000,
+					"Documents": 1.0000,
+					"Citations": 37.0000,
+					"Norm. citations": 0.9508
+				},
+				"scores": {
+					"Avg. pub. year": 2015.0000,
+					"Avg. citations": 37.0000,
+					"Avg. norm. citations": 0.9508
+				}
+			},
+			{
+				"id": 261,
+				"label": "university of würzburg",
+				"x": -0.4822,
+				"y": 0.5870,
+				"cluster": 10,
+				"weights": {
+					"Links": 10.0000,
+					"Total link strength": 10.0000,
+					"Documents": 1.0000,
+					"Citations": 116.0000,
+					"Norm. citations": 2.9809
+				},
+				"scores": {
+					"Avg. pub. year": 2015.0000,
+					"Avg. citations": 116.0000,
+					"Avg. norm. citations": 2.9809
+				}
+			},
+			{
+				"id": 262,
+				"label": "university of zurich",
+				"x": -0.0860,
+				"y": 0.0697,
+				"cluster": 4,
+				"weights": {
+					"Links": 4.0000,
+					"Total link strength": 4.0000,
+					"Documents": 1.0000,
+					"Citations": 27.0000,
+					"Norm. citations": 0.6938
+				},
+				"scores": {
+					"Avg. pub. year": 2015.0000,
+					"Avg. citations": 27.0000,
+					"Avg. norm. citations": 0.6938
+				}
+			},
+			{
+				"id": 263,
+				"label": "university of évora",
+				"x": 0.8119,
+				"y": -0.0722,
+				"cluster": 1,
+				"weights": {
+					"Links": 4.0000,
+					"Total link strength": 4.0000,
+					"Documents": 1.0000,
+					"Citations": 23.0000,
+					"Norm. citations": 0.5910
+				},
+				"scores": {
+					"Avg. pub. year": 2015.0000,
+					"Avg. citations": 23.0000,
+					"Avg. norm. citations": 0.5910
+				}
+			},
+			{
+				"id": 264,
+				"label": "università cattolica del sacro cuore",
+				"x": 0.4329,
+				"y": -0.2226,
+				"cluster": 8,
+				"weights": {
+					"Links": 9.0000,
+					"Total link strength": 9.0000,
+					"Documents": 1.0000,
+					"Citations": 18.0000,
+					"Norm. citations": 0.4625
+				},
+				"scores": {
+					"Avg. pub. year": 2015.0000,
+					"Avg. citations": 18.0000,
+					"Avg. norm. citations": 0.4625
+				}
+			},
+			{
+				"id": 265,
+				"label": "universitätsklinikum würzburg",
+				"x": 0.4501,
+				"y": 0.5132,
+				"cluster": 5,
+				"weights": {
+					"Links": 2.0000,
+					"Total link strength": 2.0000,
+					"Documents": 1.0000,
+					"Citations": 4.0000,
+					"Norm. citations": 0.1028
+				},
+				"scores": {
+					"Avg. pub. year": 2015.0000,
+					"Avg. citations": 4.0000,
+					"Avg. norm. citations": 0.1028
+				}
+			},
+			{
+				"id": 266,
+				"label": "université de lorraine",
+				"x": -0.5625,
+				"y": -0.5321,
+				"cluster": 22,
+				"weights": {
+					"Links": 3.0000,
+					"Total link strength": 3.0000,
+					"Documents": 1.0000,
+					"Citations": 11.0000,
+					"Norm. citations": 0.2827
+				},
+				"scores": {
+					"Avg. pub. year": 2015.0000,
+					"Avg. citations": 11.0000,
+					"Avg. norm. citations": 0.2827
+				}
+			},
+			{
+				"id": 267,
+				"label": "université laval",
+				"x": -0.2200,
+				"y": 0.2889,
+				"cluster": 14,
+				"weights": {
+					"Links": 8.0000,
+					"Total link strength": 12.0000,
+					"Documents": 5.0000,
+					"Citations": 97.0000,
+					"Norm. citations": 2.4926
+				},
+				"scores": {
+					"Avg. pub. year": 2015.0000,
+					"Avg. citations": 19.4000,
+					"Avg. norm. citations": 0.4985
+				}
+			},
+			{
+				"id": 268,
+				"label": "université paris cité",
+				"x": -0.0591,
+				"y": 1.6073,
+				"cluster": 6,
+				"weights": {
+					"Links": 11.0000,
+					"Total link strength": 11.0000,
+					"Documents": 1.0000,
+					"Citations": 537.0000,
+					"Norm. citations": 13.7993
+				},
+				"scores": {
+					"Avg. pub. year": 2015.0000,
+					"Avg. citations": 537.0000,
+					"Avg. norm. citations": 13.7993
+				}
+			},
+			{
+				"id": 269,
+				"label": "université paris-sud",
+				"x": -0.5622,
+				"y": -0.5320,
+				"cluster": 22,
+				"weights": {
+					"Links": 3.0000,
+					"Total link strength": 3.0000,
+					"Documents": 1.0000,
+					"Citations": 70.0000,
+					"Norm. citations": 1.7988
+				},
+				"scores": {
+					"Avg. pub. year": 2015.0000,
+					"Avg. citations": 70.0000,
+					"Avg. norm. citations": 1.7988
+				}
+			},
+			{
+				"id": 270,
+				"label": "université toulouse - jean jaurès",
+				"x": 0.4629,
+				"y": 0.5393,
+				"cluster": 5,
+				"weights": {
+					"Links": 3.0000,
+					"Total link strength": 3.0000,
+					"Documents": 1.0000,
+					"Citations": 0.0000,
+					"Norm. citations": 0.0000
+				},
+				"scores": {
+					"Avg. pub. year": 2015.0000,
+					"Avg. citations": 0.0000,
+					"Avg. norm. citations": 0.0000
+				}
+			},
+			{
+				"id": 271,
+				"label": "varentec (united states)",
+				"x": -0.7573,
+				"y": 0.2269,
+				"cluster": 25,
+				"weights": {
+					"Links": 3.0000,
+					"Total link strength": 3.0000,
+					"Documents": 1.0000,
+					"Citations": 15.0000,
+					"Norm. citations": 0.3855
+				},
+				"scores": {
+					"Avg. pub. year": 2015.0000,
+					"Avg. citations": 15.0000,
+					"Avg. norm. citations": 0.3855
+				}
+			},
+			{
+				"id": 272,
+				"label": "virginia tech",
+				"x": -0.9844,
+				"y": 1.3165,
+				"cluster": 31,
+				"weights": {
+					"Links": 1.0000,
+					"Total link strength": 1.0000,
+					"Documents": 1.0000,
+					"Citations": 52.0000,
+					"Norm. citations": 1.3362
+				},
+				"scores": {
+					"Avg. pub. year": 2015.0000,
+					"Avg. citations": 52.0000,
+					"Avg. norm. citations": 1.3362
+				}
+			},
+			{
+				"id": 273,
+				"label": "vrije universiteit amsterdam",
+				"x": -0.4557,
+				"y": -0.3296,
+				"cluster": 39,
+				"weights": {
+					"Links": 2.0000,
+					"Total link strength": 2.0000,
+					"Documents": 1.0000,
+					"Citations": 5.0000,
+					"Norm. citations": 0.1285
+				},
+				"scores": {
+					"Avg. pub. year": 2015.0000,
+					"Avg. citations": 5.0000,
+					"Avg. norm. citations": 0.1285
+				}
+			},
+			{
+				"id": 274,
+				"label": "wageningen university & research",
+				"x": -0.6357,
+				"y": -1.0414,
+				"cluster": 11,
+				"weights": {
+					"Links": 10.0000,
+					"Total link strength": 10.0000,
+					"Documents": 1.0000,
+					"Citations": 148.0000,
+					"Norm. citations": 3.8032
+				},
+				"scores": {
+					"Avg. pub. year": 2015.0000,
+					"Avg. citations": 148.0000,
+					"Avg. norm. citations": 3.8032
+				}
+			},
+			{
+				"id": 275,
+				"label": "warsaw university of technology",
+				"x": -0.1877,
+				"y": 0.0803,
+				"cluster": 4,
+				"weights": {
+					"Links": 2.0000,
+					"Total link strength": 2.0000,
+					"Documents": 1.0000,
+					"Citations": 9.0000,
+					"Norm. citations": 0.2313
+				},
+				"scores": {
+					"Avg. pub. year": 2015.0000,
+					"Avg. citations": 9.0000,
+					"Avg. norm. citations": 0.2313
+				}
+			},
+			{
+				"id": 276,
+				"label": "washington state university",
+				"x": -0.6366,
+				"y": -1.0419,
+				"cluster": 11,
+				"weights": {
+					"Links": 10.0000,
+					"Total link strength": 10.0000,
+					"Documents": 1.0000,
+					"Citations": 148.0000,
+					"Norm. citations": 3.8032
+				},
+				"scores": {
+					"Avg. pub. year": 2015.0000,
+					"Avg. citations": 148.0000,
+					"Avg. norm. citations": 3.8032
+				}
+			},
+			{
+				"id": 277,
+				"label": "wesleyan university",
+				"x": 0.1343,
+				"y": -0.0356,
+				"cluster": 2,
+				"weights": {
+					"Links": 2.0000,
+					"Total link strength": 2.0000,
+					"Documents": 1.0000,
+					"Citations": 0.0000,
+					"Norm. citations": 0.0000
+				},
+				"scores": {
+					"Avg. pub. year": 2015.0000,
+					"Avg. citations": 0.0000,
+					"Avg. norm. citations": 0.0000
+				}
+			},
+			{
+				"id": 278,
+				"label": "western university",
+				"x": -0.4209,
+				"y": -0.0355,
+				"cluster": 58,
+				"weights": {
+					"Links": 1.0000,
+					"Total link strength": 1.0000,
+					"Documents": 1.0000,
+					"Citations": 2.0000,
+					"Norm. citations": 0.0514
+				},
+				"scores": {
+					"Avg. pub. year": 2015.0000,
+					"Avg. citations": 2.0000,
+					"Avg. norm. citations": 0.0514
+				}
+			},
+			{
+				"id": 279,
+				"label": "worcester polytechnic institute",
+				"x": -1.1248,
+				"y": -0.3381,
+				"cluster": 19,
+				"weights": {
+					"Links": 6.0000,
+					"Total link strength": 6.0000,
+					"Documents": 1.0000,
+					"Citations": 59.0000,
+					"Norm. citations": 1.5161
+				},
+				"scores": {
+					"Avg. pub. year": 2015.0000,
+					"Avg. citations": 59.0000,
+					"Avg. norm. citations": 1.5161
+				}
+			},
+			{
+				"id": 280,
+				"label": "yale university",
+				"x": -0.4215,
+				"y": -0.0525,
+				"cluster": 59,
+				"weights": {
+					"Links": 1.0000,
+					"Total link strength": 2.0000,
+					"Documents": 2.0000,
+					"Citations": 9.0000,
+					"Norm. citations": 0.2313
+				},
+				"scores": {
+					"Avg. pub. year": 2015.0000,
+					"Avg. citations": 4.5000,
+					"Avg. norm. citations": 0.1156
+				}
+			},
+			{
+				"id": 281,
+				"label": "zhaw zurich university of applied sciences",
+				"x": -0.3585,
+				"y": -0.0973,
+				"cluster": 60,
+				"weights": {
+					"Links": 1.0000,
+					"Total link strength": 1.0000,
+					"Documents": 1.0000,
+					"Citations": 44.0000,
+					"Norm. citations": 1.1307
+				},
+				"scores": {
+					"Avg. pub. year": 2015.0000,
+					"Avg. citations": 44.0000,
+					"Avg. norm. citations": 1.1307
+				}
+			},
+			{
+				"id": 282,
+				"label": "åbo akademi university",
+				"x": -0.5738,
+				"y": 0.1101,
+				"cluster": 40,
+				"weights": {
+					"Links": 2.0000,
+					"Total link strength": 2.0000,
+					"Documents": 1.0000,
+					"Citations": 78.0000,
+					"Norm. citations": 2.0044
+				},
+				"scores": {
+					"Avg. pub. year": 2015.0000,
+					"Avg. citations": 78.0000,
+					"Avg. norm. citations": 2.0044
+				}
+			},
+			{
+				"id": 283,
+				"label": "école pratique des hautes études",
+				"x": 0.4629,
+				"y": 0.5393,
+				"cluster": 5,
+				"weights": {
+					"Links": 3.0000,
+					"Total link strength": 3.0000,
+					"Documents": 1.0000,
+					"Citations": 0.0000,
+					"Norm. citations": 0.0000
+				},
+				"scores": {
+					"Avg. pub. year": 2015.0000,
+					"Avg. citations": 0.0000,
+					"Avg. norm. citations": 0.0000
+				}
+			},
+			{
+				"id": 284,
+				"label": "école supérieure des sciences économiques et commerciales",
+				"x": 0.1477,
+				"y": 0.5206,
+				"cluster": 12,
+				"weights": {
+					"Links": 4.0000,
+					"Total link strength": 4.0000,
+					"Documents": 1.0000,
+					"Citations": 34.0000,
+					"Norm. citations": 0.8737
+				},
+				"scores": {
+					"Avg. pub. year": 2015.0000,
+					"Avg. citations": 34.0000,
+					"Avg. norm. citations": 0.8737
+				}
+			}
+		],
+		"links": [
+			{
+				"source_id": 1,
+				"target_id": 50,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 1,
+				"target_id": 160,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 1,
+				"target_id": 180,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 2,
+				"target_id": 38,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 2,
+				"target_id": 180,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 2,
+				"target_id": 206,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 3,
+				"target_id": 7,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 3,
+				"target_id": 14,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 3,
+				"target_id": 30,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 3,
+				"target_id": 59,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 3,
+				"target_id": 118,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 3,
+				"target_id": 180,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 3,
+				"target_id": 229,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 3,
+				"target_id": 244,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 3,
+				"target_id": 274,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 3,
+				"target_id": 276,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 4,
+				"target_id": 32,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 4,
+				"target_id": 58,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 4,
+				"target_id": 82,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 4,
+				"target_id": 150,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 4,
+				"target_id": 180,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 5,
+				"target_id": 156,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 5,
+				"target_id": 270,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 5,
+				"target_id": 283,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 6,
+				"target_id": 156,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 6,
+				"target_id": 212,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 6,
+				"target_id": 219,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 7,
+				"target_id": 14,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 7,
+				"target_id": 30,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 7,
+				"target_id": 59,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 7,
+				"target_id": 118,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 7,
+				"target_id": 180,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 7,
+				"target_id": 229,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 7,
+				"target_id": 244,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 7,
+				"target_id": 274,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 7,
+				"target_id": 276,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 8,
+				"target_id": 15,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 8,
+				"target_id": 22,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 8,
+				"target_id": 73,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 8,
+				"target_id": 85,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 8,
+				"target_id": 129,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 8,
+				"target_id": 135,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 8,
+				"target_id": 180,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 8,
+				"target_id": 204,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 8,
+				"target_id": 264,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 9,
+				"target_id": 11,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 9,
+				"target_id": 24,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 9,
+				"target_id": 43,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 9,
+				"target_id": 55,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 9,
+				"target_id": 99,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 9,
+				"target_id": 130,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 9,
+				"target_id": 170,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 9,
+				"target_id": 180,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 9,
+				"target_id": 184,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 9,
+				"target_id": 186,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 9,
+				"target_id": 223,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 9,
+				"target_id": 249,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 9,
+				"target_id": 257,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 10,
+				"target_id": 156,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 11,
+				"target_id": 24,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 11,
+				"target_id": 43,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 11,
+				"target_id": 55,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 11,
+				"target_id": 99,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 11,
+				"target_id": 130,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 11,
+				"target_id": 170,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 11,
+				"target_id": 180,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 11,
+				"target_id": 184,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 11,
+				"target_id": 186,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 11,
+				"target_id": 223,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 11,
+				"target_id": 249,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 11,
+				"target_id": 257,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 12,
+				"target_id": 18,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 12,
+				"target_id": 51,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 12,
+				"target_id": 67,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 12,
+				"target_id": 70,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 12,
+				"target_id": 71,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 12,
+				"target_id": 115,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 12,
+				"target_id": 125,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 12,
+				"target_id": 143,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 12,
+				"target_id": 146,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 12,
+				"target_id": 249,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 13,
+				"target_id": 41,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 13,
+				"target_id": 77,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 13,
+				"target_id": 81,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 13,
+				"target_id": 100,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 13,
+				"target_id": 104,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 13,
+				"target_id": 112,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 13,
+				"target_id": 117,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 13,
+				"target_id": 210,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 13,
+				"target_id": 221,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 13,
+				"target_id": 231,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 13,
+				"target_id": 268,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 14,
+				"target_id": 30,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 14,
+				"target_id": 59,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 14,
+				"target_id": 118,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 14,
+				"target_id": 180,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 14,
+				"target_id": 229,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 14,
+				"target_id": 244,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 14,
+				"target_id": 274,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 14,
+				"target_id": 276,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 15,
+				"target_id": 22,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 15,
+				"target_id": 73,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 15,
+				"target_id": 85,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 15,
+				"target_id": 129,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 15,
+				"target_id": 135,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 15,
+				"target_id": 180,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 15,
+				"target_id": 204,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 15,
+				"target_id": 264,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 16,
+				"target_id": 93,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 16,
+				"target_id": 116,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 16,
+				"target_id": 153,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 16,
+				"target_id": 165,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 16,
+				"target_id": 188,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 16,
+				"target_id": 191,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 16,
+				"target_id": 203,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 16,
+				"target_id": 222,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 17,
+				"target_id": 180,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 17,
+				"target_id": 235,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 17,
+				"target_id": 258,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 18,
+				"target_id": 51,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 18,
+				"target_id": 67,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 18,
+				"target_id": 70,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 18,
+				"target_id": 71,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 18,
+				"target_id": 115,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 18,
+				"target_id": 125,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 18,
+				"target_id": 143,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 18,
+				"target_id": 146,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 18,
+				"target_id": 249,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 19,
+				"target_id": 180,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 19,
+				"target_id": 197,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 20,
+				"target_id": 21,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 20,
+				"target_id": 95,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 20,
+				"target_id": 110,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 20,
+				"target_id": 196,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 21,
+				"target_id": 95,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 21,
+				"target_id": 110,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 21,
+				"target_id": 196,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 22,
+				"target_id": 73,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 22,
+				"target_id": 85,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 22,
+				"target_id": 129,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 22,
+				"target_id": 135,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 22,
+				"target_id": 180,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 22,
+				"target_id": 204,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 22,
+				"target_id": 264,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 23,
+				"target_id": 46,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 23,
+				"target_id": 180,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 23,
+				"target_id": 216,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 23,
+				"target_id": 226,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 24,
+				"target_id": 43,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 24,
+				"target_id": 55,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 24,
+				"target_id": 99,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 24,
+				"target_id": 130,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 24,
+				"target_id": 170,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 24,
+				"target_id": 180,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 24,
+				"target_id": 184,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 24,
+				"target_id": 186,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 24,
+				"target_id": 223,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 24,
+				"target_id": 249,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 24,
+				"target_id": 257,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 25,
+				"target_id": 180,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 27,
+				"target_id": 48,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 27,
+				"target_id": 78,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 27,
+				"target_id": 148,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 27,
+				"target_id": 160,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 27,
+				"target_id": 166,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 27,
+				"target_id": 170,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 27,
+				"target_id": 194,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 27,
+				"target_id": 204,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 27,
+				"target_id": 222,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 28,
+				"target_id": 48,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 28,
+				"target_id": 145,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 28,
+				"target_id": 159,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 28,
+				"target_id": 180,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 28,
+				"target_id": 223,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 29,
+				"target_id": 47,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 29,
+				"target_id": 180,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 29,
+				"target_id": 222,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 30,
+				"target_id": 59,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 30,
+				"target_id": 118,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 30,
+				"target_id": 180,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 30,
+				"target_id": 229,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 30,
+				"target_id": 244,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 30,
+				"target_id": 274,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 30,
+				"target_id": 276,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 31,
+				"target_id": 65,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 31,
+				"target_id": 75,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 31,
+				"target_id": 153,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 32,
+				"target_id": 58,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 32,
+				"target_id": 82,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 32,
+				"target_id": 150,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 32,
+				"target_id": 180,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 33,
+				"target_id": 36,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 33,
+				"target_id": 94,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 33,
+				"target_id": 101,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 33,
+				"target_id": 153,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 33,
+				"target_id": 179,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 33,
+				"target_id": 189,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 34,
+				"target_id": 40,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 34,
+				"target_id": 103,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 34,
+				"target_id": 106,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 34,
+				"target_id": 134,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 34,
+				"target_id": 139,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 34,
+				"target_id": 142,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 34,
+				"target_id": 180,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 34,
+				"target_id": 190,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 34,
+				"target_id": 230,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 34,
+				"target_id": 250,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 34,
+				"target_id": 261,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 35,
+				"target_id": 107,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 35,
+				"target_id": 109,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 35,
+				"target_id": 180,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 35,
+				"target_id": 266,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 35,
+				"target_id": 269,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 36,
+				"target_id": 94,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 36,
+				"target_id": 101,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 36,
+				"target_id": 153,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 36,
+				"target_id": 179,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 36,
+				"target_id": 189,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 37,
+				"target_id": 272,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 38,
+				"target_id": 180,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 38,
+				"target_id": 206,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 39,
+				"target_id": 47,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 39,
+				"target_id": 180,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 40,
+				"target_id": 103,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 40,
+				"target_id": 106,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 40,
+				"target_id": 134,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 40,
+				"target_id": 139,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 40,
+				"target_id": 142,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 40,
+				"target_id": 180,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 40,
+				"target_id": 190,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 40,
+				"target_id": 230,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 40,
+				"target_id": 252,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 40,
+				"target_id": 261,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 41,
+				"target_id": 77,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 41,
+				"target_id": 81,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 41,
+				"target_id": 100,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 41,
+				"target_id": 104,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 41,
+				"target_id": 112,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 41,
+				"target_id": 117,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 41,
+				"target_id": 210,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 41,
+				"target_id": 221,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 41,
+				"target_id": 231,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 41,
+				"target_id": 268,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 42,
+				"target_id": 66,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 42,
+				"target_id": 180,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 43,
+				"target_id": 55,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 43,
+				"target_id": 99,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 43,
+				"target_id": 130,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 43,
+				"target_id": 170,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 43,
+				"target_id": 180,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 43,
+				"target_id": 184,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 43,
+				"target_id": 186,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 43,
+				"target_id": 223,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 43,
+				"target_id": 249,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 43,
+				"target_id": 257,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 44,
+				"target_id": 151,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 44,
+				"target_id": 178,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 45,
+				"target_id": 153,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 45,
+				"target_id": 224,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 46,
+				"target_id": 180,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 46,
+				"target_id": 216,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 46,
+				"target_id": 226,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 47,
+				"target_id": 90,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 47,
+				"target_id": 123,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 47,
+				"target_id": 152,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 47,
+				"target_id": 160,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 47,
+				"target_id": 180,
+				"strength": 3.0000
+			},
+			{
+				"source_id": 47,
+				"target_id": 187,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 47,
+				"target_id": 222,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 48,
+				"target_id": 74,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 48,
+				"target_id": 78,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 48,
+				"target_id": 92,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 48,
+				"target_id": 145,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 48,
+				"target_id": 148,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 48,
+				"target_id": 153,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 48,
+				"target_id": 159,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 48,
+				"target_id": 160,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 48,
+				"target_id": 166,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 48,
+				"target_id": 170,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 48,
+				"target_id": 180,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 48,
+				"target_id": 194,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 48,
+				"target_id": 204,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 48,
+				"target_id": 222,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 48,
+				"target_id": 223,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 49,
+				"target_id": 180,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 49,
+				"target_id": 207,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 49,
+				"target_id": 258,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 49,
+				"target_id": 284,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 50,
+				"target_id": 160,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 50,
+				"target_id": 180,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 51,
+				"target_id": 67,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 51,
+				"target_id": 70,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 51,
+				"target_id": 71,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 51,
+				"target_id": 115,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 51,
+				"target_id": 125,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 51,
+				"target_id": 143,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 51,
+				"target_id": 146,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 51,
+				"target_id": 249,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 52,
+				"target_id": 180,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 52,
+				"target_id": 282,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 54,
+				"target_id": 180,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 54,
+				"target_id": 241,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 55,
+				"target_id": 99,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 55,
+				"target_id": 130,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 55,
+				"target_id": 170,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 55,
+				"target_id": 180,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 55,
+				"target_id": 184,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 55,
+				"target_id": 186,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 55,
+				"target_id": 223,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 55,
+				"target_id": 249,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 55,
+				"target_id": 257,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 56,
+				"target_id": 180,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 56,
+				"target_id": 226,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 56,
+				"target_id": 243,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 57,
+				"target_id": 180,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 57,
+				"target_id": 185,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 58,
+				"target_id": 82,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 58,
+				"target_id": 150,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 58,
+				"target_id": 180,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 59,
+				"target_id": 118,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 59,
+				"target_id": 180,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 59,
+				"target_id": 229,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 59,
+				"target_id": 244,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 59,
+				"target_id": 274,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 59,
+				"target_id": 276,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 60,
+				"target_id": 180,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 60,
+				"target_id": 215,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 61,
+				"target_id": 160,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 61,
+				"target_id": 180,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 61,
+				"target_id": 267,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 62,
+				"target_id": 63,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 62,
+				"target_id": 131,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 62,
+				"target_id": 138,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 62,
+				"target_id": 151,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 62,
+				"target_id": 180,
+				"strength": 3.0000
+			},
+			{
+				"source_id": 62,
+				"target_id": 242,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 62,
+				"target_id": 262,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 63,
+				"target_id": 138,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 63,
+				"target_id": 151,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 63,
+				"target_id": 180,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 64,
+				"target_id": 180,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 65,
+				"target_id": 75,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 65,
+				"target_id": 153,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 65,
+				"target_id": 176,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 66,
+				"target_id": 180,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 67,
+				"target_id": 70,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 67,
+				"target_id": 71,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 67,
+				"target_id": 115,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 67,
+				"target_id": 125,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 67,
+				"target_id": 143,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 67,
+				"target_id": 146,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 67,
+				"target_id": 249,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 68,
+				"target_id": 140,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 68,
+				"target_id": 180,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 68,
+				"target_id": 271,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 69,
+				"target_id": 149,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 69,
+				"target_id": 180,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 69,
+				"target_id": 251,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 70,
+				"target_id": 71,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 70,
+				"target_id": 115,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 70,
+				"target_id": 125,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 70,
+				"target_id": 143,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 70,
+				"target_id": 146,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 70,
+				"target_id": 249,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 71,
+				"target_id": 115,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 71,
+				"target_id": 125,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 71,
+				"target_id": 143,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 71,
+				"target_id": 146,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 71,
+				"target_id": 249,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 72,
+				"target_id": 153,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 72,
+				"target_id": 163,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 73,
+				"target_id": 85,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 73,
+				"target_id": 129,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 73,
+				"target_id": 135,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 73,
+				"target_id": 180,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 73,
+				"target_id": 204,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 73,
+				"target_id": 264,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 74,
+				"target_id": 92,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 74,
+				"target_id": 153,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 75,
+				"target_id": 153,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 76,
+				"target_id": 153,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 76,
+				"target_id": 195,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 76,
+				"target_id": 224,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 77,
+				"target_id": 81,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 77,
+				"target_id": 100,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 77,
+				"target_id": 104,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 77,
+				"target_id": 112,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 77,
+				"target_id": 117,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 77,
+				"target_id": 210,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 77,
+				"target_id": 221,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 77,
+				"target_id": 231,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 77,
+				"target_id": 268,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 78,
+				"target_id": 148,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 78,
+				"target_id": 160,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 78,
+				"target_id": 166,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 78,
+				"target_id": 170,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 78,
+				"target_id": 194,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 78,
+				"target_id": 204,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 78,
+				"target_id": 222,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 80,
+				"target_id": 180,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 81,
+				"target_id": 100,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 81,
+				"target_id": 104,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 81,
+				"target_id": 112,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 81,
+				"target_id": 117,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 81,
+				"target_id": 210,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 81,
+				"target_id": 221,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 81,
+				"target_id": 231,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 81,
+				"target_id": 268,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 82,
+				"target_id": 88,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 82,
+				"target_id": 108,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 82,
+				"target_id": 128,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 82,
+				"target_id": 150,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 82,
+				"target_id": 180,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 83,
+				"target_id": 127,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 83,
+				"target_id": 180,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 83,
+				"target_id": 209,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 84,
+				"target_id": 180,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 84,
+				"target_id": 252,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 84,
+				"target_id": 267,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 85,
+				"target_id": 129,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 85,
+				"target_id": 135,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 85,
+				"target_id": 180,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 85,
+				"target_id": 204,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 85,
+				"target_id": 264,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 86,
+				"target_id": 180,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 86,
+				"target_id": 245,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 87,
+				"target_id": 156,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 87,
+				"target_id": 212,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 87,
+				"target_id": 219,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 88,
+				"target_id": 108,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 88,
+				"target_id": 128,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 88,
+				"target_id": 180,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 89,
+				"target_id": 97,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 89,
+				"target_id": 102,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 89,
+				"target_id": 180,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 89,
+				"target_id": 267,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 90,
+				"target_id": 160,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 90,
+				"target_id": 187,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 91,
+				"target_id": 101,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 91,
+				"target_id": 164,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 92,
+				"target_id": 153,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 93,
+				"target_id": 116,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 93,
+				"target_id": 153,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 93,
+				"target_id": 165,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 93,
+				"target_id": 188,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 93,
+				"target_id": 191,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 93,
+				"target_id": 203,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 93,
+				"target_id": 222,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 94,
+				"target_id": 101,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 94,
+				"target_id": 153,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 94,
+				"target_id": 179,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 94,
+				"target_id": 189,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 95,
+				"target_id": 110,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 95,
+				"target_id": 196,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 96,
+				"target_id": 156,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 96,
+				"target_id": 265,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 97,
+				"target_id": 102,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 97,
+				"target_id": 180,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 97,
+				"target_id": 267,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 98,
+				"target_id": 180,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 99,
+				"target_id": 130,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 99,
+				"target_id": 170,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 99,
+				"target_id": 180,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 99,
+				"target_id": 184,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 99,
+				"target_id": 186,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 99,
+				"target_id": 223,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 99,
+				"target_id": 249,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 99,
+				"target_id": 257,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 100,
+				"target_id": 104,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 100,
+				"target_id": 112,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 100,
+				"target_id": 117,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 100,
+				"target_id": 210,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 100,
+				"target_id": 221,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 100,
+				"target_id": 231,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 100,
+				"target_id": 268,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 101,
+				"target_id": 153,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 101,
+				"target_id": 164,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 101,
+				"target_id": 179,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 101,
+				"target_id": 189,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 102,
+				"target_id": 180,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 102,
+				"target_id": 247,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 102,
+				"target_id": 267,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 103,
+				"target_id": 106,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 103,
+				"target_id": 134,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 103,
+				"target_id": 139,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 103,
+				"target_id": 142,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 103,
+				"target_id": 180,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 103,
+				"target_id": 190,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 103,
+				"target_id": 230,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 103,
+				"target_id": 261,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 104,
+				"target_id": 112,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 104,
+				"target_id": 117,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 104,
+				"target_id": 210,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 104,
+				"target_id": 221,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 104,
+				"target_id": 231,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 104,
+				"target_id": 268,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 105,
+				"target_id": 137,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 105,
+				"target_id": 141,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 105,
+				"target_id": 180,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 105,
+				"target_id": 253,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 106,
+				"target_id": 134,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 106,
+				"target_id": 139,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 106,
+				"target_id": 142,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 106,
+				"target_id": 180,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 106,
+				"target_id": 190,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 106,
+				"target_id": 230,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 106,
+				"target_id": 261,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 107,
+				"target_id": 180,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 107,
+				"target_id": 269,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 108,
+				"target_id": 128,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 108,
+				"target_id": 180,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 109,
+				"target_id": 180,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 109,
+				"target_id": 266,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 110,
+				"target_id": 196,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 111,
+				"target_id": 180,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 112,
+				"target_id": 117,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 112,
+				"target_id": 210,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 112,
+				"target_id": 221,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 112,
+				"target_id": 231,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 112,
+				"target_id": 268,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 113,
+				"target_id": 156,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 113,
+				"target_id": 180,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 114,
+				"target_id": 144,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 114,
+				"target_id": 180,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 114,
+				"target_id": 238,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 115,
+				"target_id": 125,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 115,
+				"target_id": 143,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 115,
+				"target_id": 146,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 115,
+				"target_id": 249,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 116,
+				"target_id": 153,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 116,
+				"target_id": 165,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 116,
+				"target_id": 188,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 116,
+				"target_id": 191,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 116,
+				"target_id": 203,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 116,
+				"target_id": 222,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 117,
+				"target_id": 210,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 117,
+				"target_id": 221,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 117,
+				"target_id": 231,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 117,
+				"target_id": 268,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 118,
+				"target_id": 180,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 118,
+				"target_id": 229,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 118,
+				"target_id": 244,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 118,
+				"target_id": 274,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 118,
+				"target_id": 276,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 119,
+				"target_id": 156,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 119,
+				"target_id": 160,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 120,
+				"target_id": 180,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 121,
+				"target_id": 152,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 121,
+				"target_id": 180,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 122,
+				"target_id": 160,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 122,
+				"target_id": 180,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 123,
+				"target_id": 152,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 123,
+				"target_id": 180,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 124,
+				"target_id": 156,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 124,
+				"target_id": 220,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 124,
+				"target_id": 232,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 125,
+				"target_id": 143,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 125,
+				"target_id": 146,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 125,
+				"target_id": 249,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 126,
+				"target_id": 180,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 127,
+				"target_id": 180,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 127,
+				"target_id": 209,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 128,
+				"target_id": 180,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 129,
+				"target_id": 135,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 129,
+				"target_id": 180,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 129,
+				"target_id": 204,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 129,
+				"target_id": 264,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 130,
+				"target_id": 170,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 130,
+				"target_id": 180,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 130,
+				"target_id": 184,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 130,
+				"target_id": 186,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 130,
+				"target_id": 223,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 130,
+				"target_id": 249,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 130,
+				"target_id": 257,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 131,
+				"target_id": 160,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 131,
+				"target_id": 168,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 131,
+				"target_id": 180,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 131,
+				"target_id": 242,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 131,
+				"target_id": 262,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 132,
+				"target_id": 133,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 132,
+				"target_id": 153,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 132,
+				"target_id": 156,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 132,
+				"target_id": 196,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 133,
+				"target_id": 153,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 133,
+				"target_id": 156,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 133,
+				"target_id": 196,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 134,
+				"target_id": 139,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 134,
+				"target_id": 142,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 134,
+				"target_id": 180,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 134,
+				"target_id": 190,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 134,
+				"target_id": 230,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 134,
+				"target_id": 261,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 135,
+				"target_id": 180,
+				"strength": 5.0000
+			},
+			{
+				"source_id": 135,
+				"target_id": 204,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 135,
+				"target_id": 208,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 135,
+				"target_id": 218,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 135,
+				"target_id": 264,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 136,
+				"target_id": 153,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 136,
+				"target_id": 163,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 137,
+				"target_id": 141,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 137,
+				"target_id": 180,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 137,
+				"target_id": 225,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 137,
+				"target_id": 253,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 138,
+				"target_id": 151,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 138,
+				"target_id": 180,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 139,
+				"target_id": 142,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 139,
+				"target_id": 180,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 139,
+				"target_id": 190,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 139,
+				"target_id": 230,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 139,
+				"target_id": 261,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 140,
+				"target_id": 180,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 140,
+				"target_id": 271,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 141,
+				"target_id": 180,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 141,
+				"target_id": 253,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 142,
+				"target_id": 180,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 142,
+				"target_id": 190,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 142,
+				"target_id": 230,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 142,
+				"target_id": 261,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 143,
+				"target_id": 146,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 143,
+				"target_id": 249,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 144,
+				"target_id": 180,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 144,
+				"target_id": 238,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 145,
+				"target_id": 159,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 145,
+				"target_id": 180,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 145,
+				"target_id": 223,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 146,
+				"target_id": 249,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 147,
+				"target_id": 180,
+				"strength": 3.0000
+			},
+			{
+				"source_id": 147,
+				"target_id": 245,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 148,
+				"target_id": 160,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 148,
+				"target_id": 166,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 148,
+				"target_id": 170,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 148,
+				"target_id": 194,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 148,
+				"target_id": 204,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 148,
+				"target_id": 222,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 149,
+				"target_id": 180,
+				"strength": 3.0000
+			},
+			{
+				"source_id": 149,
+				"target_id": 251,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 150,
+				"target_id": 180,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 151,
+				"target_id": 178,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 151,
+				"target_id": 180,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 151,
+				"target_id": 248,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 152,
+				"target_id": 180,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 153,
+				"target_id": 156,
+				"strength": 4.0000
+			},
+			{
+				"source_id": 153,
+				"target_id": 159,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 153,
+				"target_id": 162,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 153,
+				"target_id": 163,
+				"strength": 10.0000
+			},
+			{
+				"source_id": 153,
+				"target_id": 164,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 153,
+				"target_id": 165,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 153,
+				"target_id": 167,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 153,
+				"target_id": 170,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 153,
+				"target_id": 171,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 153,
+				"target_id": 175,
+				"strength": 3.0000
+			},
+			{
+				"source_id": 153,
+				"target_id": 176,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 153,
+				"target_id": 179,
+				"strength": 3.0000
+			},
+			{
+				"source_id": 153,
+				"target_id": 180,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 153,
+				"target_id": 182,
+				"strength": 3.0000
+			},
+			{
+				"source_id": 153,
+				"target_id": 188,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 153,
+				"target_id": 189,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 153,
+				"target_id": 191,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 153,
+				"target_id": 192,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 153,
+				"target_id": 195,
+				"strength": 3.0000
+			},
+			{
+				"source_id": 153,
+				"target_id": 196,
+				"strength": 3.0000
+			},
+			{
+				"source_id": 153,
+				"target_id": 203,
+				"strength": 3.0000
+			},
+			{
+				"source_id": 153,
+				"target_id": 205,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 153,
+				"target_id": 213,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 153,
+				"target_id": 218,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 153,
+				"target_id": 222,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 153,
+				"target_id": 224,
+				"strength": 11.0000
+			},
+			{
+				"source_id": 153,
+				"target_id": 228,
+				"strength": 3.0000
+			},
+			{
+				"source_id": 153,
+				"target_id": 233,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 153,
+				"target_id": 263,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 154,
+				"target_id": 180,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 155,
+				"target_id": 180,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 155,
+				"target_id": 193,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 156,
+				"target_id": 160,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 156,
+				"target_id": 180,
+				"strength": 3.0000
+			},
+			{
+				"source_id": 156,
+				"target_id": 192,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 156,
+				"target_id": 196,
+				"strength": 3.0000
+			},
+			{
+				"source_id": 156,
+				"target_id": 212,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 156,
+				"target_id": 219,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 156,
+				"target_id": 220,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 156,
+				"target_id": 232,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 156,
+				"target_id": 265,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 156,
+				"target_id": 270,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 156,
+				"target_id": 283,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 157,
+				"target_id": 180,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 159,
+				"target_id": 164,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 159,
+				"target_id": 180,
+				"strength": 4.0000
+			},
+			{
+				"source_id": 159,
+				"target_id": 223,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 159,
+				"target_id": 224,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 159,
+				"target_id": 256,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 160,
+				"target_id": 166,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 160,
+				"target_id": 168,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 160,
+				"target_id": 170,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 160,
+				"target_id": 180,
+				"strength": 5.0000
+			},
+			{
+				"source_id": 160,
+				"target_id": 187,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 160,
+				"target_id": 194,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 160,
+				"target_id": 204,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 160,
+				"target_id": 222,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 160,
+				"target_id": 253,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 160,
+				"target_id": 267,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 161,
+				"target_id": 169,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 162,
+				"target_id": 164,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 162,
+				"target_id": 224,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 163,
+				"target_id": 170,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 163,
+				"target_id": 175,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 163,
+				"target_id": 179,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 163,
+				"target_id": 218,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 163,
+				"target_id": 263,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 164,
+				"target_id": 224,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 165,
+				"target_id": 188,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 165,
+				"target_id": 191,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 165,
+				"target_id": 203,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 165,
+				"target_id": 222,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 166,
+				"target_id": 170,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 166,
+				"target_id": 194,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 166,
+				"target_id": 204,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 166,
+				"target_id": 222,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 167,
+				"target_id": 189,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 167,
+				"target_id": 205,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 167,
+				"target_id": 233,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 168,
+				"target_id": 180,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 170,
+				"target_id": 175,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 170,
+				"target_id": 180,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 170,
+				"target_id": 184,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 170,
+				"target_id": 186,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 170,
+				"target_id": 194,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 170,
+				"target_id": 204,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 170,
+				"target_id": 222,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 170,
+				"target_id": 223,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 170,
+				"target_id": 249,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 170,
+				"target_id": 257,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 171,
+				"target_id": 180,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 172,
+				"target_id": 180,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 172,
+				"target_id": 199,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 172,
+				"target_id": 200,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 172,
+				"target_id": 236,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 172,
+				"target_id": 255,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 172,
+				"target_id": 279,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 173,
+				"target_id": 180,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 174,
+				"target_id": 180,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 175,
+				"target_id": 213,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 176,
+				"target_id": 180,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 177,
+				"target_id": 180,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 178,
+				"target_id": 180,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 178,
+				"target_id": 217,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 178,
+				"target_id": 275,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 179,
+				"target_id": 189,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 179,
+				"target_id": 218,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 179,
+				"target_id": 263,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 180,
+				"target_id": 181,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 180,
+				"target_id": 183,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 180,
+				"target_id": 184,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 180,
+				"target_id": 185,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 180,
+				"target_id": 186,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 180,
+				"target_id": 187,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 180,
+				"target_id": 190,
+				"strength": 3.0000
+			},
+			{
+				"source_id": 180,
+				"target_id": 192,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 180,
+				"target_id": 193,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 180,
+				"target_id": 196,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 180,
+				"target_id": 197,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 180,
+				"target_id": 198,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 180,
+				"target_id": 199,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 180,
+				"target_id": 200,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 180,
+				"target_id": 201,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 180,
+				"target_id": 204,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 180,
+				"target_id": 206,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 180,
+				"target_id": 207,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 180,
+				"target_id": 208,
+				"strength": 4.0000
+			},
+			{
+				"source_id": 180,
+				"target_id": 209,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 180,
+				"target_id": 211,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 180,
+				"target_id": 214,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 180,
+				"target_id": 215,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 180,
+				"target_id": 216,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 180,
+				"target_id": 217,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 180,
+				"target_id": 218,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 180,
+				"target_id": 219,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 180,
+				"target_id": 220,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 180,
+				"target_id": 222,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 180,
+				"target_id": 223,
+				"strength": 3.0000
+			},
+			{
+				"source_id": 180,
+				"target_id": 225,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 180,
+				"target_id": 226,
+				"strength": 4.0000
+			},
+			{
+				"source_id": 180,
+				"target_id": 227,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 180,
+				"target_id": 229,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 180,
+				"target_id": 230,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 180,
+				"target_id": 232,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 180,
+				"target_id": 234,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 180,
+				"target_id": 235,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 180,
+				"target_id": 236,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 180,
+				"target_id": 237,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 180,
+				"target_id": 238,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 180,
+				"target_id": 239,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 180,
+				"target_id": 240,
+				"strength": 3.0000
+			},
+			{
+				"source_id": 180,
+				"target_id": 241,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 180,
+				"target_id": 242,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 180,
+				"target_id": 243,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 180,
+				"target_id": 244,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 180,
+				"target_id": 245,
+				"strength": 7.0000
+			},
+			{
+				"source_id": 180,
+				"target_id": 246,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 180,
+				"target_id": 247,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 180,
+				"target_id": 248,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 180,
+				"target_id": 249,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 180,
+				"target_id": 250,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 180,
+				"target_id": 251,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 180,
+				"target_id": 252,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 180,
+				"target_id": 253,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 180,
+				"target_id": 254,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 180,
+				"target_id": 255,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 180,
+				"target_id": 256,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 180,
+				"target_id": 257,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 180,
+				"target_id": 258,
+				"strength": 3.0000
+			},
+			{
+				"source_id": 180,
+				"target_id": 259,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 180,
+				"target_id": 260,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 180,
+				"target_id": 261,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 180,
+				"target_id": 262,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 180,
+				"target_id": 264,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 180,
+				"target_id": 266,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 180,
+				"target_id": 267,
+				"strength": 5.0000
+			},
+			{
+				"source_id": 180,
+				"target_id": 269,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 180,
+				"target_id": 271,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 180,
+				"target_id": 273,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 180,
+				"target_id": 274,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 180,
+				"target_id": 275,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 180,
+				"target_id": 276,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 180,
+				"target_id": 277,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 180,
+				"target_id": 278,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 180,
+				"target_id": 279,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 180,
+				"target_id": 280,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 180,
+				"target_id": 281,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 180,
+				"target_id": 282,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 180,
+				"target_id": 284,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 182,
+				"target_id": 195,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 182,
+				"target_id": 224,
+				"strength": 3.0000
+			},
+			{
+				"source_id": 182,
+				"target_id": 228,
+				"strength": 3.0000
+			},
+			{
+				"source_id": 183,
+				"target_id": 234,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 184,
+				"target_id": 186,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 184,
+				"target_id": 223,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 184,
+				"target_id": 249,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 184,
+				"target_id": 257,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 186,
+				"target_id": 223,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 186,
+				"target_id": 249,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 186,
+				"target_id": 257,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 187,
+				"target_id": 277,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 188,
+				"target_id": 191,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 188,
+				"target_id": 203,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 188,
+				"target_id": 222,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 189,
+				"target_id": 205,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 189,
+				"target_id": 233,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 190,
+				"target_id": 230,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 190,
+				"target_id": 250,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 190,
+				"target_id": 261,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 191,
+				"target_id": 203,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 191,
+				"target_id": 222,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 194,
+				"target_id": 204,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 194,
+				"target_id": 222,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 195,
+				"target_id": 224,
+				"strength": 3.0000
+			},
+			{
+				"source_id": 195,
+				"target_id": 228,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 199,
+				"target_id": 200,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 199,
+				"target_id": 236,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 199,
+				"target_id": 255,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 199,
+				"target_id": 279,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 200,
+				"target_id": 236,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 200,
+				"target_id": 255,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 200,
+				"target_id": 279,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 202,
+				"target_id": 204,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 203,
+				"target_id": 222,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 204,
+				"target_id": 222,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 204,
+				"target_id": 264,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 205,
+				"target_id": 233,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 207,
+				"target_id": 258,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 207,
+				"target_id": 284,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 210,
+				"target_id": 221,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 210,
+				"target_id": 231,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 210,
+				"target_id": 268,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 212,
+				"target_id": 219,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 214,
+				"target_id": 273,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 216,
+				"target_id": 226,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 218,
+				"target_id": 263,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 220,
+				"target_id": 232,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 220,
+				"target_id": 239,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 220,
+				"target_id": 258,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 221,
+				"target_id": 231,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 221,
+				"target_id": 268,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 223,
+				"target_id": 249,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 223,
+				"target_id": 254,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 223,
+				"target_id": 257,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 224,
+				"target_id": 228,
+				"strength": 3.0000
+			},
+			{
+				"source_id": 226,
+				"target_id": 243,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 226,
+				"target_id": 260,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 229,
+				"target_id": 244,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 229,
+				"target_id": 274,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 229,
+				"target_id": 276,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 230,
+				"target_id": 261,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 231,
+				"target_id": 268,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 235,
+				"target_id": 258,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 236,
+				"target_id": 255,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 236,
+				"target_id": 279,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 239,
+				"target_id": 258,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 242,
+				"target_id": 262,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 244,
+				"target_id": 274,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 244,
+				"target_id": 276,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 249,
+				"target_id": 257,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 252,
+				"target_id": 267,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 255,
+				"target_id": 279,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 258,
+				"target_id": 284,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 270,
+				"target_id": 283,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 274,
+				"target_id": 276,
+				"strength": 1.0000
+			}
+		]
+	}
+}
