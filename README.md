@@ -1,5 +1,45 @@
- ¿Qué es Maule Inteligente?
+# 🧠 Maule Inteligente  
+### Observatorio de Ciencia, Tecnología, Conocimiento e Innovación (CTCi) de la Región del Maule
 
-Es un observatorio de datos creado para sistematizar, analizar y difundir análisis e indicadores de Ciencia, Tecnología, Conocimiento e Innovación (CTCi) que informen la toma de decisiones de política pública basadas en evidencia, fortaleciendo el ecosistema de CTCi de la región del Maule en Chile.
-Cuenta con el apoyo del Gobierno Regional del Maule y ha sido fruto de un proceso participativo y cocreativo entre diversos actores del ecosistema. Como tal se articula a las estrategias regionales, incluye enfoques de género y sostenibilidad, y proporciona herramientas para la gobernanza basada en datos.
-Su desarrollo incorpora una perspectiva sistémica, orientada a evidenciar capacidades locales de generación, adopción y difusión del conocimiento, así como identificar oportunidades y brechas del ecosistema de CTCi maulino.
+Maule Inteligente es una plataforma de datos diseñada para **sistematizar, analizar y difundir indicadores de CTCi**, apoyando la toma de decisiones basada en evidencia en la región del Maule (Chile).
+
+Este proyecto es impulsado por la **Universidad de Talca** con el apoyo del **Gobierno Regional del Maule**. Su desarrollo ha sido cocreativo, integrando la visión de los diversos actores del ecosistema regional.
+
+---
+
+## 🌟 Objetivos del Proyecto
+- 📊 Consolidar indicadores regionales de CTCi en un solo lugar.  
+- 🧩 Fortalecer la gobernanza basada en datos.  
+- 👥 Integrar enfoques de género, territorio y sostenibilidad.  
+- 🔍 Facilitar el análisis de capacidades, brechas y oportunidades del ecosistema.  
+
+---
+
+## 🚀 Características de la Plataforma
+- Panel de indicadores interactivos.  
+- Módulo de análisis territorial.  
+- Publicaciones y reportes descargables.  
+- Acceso a bases de datos abiertas.  
+- Visualización de tendencias y comparaciones regionales.  
+
+---
+
+## 🗂️ Estructura del Repositorio
+Indicadores/ # Bases de datos por área temática
+Publicaciones/ # Estudios y análisis publicables
+Scripts/ # Código para procesamiento y visualización
+Documentación/ # Manuales, notas técnicas y metadatos
+
+---
+
+## 🛠️ Tecnologías Utilizadas
+- Python / R / Stata  
+- GitHub para control de versiones  
+- Metodologías de análisis territorial y CTCi  
+
+---
+
+## 📬 Contacto
+**Equipo Maule Inteligente – Universidad de Talca**  
+📧 [contacto@mauleinteligente.cl](https://www.maulectci.cl/Contacto)  
+🌐 [https://www.maulectci.cl](https://www.maulectci.cl/)
