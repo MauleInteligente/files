@@ -25,10 +25,21 @@ Este proyecto es impulsado por la **Universidad de Talca** con el apoyo del **Go
 ---
 
 ## 🗂️ Estructura del Repositorio
-Indicadores/ # Bases de datos por área temática
-Publicaciones/ # Estudios y análisis publicables
-Scripts/ # Código para procesamiento y visualización
-Documentación/ # Manuales, notas técnicas y metadatos
+
+- **Bases de datos/**  
+  Bases de datos utilizadas en la plataforma.
+
+- **Indicadores/**  
+  Indicadores procesados y listos para visualización.
+
+- **Manuales de Usuario Plataforma/**  
+  Documentación para usuarios.
+
+- **Publicaciones/**  
+  Informes, análisis y documentos públicos.
+
+- **Videos explicativos plataforma/**  
+  Videos tutoriales y material audiovisual.
 
 ---
 
